@@ -1,0 +1,1 @@
+{% for m in site.data.menu %}<details class="sign" name="menu"><summary>{{ m.name }}</summary><ul>{% for l in m.links %}<li><a href="{{ l[1] | relative_url }}">{{ l[0] }}</a></li>{% endfor %}</ul></details>{% endfor %}

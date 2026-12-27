@@ -1,0 +1,936 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": "becoming-the-mayor",
+   "file": "becoming the mayor",
+   "name": "Becoming the Mayor",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "If you paid attention to my tips you should have lots of spare money by now. Outbid your rivals at the stock auction to get 50% or more of the shares and become the new Mayor!",
+   "art": "Becoming_the_Mayor.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "bonuses",
+   "file": "bonuses",
+   "name": "Bonuses",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Earn 1000 dollar bonuses for getting all the oil, selling all the oil, and withdrawing your land lease early.",
+   "art": "Bonuses~e08b33.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "boosting-oil-prices",
+   "file": "boosting oil prices",
+   "name": "Boosting oil prices",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Using gas to boost the oil price is most effective when you connect multiple gas pockets at the same time to Left or Right Inc. Using just one gas pocket at a time gives you only a short time to profit.",
+   "art": null,
+   "tutorial": "boosting-oil-prices",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    2,
+    1,
+    -1,
+    1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "bottlenecks",
+   "file": "bottlenecks",
+   "name": "Bottlenecks",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Oil is only pumped as fast as the narrowest pipe in a chain can handle. Make sure all pipes in a chain are sufficiently upgraded for the most efficient oil flow. Gaps in oil flow indicate unused capacity.",
+   "art": null,
+   "tutorial": "bottlenecks",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "building-placement",
+   "file": "building placement",
+   "name": "Building placement",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Try to build efficiently, leaving no empty space between silos, rigs and the factories. The less space you waste, the more will be left for oil storage in silos.",
+   "art": "Building_Placement.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    2,
+    1,
+    -1,
+    2
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "cancelling-scans",
+   "file": "cancelling scans",
+   "name": "Cancelling scans",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Cancel a scan in progress by clicking anywhere above ground. Or just click the right mouse button.",
+   "art": "Cancelling_Scans.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    1,
+    1,
+    -1,
+    1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "closing-joints",
+   "file": "closing joints",
+   "name": "Closing Joints",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "It's possible to control joints before a pipe has finished building.",
+   "art": "Control_Joints.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "daphnes-deals",
+   "file": "daphnes deals",
+   "name": "Daphne’s deals",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Make sure to always pay a visit to Daphne’s saloon. The offers there change from year to year.",
+   "art": "Daphnes_Deals.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "turmoil",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 4
+  },
+  {
+   "id": "dowser-depth",
+   "file": "dowser depth",
+   "name": "Dowser depth",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "If you don’t see oil in uncovered ground below a waving dowser, wait a while for the ground level to rise more.",
+   "art": null,
+   "tutorial": "dowser-depth",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "dowsers-leaving",
+   "file": "dowsers leaving",
+   "name": "Dowsers leaving",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "If a dowser with all the depth upgrades walks out of the screen, it means that there are no more new untapped oil pockets in the ground.",
+   "art": null,
+   "tutorial": "dowsers-leaving",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    1,
+    0,
+    -1,
+    1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "drilling-around",
+   "file": "drilling around",
+   "name": "Drilling around",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Drilling around rocks can be cheaper than spending money on the rig upgrade. Keep in mind however that longer pipelines are more expensive to upgrade.",
+   "art": null,
+   "tutorial": "drilling-around",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    1,
+    1,
+    -1,
+    1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "drilling-discount",
+   "file": "drilling discount",
+   "name": "Drilling discount",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "If you have the Water Powered drill upgrade, and drill from an open joint that is connected to water, you will get a money back discount during drilling.",
+   "art": "Water_Efficiency_1_Still.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 3
+  },
+  {
+   "id": "dynamite",
+   "file": "dynamite",
+   "name": "Dynamite advantage",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Dynamite is essential in clearing up hard rock. Keep in mind however that dynamite also clears up normal rock formations, saving you cash to drill through it.",
+   "art": null,
+   "tutorial": "dynamite",
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 6
+  },
+  {
+   "id": "fog-of-bore",
+   "file": "fog of bore",
+   "name": "Fog of bore",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "A huge advantage in attempts to drill as deep as possible comes from the fog of bore upgrades. It helps you to evade rocks and see the most efficient underground routes much better.",
+   "art": "Mayors_Tips_Fog_of_Bore.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 6
+  },
+  {
+   "id": "gas-bonus",
+   "file": "gas bonus",
+   "name": "Gas bonus",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Depleting all gas pockets gives you a 1000 dollar bonus. So even if you don’t use all gas pockets, it can still be profitable to empty them.",
+   "art": null,
+   "tutorial": "gas-bonus",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    2,
+    1,
+    -1,
+    1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "gas-growth",
+   "file": "gas growth",
+   "name": "Gas Growth",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Using the Gas Growth upgrade (available after getting the Conductivity upgrade), you can increase the size of gas pockets with a simple click!",
+   "art": null,
+   "tutorial": "gas-growth",
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "heat-conductivity",
+   "file": "heat conductivity",
+   "name": "Heat Conductivity",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Using the Conductivity upgrade (available after getting the Heat Resistance upgrade), you can increase the speed of oil flow.",
+   "art": null,
+   "tutorial": "conductivity",
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    0,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "heat-conversion",
+   "file": "heat conversion",
+   "name": "Heat conversion",
+   "name_from": "files",
+   "in_tip_book": false,
+   "text": "Change oil into gas! Connect magma with oil, activate the joint and watch the miracle happen!",
+   "art": null,
+   "tutorial": "oil-conversion",
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "heat-growth",
+   "file": "heat growth",
+   "name": "Heat growth",
+   "name_from": "files",
+   "in_tip_book": false,
+   "text": "Creating extra gas is easy. Connect gas with magma, and activate the joint in the gas bubble to start the growing process!",
+   "art": null,
+   "tutorial": "gas-growth",
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "heat-resistance",
+   "file": "heat resistance",
+   "name": "Heat resistance",
+   "name_from": "files",
+   "in_tip_book": false,
+   "text": "If you hook up your pipeline to magma, the heat will speed up the oilflow.",
+   "art": null,
+   "tutorial": "conductivity",
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "horses-help",
+   "file": "horses help",
+   "name": "Horses help",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Once you start selling petrol, it's always handy to buy a few extra horses to make sure that oil transportation doesn't come to a halt.",
+   "art": "Mayors_Tips_Horses_Help.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 3
+  },
+  {
+   "id": "increasing-oil-flow",
+   "file": "increasing oil flow",
+   "name": "Increasing oil flow",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Gas is not only useful to boost the oil price, you can also dramatically increase the speed of oil flow. Connect a gas pocket to a pipeline that is getting oil, and make sure to have enough wagons to prevent spillage.",
+   "art": null,
+   "tutorial": "increasing-oil-flow",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    2,
+    1,
+    -1,
+    1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "left-and-right-deal",
+   "file": "left and right deal",
+   "name": "Left and Right Deal",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Receive instant cash in exchange for an exclusivity deal with Left or Right Inc.",
+   "art": "Left_and_Right_Deal.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    0,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "link-rig-upgrades",
+   "file": "link rig upgrades",
+   "name": "Link rig upgrades",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Connecting pipes from an upgraded rig to pipes from a non-upgraded rig will copy all the upgrades to the new network. This can be cheaper than paying for the upgrades separately.",
+   "art": null,
+   "tutorial": "link-rig-upgrades",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    1,
+    1,
+    -1,
+    1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "losing-heat",
+   "file": "losing heat",
+   "name": "Losing Heat",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "The bigger the pipe network, and the farther away from magma, the more heat is lost in pipes. This has a negative impact on the speed of conductivity, gas growth, and oil conversion.",
+   "art": "Losing_Heat.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    2,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "oil-conversion",
+   "file": "oil conversion",
+   "name": "Oil Conversion",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "When life gives you oil, don’t make lemonade. Turn it into gas! If you have the Oil Conversion upgrade, a closed joint connected to a heat source will convert oil into gas.",
+   "art": null,
+   "tutorial": "oil-conversion",
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    2,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "pipe-reach",
+   "file": "pipe reach",
+   "name": "Pipe reach",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Pipes don’t have to reach the bottom of an oil patch. Once connected, the oil pocket will be completely emptied.",
+   "art": null,
+   "tutorial": "pipe-reach",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "refinery-boosting",
+   "file": "refinery boosting",
+   "name": "Refinery boosting",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Take your refinery game to a whole new level with the boost button. It's especially handy when you're running out of time, as it speeds up the refinery process immensely when pressed.",
+   "art": null,
+   "tutorial": "refinery-booster",
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 9
+  },
+  {
+   "id": "refinery-evaporating",
+   "file": "refinery evaporating",
+   "name": "Evaporating water",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "When smoke from the refinery turns from grey to white, it means water is evaporating and no petrol is being created. To prevent this, switch off the refinery or make sure there's enough oil in the refinery and enough room for newly created petrol.",
+   "art": null,
+   "tutorial": "evaporating",
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 3
+  },
+  {
+   "id": "refinery-overheating",
+   "file": "refinery overheating",
+   "name": "Refinery overheating",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "When your refinery is overheating, it's because it has run out of water to cool down. Turn it off before it breaks down, and you will not have to pay repair costs.",
+   "art": null,
+   "tutorial": "overheating",
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 3
+  },
+  {
+   "id": "refinery-separate-oil",
+   "file": "refinery separate oil",
+   "name": "Separate oil and water flows",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "A great way to ensure a steady production of petrol, is to separate the flows of oil and water to the refinery.",
+   "art": null,
+   "tutorial": "seperate-oil-and-water-flows",
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 3
+  },
+  {
+   "id": "refinery-silo-to-refinery",
+   "file": "refinery silo to refinery",
+   "name": "Silo to refinery conversion",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Be aware that if you want to convert a silo to a refinery, a silo can contain too much oil. If this is the case, first remove some oil to make room for the petrol compartment.",
+   "art": null,
+   "tutorial": "conversion",
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 3
+  },
+  {
+   "id": "refinery-supplying",
+   "file": "refinery supplying",
+   "name": "Supplying refineries",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Non-assigned wagons can be quite helpful when you have an active refinery. They will try to keep the refinery supplied with oil by bringing oil straight from an oil rig, or silo.",
+   "art": null,
+   "tutorial": "supplying-refineries",
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 3
+  },
+  {
+   "id": "ruby-mole",
+   "file": "ruby mole",
+   "name": "Moles for rubies",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "If you spot a pretty red ruby gemstone underground, send out a regular mole to that spot to pick it up. This immediately adds $500!",
+   "art": "Mayors_Tips_Ruby_Ruby_Ruby.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 5
+  },
+  {
+   "id": "saving-water",
+   "file": "saving water",
+   "name": "Saving up water",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Drilling with water can save you quite a bit of money, especially when drilling through rock. So make sure to save up water and activate the water gauge when you stumble upon rock.",
+   "art": "Mayors_Tips_Saving_up_water.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 5
+  },
+  {
+   "id": "stock-auction-endgame-thio",
+   "file": "stock auction endgame (thio)",
+   "name": "Stock auction endgame",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "At the end of the campaign, the player with the smallest share in the town has to leave. Their stocks are then auctioned off between the remaining players. This is repeated until someone has a 50% share or more.",
+   "art": "Becoming_the_Mayor.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    2,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "stock-auction-endgame",
+   "file": "stock auction endgame",
+   "name": "Stock auction endgame",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "At the end of the campaign, the player with the smallest share in the town has to leave. Their stocks are then auctioned off between the remaining players. This is repeated until someone has a 50% share or more.",
+   "art": "Stock_Auction~33b760.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "turmoil",
+   "unlock_area": [
+    3,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "thermal-distance",
+   "file": "thermal distance",
+   "name": "Thermal distance",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "When using the Thermal upgrade, the size of your loop is important. Give the gas pocket enough room to grow, but if the loop is too large, it will grow more slowly.",
+   "art": "Thermal_Distance.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "turmoil",
+   "unlock_area": [
+    3,
+    -1,
+    -1,
+    2
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "thermal-donts",
+   "file": "thermal donts",
+   "name": "Thermal don’ts",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Gas will not grow if you encircle more than one gas pocket with a single loop.",
+   "art": "Thermal_don_t.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "turmoil",
+   "unlock_area": [
+    3,
+    -1,
+    -1,
+    2
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "thermal-dos",
+   "file": "thermal dos",
+   "name": "Thermal do’s",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "With the Thermal upgrade, you can make gas grow by encircling it with pipelines and then closing the pipe joints.",
+   "art": null,
+   "tutorial": "thermal",
+   "upgrade": null,
+   "campaign": "turmoil",
+   "unlock_area": [
+    3,
+    -1,
+    -1,
+    2
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "tip-30",
+   "file": "tip 30",
+   "name": "Tip 30",
+   "name_from": "files",
+   "in_tip_book": true,
+   "text": "You can now use gas right away! Connect gas to Left or Right Inc. and watch the oil price rise!",
+   "art": null,
+   "tutorial": "left-link",
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    0,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "tip-31",
+   "file": "tip 31",
+   "name": "Tip 31",
+   "name_from": "files",
+   "in_tip_book": false,
+   "text": "To prevent oil and gas spillage, you can now close joints before they are finished.",
+   "art": "Control_Joints.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    0,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "treasure-hunt",
+   "file": "treasure hunt",
+   "name": "Treasure Hunt",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Give your moles special training at Edward's Workshop and they'll dig out underground treasures for you!",
+   "art": null,
+   "tutorial": "treasure",
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    0,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "ultimate-profit",
+   "file": "ultimate profit",
+   "name": "Ultimate profits",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "The ultimate way to profit from gas boosting: store up as much oil as possible, empty multiple gas pockets at the same time, and make use of the existing pipe network as much as possible.",
+   "art": "Ultimate_profits.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    3,
+    2,
+    -1,
+    2
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "underground-market",
+   "file": "underground market",
+   "name": "Underground Market",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "If you can't find all the underground treasures on your own, go to the Treasures Marketplace to buy them. You can also sell treasures if you have more than one of them.",
+   "art": "Underground_Market~983aae.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "thio",
+   "unlock_area": [
+    -1,
+    0,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "using-anthony",
+   "file": "using anthony",
+   "name": "Using Anthony",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "Anthony is an expert on the location of the parcels with the most oil. He can be best used at the start of a new area, so try to save up a diamond so he can point out an oil-rich area in the middle of nowhere.",
+   "art": "Using_Anthony.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "turmoil",
+   "unlock_area": [
+    2,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "wagons-storing-oil",
+   "file": "wagons storing oil",
+   "name": "Wagons storing oil",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "If you’re running out of silo space, don’t forget you can also use your wagons to store oil.",
+   "art": null,
+   "tutorial": "wagons-storing-oil",
+   "upgrade": null,
+   "campaign": null,
+   "unlock_area": [
+    1,
+    1,
+    -1,
+    1
+   ],
+   "unlock_level": -1
+  },
+  {
+   "id": "water-gauge",
+   "file": "water gauge",
+   "name": "Use of water gauge",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "To prevent you from having to scroll up to joints to activating or deactivate water drilling, you can just click on the water gauge or use the keyboard shortcut (E).",
+   "art": "Mayors_Tips_Use_of_Water_Gauge.png",
+   "tutorial": null,
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 5
+  },
+  {
+   "id": "water-moles",
+   "file": "water moles",
+   "name": "Water moles lead the way",
+   "name_from": "game",
+   "in_tip_book": true,
+   "text": "One way of approaching a deep drill session is to first send out moles to explore what's beneath and find pockets of water. You can then plan your route efficiently, by using water pockets as stopover destinations.",
+   "art": null,
+   "tutorial": "water-mole",
+   "upgrade": null,
+   "campaign": "underground",
+   "unlock_area": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "unlock_level": 5
+  }
+ ]
+}

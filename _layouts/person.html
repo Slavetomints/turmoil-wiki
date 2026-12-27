@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign p = page.ids[0] | row_of: "people" %}<h1>{{ page.title }}</h1>
+<aside class="poster" aria-label="Facts"><p class="kind">Character</p><div class="wanted">{{ page.pic | art: page.title }}</div><dl>
+{% if p.playable %}<div><dt>Playable in</dt><dd>{% for c in p.playable_in %}{{ c.campaign | campaign | wl }}{% if c.expert %} (expert){% endif %}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</dd></div>{% endif %}
+{% for r in p.runs %}<div><dt>{{ r.campaign | campaign }}</dt><dd>{{ r.building | shop }}</dd></div>{% endfor %}{% assign list = page.facts | facts %}{% for f in list %}<div><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>{% endfor %}</dl></aside>
+<div class="prose">{{ content }}
+{% if p.powers.size > 0 %}<h2>Power</h2>{% assign kinds = p.powers | map: "text" | uniq %}{% for w in p.powers %}{% if kinds.size == 1 %}{% if forloop.index > 1 %}{% continue %}{% endif %}{% else %}<h3>{{ w.campaign | campaign }}</h3>{% endif %}<p>{{ w.text | said }}</p>{% endfor %}{% endif %}
+{% if p.lines.size > 0 %}<h2>Quotes</h2>{% for l in p.lines limit: 10 %}<figure class="says"><span class="who">{{ page.pic | art: "", "", 110 }}</span><blockquote>{{ l[1] | said }}</blockquote></figure>{% endfor %}{% endif %}</div>

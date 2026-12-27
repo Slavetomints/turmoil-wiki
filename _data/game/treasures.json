@@ -1,0 +1,158 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": "gold-nugget",
+   "key": "goldnugget",
+   "name": "Gold Nugget",
+   "text": "Gold weighs about 19 times as much as water, and it's way more valuable. But I know what I'd prefer when I'm lost in the desert!",
+   "area": "hills",
+   "you_sell": [
+    300.0,
+    1000.0
+   ],
+   "you_buy": [
+    3750.0,
+    20000.0
+   ],
+   "rounding": 100.0,
+   "art": "spr_artefact_goldnugget_full_0.png"
+  },
+  {
+   "id": "quartz",
+   "key": "quartz",
+   "name": "Quartz",
+   "text": "Quartz is actually not very precious, but it sure is pretty to look at! Fun fact: ancient Greeks used it to cool their hands!",
+   "area": "hills",
+   "you_sell": [
+    300.0,
+    1000.0
+   ],
+   "you_buy": [
+    3750.0,
+    20000.0
+   ],
+   "rounding": 100.0,
+   "art": "spr_artefact_quartz_full_0.png"
+  },
+  {
+   "id": "silver-ore",
+   "key": "silverore",
+   "name": "Silver Ore",
+   "text": "Silver is not particularly rare, but finding a nugget of it in native form is really special.",
+   "area": "hills",
+   "you_sell": [
+    300.0,
+    1000.0
+   ],
+   "you_buy": [
+    3750.0,
+    20000.0
+   ],
+   "rounding": 100.0,
+   "art": "spr_artefact_silverore_full_0.png"
+  },
+  {
+   "id": "spearhead",
+   "key": "spearhead",
+   "name": "Spearhead",
+   "text": "Native Americans used to dress up as buffalos to lure them into ravines. Here, other hunters killed them with spears.",
+   "area": "mountains",
+   "you_sell": [
+    600.0,
+    2000.0
+   ],
+   "you_buy": [
+    7500.0,
+    40000.0
+   ],
+   "rounding": 100.0,
+   "art": "spr_artefact_spearhead_full_0.png"
+  },
+  {
+   "id": "tribal-vase",
+   "key": "tribalvase",
+   "name": "Tribal Vase",
+   "text": "Native American pottery is an art form with at least a 7500-year history. Some of them are still used to store the salty tears of mediocre Turmoil players.",
+   "area": "mountains",
+   "you_sell": [
+    600.0,
+    2000.0
+   ],
+   "you_buy": [
+    7500.0,
+    40000.0
+   ],
+   "rounding": 100.0,
+   "art": "spr_artefact_tribalvase_full_0.png"
+  },
+  {
+   "id": "olmec-head",
+   "key": "olmecshead",
+   "name": "Olmec Head",
+   "text": "Olmec heads are thousands of years old, made by the Olmec civilization of ancient Mesoamerica. They weigh between 6 and 50 tons and would not fit in a normal closet. But this closet is not normal!",
+   "area": "mountains",
+   "you_sell": [
+    600.0,
+    2000.0
+   ],
+   "you_buy": [
+    7500.0,
+    40000.0
+   ],
+   "rounding": 100.0,
+   "art": "spr_artefact_olmecshead_full_0.png"
+  },
+  {
+   "id": "saber-tooth",
+   "key": "sabertooth",
+   "name": "Saber Tooth",
+   "text": "A saber tooth was so big, that it protruded quite far out of a saber tooth tiger's mouth. Because it's not closely related to tigers, it's also called Smilodon.",
+   "area": "volcano",
+   "you_sell": [
+    900.0,
+    3000.0
+   ],
+   "you_buy": [
+    11250.0,
+    60000.0
+   ],
+   "rounding": 100.0,
+   "art": "spr_artefact_sabertooth_full_0.png"
+  },
+  {
+   "id": "dino-skull",
+   "key": "dinoskull",
+   "name": "Dino Skull",
+   "text": "Before a large meteor decided to visit, about 66 million years ago, dinosaurs walked the earth. Their bones are very rare.",
+   "area": "volcano",
+   "you_sell": [
+    900.0,
+    3000.0
+   ],
+   "you_buy": [
+    11250.0,
+    60000.0
+   ],
+   "rounding": 100.0,
+   "art": "spr_artefact_dinoskull_full_0.png"
+  },
+  {
+   "id": "amber-mosquito",
+   "key": "dinodna",
+   "name": "Amber Mosquito",
+   "text": "Unlucky insects sometimes got trapped in tree resin and wound up fossilized. Some people say there might be some sucked blood with dino dna left in them!",
+   "area": "volcano",
+   "you_sell": [
+    900.0,
+    3000.0
+   ],
+   "you_buy": [
+    11250.0,
+    60000.0
+   ],
+   "rounding": 100.0,
+   "art": "spr_artefact_dinodna_full_0.png"
+  }
+ ]
+}

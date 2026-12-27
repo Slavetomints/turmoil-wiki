@@ -1,0 +1,8 @@
+---
+layout: default
+---
+{% assign b = page.ids[0] | row_of: "buildings" %}<h1>{{ page.title }}</h1>
+<aside class="poster" aria-label="Facts"><p class="kind">Town building</p><div class="face night">{{ page.pic | art: page.title }}</div><dl>{% for c in b.campaigns %}<div><dt>{{ c[0] | campaign }}</dt><dd>{{ c[1].guy | person }}, opens at level {{ c[1].level }}</dd></div>{% endfor %}</dl></aside>
+<div class="prose">{{ content }}
+{% for c in site.data.game.campaigns.data %}{% assign x = b.campaigns[c.key] %}{% if x.sells.size > 0 %}<h2>For sale in {{ c.key | campaign }}</h2>
+<div class="scroll"><table><thead><tr><th></th><th>Upgrade</th><th class="n">Price</th><th class="n">Opens at level</th><th>Needs first</th></tr></thead><tbody>{% for id in x.sells %}{% for u in site.data.game.upgrades.data %}{% if u.id == id or u.key == id %}{% assign s = u.campaigns[c.key] %}<tr><td>{{ u.art | art: "", "", 46 }}</td><td>{{ u.id | upgrade }}</td><td class="n">{{ s.price | usd }}</td><td class="n">{{ s.level }}</td><td>{% for k in s.needs %}{{ k | upgrade }}{% endfor %}</td></tr>{% endif %}{% endfor %}{% endfor %}</tbody></table></div>{% endif %}{% endfor %}</div>

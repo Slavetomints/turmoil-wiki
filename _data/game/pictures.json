@@ -1,0 +1,1420 @@
+{
+"game_build": "19270738",
+"data": {
+"BG_auction_menu": {
+"file": "bg-auction-menu.webp",
+"w": 900,
+"h": 506
+},
+"Becoming_the_Mayor": {
+"file": "becoming-the-mayor.webp",
+"w": 900,
+"h": 506
+},
+"Big_Spender@2x": {
+"file": "big-spender-2x.webp",
+"w": 289,
+"h": 291
+},
+"Bonuses~e08b33": {
+"file": "bonuses-e08b33.webp",
+"w": 900,
+"h": 506
+},
+"Building_Placement": {
+"file": "building-placement.webp",
+"w": 900,
+"h": 506
+},
+"Cancelling_Scans": {
+"file": "cancelling-scans.webp",
+"w": 900,
+"h": 506
+},
+"Control_Joints": {
+"file": "control-joints.webp",
+"w": 900,
+"h": 506
+},
+"Daily_Challenge_Blue_Banner": {
+"file": "daily-challenge-blue-banner.webp",
+"w": 900,
+"h": 222
+},
+"Daphnes_Deals": {
+"file": "daphnes-deals.webp",
+"w": 900,
+"h": 506
+},
+"DeepMode_Red_Valve_Button": {
+"file": "deepmode-red-valve-button.webp",
+"w": 275,
+"h": 275
+},
+"Desert_Area_Image": {
+"file": "desert-area-image.webp",
+"w": 710,
+"h": 578
+},
+"Dynamite_Normal": {
+"file": "dynamite-normal.webp",
+"w": 383,
+"h": 440
+},
+"Fertile_Area_Image": {
+"file": "fertile-area-image.webp",
+"w": 700,
+"h": 580
+},
+"HigherLower_Banner": {
+"file": "higherlower-banner.webp",
+"w": 312,
+"h": 495
+},
+"HigherLower_Portret_v2": {
+"file": "higherlower-portret-v2.webp",
+"w": 400,
+"h": 450
+},
+"Horse_Wagon_Normal": {
+"file": "horse-wagon-normal.webp",
+"w": 129,
+"h": 147
+},
+"Horse_on_Pole": {
+"file": "horse-on-pole.webp",
+"w": 129,
+"h": 101
+},
+"Horses@2x": {
+"file": "horses-2x.webp",
+"w": 290,
+"h": 291
+},
+"Hot_Balloon": {
+"file": "hot-balloon.webp",
+"w": 498,
+"h": 900
+},
+"Ida_Small": {
+"file": "ida-small.webp",
+"w": 245,
+"h": 243
+},
+"Island_Area_Image": {
+"file": "island-area-image.webp",
+"w": 684,
+"h": 533
+},
+"Landauction_Paper": {
+"file": "landauction-paper.webp",
+"w": 599,
+"h": 900
+},
+"Left_Petrol_Company": {
+"file": "left-petrol-company.webp",
+"w": 507,
+"h": 900
+},
+"Left_and_Right_Deal": {
+"file": "left-and-right-deal.webp",
+"w": 900,
+"h": 506
+},
+"Left_factory@High": {
+"file": "left-factory-high.webp",
+"w": 404,
+"h": 716
+},
+"Locomotive": {
+"file": "locomotive.webp",
+"w": 836,
+"h": 296
+},
+"LongestPipeline@2x": {
+"file": "longestpipeline-2x.webp",
+"w": 289,
+"h": 291
+},
+"Losing_Heat": {
+"file": "losing-heat.webp",
+"w": 900,
+"h": 506
+},
+"Mayor_Menu_Book_And_Vases_Shelf": {
+"file": "mayor-menu-book-and-vases-shelf.webp",
+"w": 636,
+"h": 422
+},
+"Mayors_Tips_Fog_of_Bore": {
+"file": "mayors-tips-fog-of-bore.webp",
+"w": 800,
+"h": 450
+},
+"Mayors_Tips_Horses_Help": {
+"file": "mayors-tips-horses-help.webp",
+"w": 800,
+"h": 450
+},
+"Mayors_Tips_Ruby_Ruby_Ruby": {
+"file": "mayors-tips-ruby-ruby-ruby.webp",
+"w": 800,
+"h": 450
+},
+"Mayors_Tips_Saving_up_water": {
+"file": "mayors-tips-saving-up-water.webp",
+"w": 800,
+"h": 450
+},
+"Mayors_Tips_Use_of_Water_Gauge": {
+"file": "mayors-tips-use-of-water-gauge.webp",
+"w": 800,
+"h": 450
+},
+"Mole@2x": {
+"file": "mole-2x.webp",
+"w": 290,
+"h": 291
+},
+"Mole_Normal": {
+"file": "mole-normal.webp",
+"w": 128,
+"h": 147
+},
+"Mountains_Area_Image": {
+"file": "mountains-area-image.webp",
+"w": 659,
+"h": 630
+},
+"Pedro_Small": {
+"file": "pedro-small.webp",
+"w": 199,
+"h": 245
+},
+"Plains_Area_Image": {
+"file": "plains-area-image.webp",
+"w": 707,
+"h": 583
+},
+"Research_Facility": {
+"file": "research-facility.webp",
+"w": 891,
+"h": 900
+},
+"Right_factory@High": {
+"file": "right-factory-high.webp",
+"w": 405,
+"h": 716
+},
+"Saloon_Building_ClosedDoor": {
+"file": "saloon-building-closeddoor.webp",
+"w": 757,
+"h": 704
+},
+"Scanner_Normal": {
+"file": "scanner-normal.webp",
+"w": 126,
+"h": 147
+},
+"SingleGame_Gas_Slider_Button": {
+"file": "singlegame-gas-slider-button.webp",
+"w": 139,
+"h": 141
+},
+"SingleGame_HardRock_Slider_Button": {
+"file": "singlegame-hardrock-slider-button.webp",
+"w": 209,
+"h": 212
+},
+"SingleGame_Lava_Slider_Button": {
+"file": "singlegame-lava-slider-button.webp",
+"w": 139,
+"h": 142
+},
+"SingleGame_Oild_Slider_Button": {
+"file": "singlegame-oild-slider-button.webp",
+"w": 139,
+"h": 142
+},
+"SingleGame_Stone_Slider_Button": {
+"file": "singlegame-stone-slider-button.webp",
+"w": 139,
+"h": 142
+},
+"SingleGame_Water_Slider_Button": {
+"file": "singlegame-water-slider-button.webp",
+"w": 209,
+"h": 212
+},
+"Spilling@2x": {
+"file": "spilling-2x.webp",
+"w": 308,
+"h": 313
+},
+"Stock_Auction~33b760": {
+"file": "stock-auction-33b760.webp",
+"w": 900,
+"h": 506
+},
+"Thermal_Distance": {
+"file": "thermal-distance.webp",
+"w": 900,
+"h": 506
+},
+"Thermal_don_t": {
+"file": "thermal-don-t.webp",
+"w": 735,
+"h": 405
+},
+"UNsold_Oil@2x": {
+"file": "unsold-oil-2x.webp",
+"w": 290,
+"h": 291
+},
+"Ultimate_profits": {
+"file": "ultimate-profits.webp",
+"w": 900,
+"h": 506
+},
+"Underground_Market~983aae": {
+"file": "underground-market-983aae.webp",
+"w": 900,
+"h": 506
+},
+"Using_Anthony": {
+"file": "using-anthony.webp",
+"w": 735,
+"h": 405
+},
+"Water_Efficiency_1_Still": {
+"file": "water-efficiency-1-still.webp",
+"w": 900,
+"h": 506
+},
+"ach-as-good-as-it-gets": {
+"file": "ach-as-good-as-it-gets.webp",
+"w": 64,
+"h": 64
+},
+"ach-big-spender": {
+"file": "ach-big-spender.webp",
+"w": 64,
+"h": 64
+},
+"ach-big-spiller": {
+"file": "ach-big-spiller.webp",
+"w": 64,
+"h": 64
+},
+"ach-boom-boom-boom-boom": {
+"file": "ach-boom-boom-boom-boom.webp",
+"w": 256,
+"h": 256
+},
+"ach-cake": {
+"file": "ach-cake.webp",
+"w": 64,
+"h": 64
+},
+"ach-cat-whisperer": {
+"file": "ach-cat-whisperer.webp",
+"w": 64,
+"h": 64
+},
+"ach-chasing-waterfalls": {
+"file": "ach-chasing-waterfalls.webp",
+"w": 256,
+"h": 256
+},
+"ach-digging-it": {
+"file": "ach-digging-it.webp",
+"w": 64,
+"h": 64
+},
+"ach-dove-hunt": {
+"file": "ach-dove-hunt.webp",
+"w": 64,
+"h": 64
+},
+"ach-dubious-deal": {
+"file": "ach-dubious-deal.webp",
+"w": 64,
+"h": 64
+},
+"ach-empty-milkshake": {
+"file": "ach-empty-milkshake.webp",
+"w": 64,
+"h": 64
+},
+"ach-expert": {
+"file": "ach-expert.webp",
+"w": 64,
+"h": 64
+},
+"ach-factory-man": {
+"file": "ach-factory-man.webp",
+"w": 64,
+"h": 64
+},
+"ach-filthy-rich": {
+"file": "ach-filthy-rich.webp",
+"w": 64,
+"h": 64
+},
+"ach-gasolina": {
+"file": "ach-gasolina.webp",
+"w": 256,
+"h": 256
+},
+"ach-good-deal": {
+"file": "ach-good-deal.webp",
+"w": 64,
+"h": 64
+},
+"ach-great-deal": {
+"file": "ach-great-deal.webp",
+"w": 64,
+"h": 64
+},
+"ach-juicy": {
+"file": "ach-juicy.webp",
+"w": 64,
+"h": 64
+},
+"ach-know-when-to-hold-em": {
+"file": "ach-know-when-to-hold-em.webp",
+"w": 256,
+"h": 256
+},
+"ach-magmificent": {
+"file": "ach-magmificent.webp",
+"w": 64,
+"h": 64
+},
+"ach-mayor-shareholder": {
+"file": "ach-mayor-shareholder.webp",
+"w": 64,
+"h": 64
+},
+"ach-methodical": {
+"file": "ach-methodical.webp",
+"w": 64,
+"h": 64
+},
+"ach-millionaire": {
+"file": "ach-millionaire.webp",
+"w": 64,
+"h": 64
+},
+"ach-oil-tycoon": {
+"file": "ach-oil-tycoon.webp",
+"w": 64,
+"h": 64
+},
+"ach-on-fire": {
+"file": "ach-on-fire.webp",
+"w": 64,
+"h": 64
+},
+"ach-overbidder": {
+"file": "ach-overbidder.webp",
+"w": 64,
+"h": 64
+},
+"ach-promising": {
+"file": "ach-promising.webp",
+"w": 64,
+"h": 64
+},
+"ach-ruby-ruby-ruby-ruby": {
+"file": "ach-ruby-ruby-ruby-ruby.webp",
+"w": 256,
+"h": 256
+},
+"ach-serious-money": {
+"file": "ach-serious-money.webp",
+"w": 64,
+"h": 64
+},
+"ach-shiny": {
+"file": "ach-shiny.webp",
+"w": 64,
+"h": 64
+},
+"ach-stablelized": {
+"file": "ach-stablelized.webp",
+"w": 64,
+"h": 64
+},
+"ach-taking-the-heat": {
+"file": "ach-taking-the-heat.webp",
+"w": 64,
+"h": 64
+},
+"ach-the-big-haul": {
+"file": "ach-the-big-haul.webp",
+"w": 64,
+"h": 64
+},
+"ach-theres-no-more-panic-in-this-town": {
+"file": "ach-theres-no-more-panic-in-this-town.webp",
+"w": 256,
+"h": 256
+},
+"ach-tip-top": {
+"file": "ach-tip-top.webp",
+"w": 64,
+"h": 64
+},
+"ach-tree-fiddy": {
+"file": "ach-tree-fiddy.webp",
+"w": 64,
+"h": 64
+},
+"ach-truly-madly-deeply": {
+"file": "ach-truly-madly-deeply.webp",
+"w": 256,
+"h": 256
+},
+"ach-workshopper": {
+"file": "ach-workshopper.webp",
+"w": 64,
+"h": 64
+},
+"ach-youre-the-best": {
+"file": "ach-youre-the-best.webp",
+"w": 256,
+"h": 256
+},
+"anim540_main_vulture_0": {
+"file": "anim540-main-vulture-0.webp",
+"w": 16,
+"h": 13
+},
+"anim_bird_sitting_0": {
+"file": "anim-bird-sitting-0.webp",
+"w": 14,
+"h": 14
+},
+"bkg_air_fertile_wide_1": {
+"file": "bkg-air-fertile-wide-1.webp",
+"w": 900,
+"h": 705
+},
+"bkg_air_hills_wide_1": {
+"file": "bkg-air-hills-wide-1.webp",
+"w": 900,
+"h": 705
+},
+"bkg_air_island_dlc_wide_1": {
+"file": "bkg-air-island-dlc-wide-1.webp",
+"w": 900,
+"h": 705
+},
+"bkg_air_snow_wide_1": {
+"file": "bkg-air-snow-wide-1.webp",
+"w": 900,
+"h": 705
+},
+"bkg_air_valley_wide_1": {
+"file": "bkg-air-valley-wide-1.webp",
+"w": 900,
+"h": 705
+},
+"bkg_collection": {
+"file": "bkg-collection.webp",
+"w": 900,
+"h": 506
+},
+"bkg_main_left": {
+"file": "bkg-main-left.webp",
+"w": 900,
+"h": 704
+},
+"bkg_mainstreet_dlc_left": {
+"file": "bkg-mainstreet-dlc-left.webp",
+"w": 900,
+"h": 705
+},
+"bkg_mainstreet_mp_left": {
+"file": "bkg-mainstreet-mp-left.webp",
+"w": 900,
+"h": 704
+},
+"bkg_mainstreet_underground_left": {
+"file": "bkg-mainstreet-underground-left.webp",
+"w": 900,
+"h": 705
+},
+"bkg_world": {
+"file": "bkg-world.webp",
+"w": 1600,
+"h": 1453
+},
+"bkg_world_dlc": {
+"file": "bkg-world-dlc.webp",
+"w": 1600,
+"h": 1453
+},
+"bkg_world_mp": {
+"file": "bkg-world-mp.webp",
+"w": 1600,
+"h": 1445
+},
+"bkg_world_underground": {
+"file": "bkg-world-underground.webp",
+"w": 1600,
+"h": 1451
+},
+"cliff_area_Image": {
+"file": "cliff-area-image.webp",
+"w": 702,
+"h": 526
+},
+"deepmode_area_image": {
+"file": "deepmode-area-image.webp",
+"w": 637,
+"h": 705
+},
+"dice_5": {
+"file": "dice-5.webp",
+"w": 129,
+"h": 129
+},
+"dice_6": {
+"file": "dice-6.webp",
+"w": 129,
+"h": 128
+},
+"elbow_planned": {
+"file": "elbow-planned.webp",
+"w": 58,
+"h": 58
+},
+"hud_dynamite": {
+"file": "hud-dynamite.webp",
+"w": 512,
+"h": 512
+},
+"refinery": {
+"file": "refinery.webp",
+"w": 1000,
+"h": 669
+},
+"rig": {
+"file": "rig.webp",
+"w": 114,
+"h": 184
+},
+"scene-deep": {
+"file": "scene-deep.webp",
+"w": 860,
+"h": 640
+},
+"scene-diamond": {
+"file": "scene-diamond.webp",
+"w": 860,
+"h": 430
+},
+"scene-gas": {
+"file": "scene-gas.webp",
+"w": 860,
+"h": 430
+},
+"scene-magma": {
+"file": "scene-magma.webp",
+"w": 860,
+"h": 430
+},
+"scene-pipes": {
+"file": "scene-pipes.webp",
+"w": 860,
+"h": 430
+},
+"scene-rig": {
+"file": "scene-rig.webp",
+"w": 860,
+"h": 430
+},
+"scene-rock": {
+"file": "scene-rock.webp",
+"w": 860,
+"h": 430
+},
+"scene-search": {
+"file": "scene-search.webp",
+"w": 860,
+"h": 430
+},
+"scene-spill": {
+"file": "scene-spill.webp",
+"w": 860,
+"h": 430
+},
+"scene-water": {
+"file": "scene-water.webp",
+"w": 860,
+"h": 430
+},
+"silo": {
+"file": "silo.webp",
+"w": 375,
+"h": 225
+},
+"spr_artefact_dinodna_full_0": {
+"file": "spr-artefact-dinodna-full-0.webp",
+"w": 124,
+"h": 90
+},
+"spr_artefact_dinoskull_full_0": {
+"file": "spr-artefact-dinoskull-full-0.webp",
+"w": 296,
+"h": 186
+},
+"spr_artefact_goldnugget_full_0": {
+"file": "spr-artefact-goldnugget-full-0.webp",
+"w": 117,
+"h": 91
+},
+"spr_artefact_olmecshead_full_0": {
+"file": "spr-artefact-olmecshead-full-0.webp",
+"w": 139,
+"h": 171
+},
+"spr_artefact_quartz_full_0": {
+"file": "spr-artefact-quartz-full-0.webp",
+"w": 164,
+"h": 157
+},
+"spr_artefact_sabertooth_full_0": {
+"file": "spr-artefact-sabertooth-full-0.webp",
+"w": 149,
+"h": 165
+},
+"spr_artefact_silverore_full_0": {
+"file": "spr-artefact-silverore-full-0.webp",
+"w": 101,
+"h": 96
+},
+"spr_artefact_spearhead_full_0": {
+"file": "spr-artefact-spearhead-full-0.webp",
+"w": 71,
+"h": 156
+},
+"spr_artefact_tribalvase_full_0": {
+"file": "spr-artefact-tribalvase-full-0.webp",
+"w": 254,
+"h": 195
+},
+"spr_bank_building_0": {
+"file": "spr-bank-building-0.webp",
+"w": 404,
+"h": 411
+},
+"spr_bear_eyes_0": {
+"file": "spr-bear-eyes-0.webp",
+"w": 88,
+"h": 16
+},
+"spr_curlicue_bank_coins_0": {
+"file": "spr-curlicue-bank-coins-0.webp",
+"w": 159,
+"h": 51
+},
+"spr_diamond_ore_0": {
+"file": "spr-diamond-ore-0.webp",
+"w": 35,
+"h": 49
+},
+"spr_dowser_front_0": {
+"file": "spr-dowser-front-0.webp",
+"w": 66,
+"h": 150
+},
+"spr_factory_building_0": {
+"file": "spr-factory-building-0.webp",
+"w": 609,
+"h": 362
+},
+"spr_hud_diamond_0": {
+"file": "spr-hud-diamond-0.webp",
+"w": 159,
+"h": 125
+},
+"spr_hud_ruby": {
+"file": "spr-hud-ruby.webp",
+"w": 257,
+"h": 185
+},
+"spr_invention_branch_2_0": {
+"file": "spr-invention-branch-2-0.webp",
+"w": 117,
+"h": 146
+},
+"spr_invention_branch_3_0": {
+"file": "spr-invention-branch-3-0.webp",
+"w": 147,
+"h": 146
+},
+"spr_invention_company_switch_speed_1": {
+"file": "spr-invention-company-switch-speed-1.webp",
+"w": 90,
+"h": 132
+},
+"spr_invention_company_switch_speed_2": {
+"file": "spr-invention-company-switch-speed-2.webp",
+"w": 90,
+"h": 132
+},
+"spr_invention_dowser_depth_2_0": {
+"file": "spr-invention-dowser-depth-2-0.webp",
+"w": 136,
+"h": 142
+},
+"spr_invention_dowser_depth_3_0": {
+"file": "spr-invention-dowser-depth-3-0.webp",
+"w": 136,
+"h": 143
+},
+"spr_invention_dowser_speed_2_0": {
+"file": "spr-invention-dowser-speed-2-0.webp",
+"w": 146,
+"h": 146
+},
+"spr_invention_dowser_speed_3_0": {
+"file": "spr-invention-dowser-speed-3-0.webp",
+"w": 112,
+"h": 161
+},
+"spr_invention_elbow_left_0": {
+"file": "spr-invention-elbow-left-0.webp",
+"w": 135,
+"h": 152
+},
+"spr_invention_elbow_right_0": {
+"file": "spr-invention-elbow-right-0.webp",
+"w": 135,
+"h": 152
+},
+"spr_invention_elbow_thermal_1_0": {
+"file": "spr-invention-elbow-thermal-1-0.webp",
+"w": 85,
+"h": 167
+},
+"spr_invention_elbow_thermal_2_0": {
+"file": "spr-invention-elbow-thermal-2-0.webp",
+"w": 85,
+"h": 167
+},
+"spr_invention_elbow_thermal_3_0": {
+"file": "spr-invention-elbow-thermal-3-0.webp",
+"w": 85,
+"h": 167
+},
+"spr_invention_heat_conversion_0": {
+"file": "spr-invention-heat-conversion-0.webp",
+"w": 175,
+"h": 190
+},
+"spr_invention_heat_conversion_2_0": {
+"file": "spr-invention-heat-conversion-2-0.webp",
+"w": 175,
+"h": 200
+},
+"spr_invention_heat_growth_0": {
+"file": "spr-invention-heat-growth-0.webp",
+"w": 176,
+"h": 119
+},
+"spr_invention_heat_growth_2_0": {
+"file": "spr-invention-heat-growth-2-0.webp",
+"w": 180,
+"h": 133
+},
+"spr_invention_heat_resistance_0": {
+"file": "spr-invention-heat-resistance-0.webp",
+"w": 133,
+"h": 154
+},
+"spr_invention_heat_resistance_2_0": {
+"file": "spr-invention-heat-resistance-2-0.webp",
+"w": 204,
+"h": 171
+},
+"spr_invention_mole_0": {
+"file": "spr-invention-mole-0.webp",
+"w": 122,
+"h": 103
+},
+"spr_invention_mole_cells_2_0": {
+"file": "spr-invention-mole-cells-2-0.webp",
+"w": 144,
+"h": 152
+},
+"spr_invention_mole_cells_3_0": {
+"file": "spr-invention-mole-cells-3-0.webp",
+"w": 147,
+"h": 152
+},
+"spr_invention_mole_diamond_0": {
+"file": "spr-invention-mole-diamond-0.webp",
+"w": 194,
+"h": 112
+},
+"spr_invention_mole_gas_0": {
+"file": "spr-invention-mole-gas-0.webp",
+"w": 175,
+"h": 138
+},
+"spr_invention_mole_lava_0": {
+"file": "spr-invention-mole-lava-0.webp",
+"w": 204,
+"h": 177
+},
+"spr_invention_mole_range_1": {
+"file": "spr-invention-mole-range-1.webp",
+"w": 119,
+"h": 123
+},
+"spr_invention_mole_range_2": {
+"file": "spr-invention-mole-range-2.webp",
+"w": 119,
+"h": 124
+},
+"spr_invention_mole_speed_2_0": {
+"file": "spr-invention-mole-speed-2-0.webp",
+"w": 155,
+"h": 87
+},
+"spr_invention_mole_speed_3_0": {
+"file": "spr-invention-mole-speed-3-0.webp",
+"w": 174,
+"h": 87
+},
+"spr_invention_mole_water_0": {
+"file": "spr-invention-mole-water-0.webp",
+"w": 101,
+"h": 116
+},
+"spr_invention_pipe_2_0": {
+"file": "spr-invention-pipe-2-0.webp",
+"w": 170,
+"h": 152
+},
+"spr_invention_pipe_3_0": {
+"file": "spr-invention-pipe-3-0.webp",
+"w": 175,
+"h": 158
+},
+"spr_invention_pipe_reveal_range_1": {
+"file": "spr-invention-pipe-reveal-range-1.webp",
+"w": 128,
+"h": 120
+},
+"spr_invention_pipe_reveal_range_2": {
+"file": "spr-invention-pipe-reveal-range-2.webp",
+"w": 128,
+"h": 121
+},
+"spr_invention_refinery": {
+"file": "spr-invention-refinery.webp",
+"w": 131,
+"h": 116
+},
+"spr_invention_refinery_booster": {
+"file": "spr-invention-refinery-booster.webp",
+"w": 131,
+"h": 116
+},
+"spr_invention_refinery_durability_1": {
+"file": "spr-invention-refinery-durability-1.webp",
+"w": 131,
+"h": 125
+},
+"spr_invention_refinery_durability_2": {
+"file": "spr-invention-refinery-durability-2.webp",
+"w": 131,
+"h": 125
+},
+"spr_invention_refinery_efficiency_1": {
+"file": "spr-invention-refinery-efficiency-1.webp",
+"w": 131,
+"h": 124
+},
+"spr_invention_refinery_efficiency_2": {
+"file": "spr-invention-refinery-efficiency-2.webp",
+"w": 131,
+"h": 124
+},
+"spr_invention_rig_drill_0": {
+"file": "spr-invention-rig-drill-0.webp",
+"w": 149,
+"h": 152
+},
+"spr_invention_rig_speed_2_0": {
+"file": "spr-invention-rig-speed-2-0.webp",
+"w": 181,
+"h": 79
+},
+"spr_invention_rig_speed_3_0": {
+"file": "spr-invention-rig-speed-3-0.webp",
+"w": 182,
+"h": 79
+},
+"spr_invention_rig_timer_2_0": {
+"file": "spr-invention-rig-timer-2-0.webp",
+"w": 141,
+"h": 166
+},
+"spr_invention_rig_timer_3_0": {
+"file": "spr-invention-rig-timer-3-0.webp",
+"w": 142,
+"h": 165
+},
+"spr_invention_scanner_0": {
+"file": "spr-invention-scanner-0.webp",
+"w": 173,
+"h": 132
+},
+"spr_invention_scanner_size_2_0": {
+"file": "spr-invention-scanner-size-2-0.webp",
+"w": 173,
+"h": 132
+},
+"spr_invention_scanner_size_3_0": {
+"file": "spr-invention-scanner-size-3-0.webp",
+"w": 173,
+"h": 132
+},
+"spr_invention_silo_2_0": {
+"file": "spr-invention-silo-2-0.webp",
+"w": 141,
+"h": 119
+},
+"spr_invention_silo_3_0": {
+"file": "spr-invention-silo-3-0.webp",
+"w": 141,
+"h": 144
+},
+"spr_invention_supersilo_0": {
+"file": "spr-invention-supersilo-0.webp",
+"w": 188,
+"h": 144
+},
+"spr_invention_wagon_2_0": {
+"file": "spr-invention-wagon-2-0.webp",
+"w": 192,
+"h": 108
+},
+"spr_invention_wagon_3_0": {
+"file": "spr-invention-wagon-3-0.webp",
+"w": 185,
+"h": 106
+},
+"spr_invention_wagon_counter_0": {
+"file": "spr-invention-wagon-counter-0.webp",
+"w": 143,
+"h": 148
+},
+"spr_invention_wagon_herd_2_0": {
+"file": "spr-invention-wagon-herd-2-0.webp",
+"w": 196,
+"h": 162
+},
+"spr_invention_wagon_herd_3_0": {
+"file": "spr-invention-wagon-herd-3-0.webp",
+"w": 192,
+"h": 161
+},
+"spr_invention_water_drill": {
+"file": "spr-invention-water-drill.webp",
+"w": 122,
+"h": 130
+},
+"spr_invention_water_drill_efficiency_2": {
+"file": "spr-invention-water-drill-efficiency-2.webp",
+"w": 123,
+"h": 128
+},
+"spr_portrait_anthony_0": {
+"file": "spr-portrait-anthony-0.webp",
+"w": 181,
+"h": 252
+},
+"spr_portrait_barney_0": {
+"file": "spr-portrait-barney-0.webp",
+"w": 242,
+"h": 244
+},
+"spr_portrait_blanche_0": {
+"file": "spr-portrait-blanche-0.webp",
+"w": 210,
+"h": 239
+},
+"spr_portrait_cat_0": {
+"file": "spr-portrait-cat-0.webp",
+"w": 228,
+"h": 239
+},
+"spr_portrait_daisy_0": {
+"file": "spr-portrait-daisy-0.webp",
+"w": 185,
+"h": 244
+},
+"spr_portrait_daphne_0": {
+"file": "spr-portrait-daphne-0.webp",
+"w": 199,
+"h": 244
+},
+"spr_portrait_edward_0": {
+"file": "spr-portrait-edward-0.webp",
+"w": 243,
+"h": 244
+},
+"spr_portrait_fred_0": {
+"file": "spr-portrait-fred-0.webp",
+"w": 190,
+"h": 256
+},
+"spr_portrait_guy2_0": {
+"file": "spr-portrait-guy2-0.webp",
+"w": 222,
+"h": 245
+},
+"spr_portrait_guy3_0": {
+"file": "spr-portrait-guy3-0.webp",
+"w": 239,
+"h": 209
+},
+"spr_portrait_henry_0": {
+"file": "spr-portrait-henry-0.webp",
+"w": 252,
+"h": 236
+},
+"spr_portrait_jack_0": {
+"file": "spr-portrait-jack-0.webp",
+"w": 229,
+"h": 252
+},
+"spr_portrait_jill_0": {
+"file": "spr-portrait-jill-0.webp",
+"w": 196,
+"h": 219
+},
+"spr_portrait_jimbob_0": {
+"file": "spr-portrait-jimbob-0.webp",
+"w": 218,
+"h": 244
+},
+"spr_portrait_joshua_0": {
+"file": "spr-portrait-joshua-0.webp",
+"w": 255,
+"h": 248
+},
+"spr_portrait_kyle_0": {
+"file": "spr-portrait-kyle-0.webp",
+"w": 171,
+"h": 244
+},
+"spr_portrait_larry_0": {
+"file": "spr-portrait-larry-0.webp",
+"w": 215,
+"h": 244
+},
+"spr_portrait_lisa_0": {
+"file": "spr-portrait-lisa-0.webp",
+"w": 210,
+"h": 243
+},
+"spr_portrait_mabel": {
+"file": "spr-portrait-mabel.webp",
+"w": 219,
+"h": 249
+},
+"spr_portrait_maeve_0": {
+"file": "spr-portrait-maeve-0.webp",
+"w": 229,
+"h": 250
+},
+"spr_portrait_mayor2_0": {
+"file": "spr-portrait-mayor2-0.webp",
+"w": 192,
+"h": 258
+},
+"spr_portrait_mayor_0": {
+"file": "spr-portrait-mayor-0.webp",
+"w": 227,
+"h": 244
+},
+"spr_portrait_mayortrain_0": {
+"file": "spr-portrait-mayortrain-0.webp",
+"w": 217,
+"h": 250
+},
+"spr_portrait_onno_0": {
+"file": "spr-portrait-onno-0.webp",
+"w": 220,
+"h": 231
+},
+"spr_portrait_raynor_0": {
+"file": "spr-portrait-raynor-0.webp",
+"w": 182,
+"h": 246
+},
+"spr_portrait_ricardo_0": {
+"file": "spr-portrait-ricardo-0.webp",
+"w": 220,
+"h": 244
+},
+"spr_portrait_thorpe": {
+"file": "spr-portrait-thorpe.webp",
+"w": 258,
+"h": 248
+},
+"spr_portrait_underground_deeper": {
+"file": "spr-portrait-underground-deeper.webp",
+"w": 240,
+"h": 243
+},
+"spr_portrait_underground_dynamite": {
+"file": "spr-portrait-underground-dynamite.webp",
+"w": 226,
+"h": 233
+},
+"spr_portrait_underground_mayor": {
+"file": "spr-portrait-underground-mayor.webp",
+"w": 217,
+"h": 246
+},
+"spr_portrait_underground_saloon": {
+"file": "spr-portrait-underground-saloon.webp",
+"w": 227,
+"h": 250
+},
+"spr_portrait_underground_water": {
+"file": "spr-portrait-underground-water.webp",
+"w": 236,
+"h": 239
+},
+"spr_portrait_william_0": {
+"file": "spr-portrait-william-0.webp",
+"w": 196,
+"h": 256
+},
+"spr_stable_building_0": {
+"file": "spr-stable-building-0.webp",
+"w": 474,
+"h": 403
+},
+"spr_ticket_saloon_philip_0": {
+"file": "spr-ticket-saloon-philip-0.webp",
+"w": 470,
+"h": 155
+},
+"spr_townhall_building_0": {
+"file": "spr-townhall-building-0.webp",
+"w": 391,
+"h": 339
+},
+"spr_underground_building_0": {
+"file": "spr-underground-building-0.webp",
+"w": 231,
+"h": 233
+},
+"spr_warehouse_building_0": {
+"file": "spr-warehouse-building-0.webp",
+"w": 183,
+"h": 253
+},
+"spr_workshop_building_0": {
+"file": "spr-workshop-building-0.webp",
+"w": 478,
+"h": 389
+},
+"street-anthonys": {
+"file": "street-anthonys.webp",
+"w": 231,
+"h": 233
+},
+"street-balloon": {
+"file": "street-balloon.webp",
+"w": 332,
+"h": 600
+},
+"street-bank": {
+"file": "street-bank.webp",
+"w": 393,
+"h": 400
+},
+"street-dice": {
+"file": "street-dice.webp",
+"w": 423,
+"h": 410
+},
+"street-factory": {
+"file": "street-factory.webp",
+"w": 505,
+"h": 300
+},
+"street-left": {
+"file": "street-left.webp",
+"w": 271,
+"h": 480
+},
+"street-newhall": {
+"file": "street-newhall.webp",
+"w": 254,
+"h": 234
+},
+"street-research": {
+"file": "street-research.webp",
+"w": 426,
+"h": 430
+},
+"street-saloon": {
+"file": "street-saloon.webp",
+"w": 409,
+"h": 380
+},
+"street-shed": {
+"file": "street-shed.webp",
+"w": 183,
+"h": 253
+},
+"street-stable": {
+"file": "street-stable.webp",
+"w": 459,
+"h": 390
+},
+"street-townhall": {
+"file": "street-townhall.webp",
+"w": 391,
+"h": 339
+},
+"street-workshop": {
+"file": "street-workshop.webp",
+"w": 478,
+"h": 389
+},
+"supersilo": {
+"file": "supersilo.webp",
+"w": 750,
+"h": 250
+},
+"town-night": {
+"file": "town-night.webp",
+"w": 2359,
+"h": 260
+},
+"ui-btn": {
+"file": "ui-btn.webp",
+"w": 165,
+"h": 63
+},
+"ui-btn-on": {
+"file": "ui-btn-on.webp",
+"w": 165,
+"h": 63
+},
+"ui-bubble": {
+"file": "ui-bubble.webp",
+"w": 329,
+"h": 44
+},
+"ui-dirt": {
+"file": "ui-dirt.webp",
+"w": 1920,
+"h": 346
+},
+"ui-divider": {
+"file": "ui-divider.webp",
+"w": 1000,
+"h": 15
+},
+"ui-field": {
+"file": "ui-field.webp",
+"w": 240,
+"h": 69
+},
+"ui-find": {
+"file": "ui-find.webp",
+"w": 48,
+"h": 48
+},
+"ui-frame-bank": {
+"file": "ui-frame-bank.webp",
+"w": 236,
+"h": 236
+},
+"ui-frame-factory": {
+"file": "ui-frame-factory.webp",
+"w": 236,
+"h": 236
+},
+"ui-frame-generic": {
+"file": "ui-frame-generic.webp",
+"w": 236,
+"h": 236
+},
+"ui-frame-saloon": {
+"file": "ui-frame-saloon.webp",
+"w": 236,
+"h": 236
+},
+"ui-frame-stable": {
+"file": "ui-frame-stable.webp",
+"w": 236,
+"h": 236
+},
+"ui-frame-townhall": {
+"file": "ui-frame-townhall.webp",
+"w": 236,
+"h": 236
+},
+"ui-frame-workshop": {
+"file": "ui-frame-workshop.webp",
+"w": 236,
+"h": 236
+},
+"ui-paper": {
+"file": "ui-paper.webp",
+"w": 417,
+"h": 357
+},
+"ui-photo": {
+"file": "ui-photo.webp",
+"w": 190,
+"h": 190
+},
+"ui-planks": {
+"file": "ui-planks.webp",
+"w": 960,
+"h": 541
+},
+"ui-plate": {
+"file": "ui-plate.webp",
+"w": 213,
+"h": 48
+},
+"ui-sky": {
+"file": "ui-sky.webp",
+"w": 2400,
+"h": 644
+},
+"ui-ticket": {
+"file": "ui-ticket.webp",
+"w": 237,
+"h": 78
+},
+"ui-wanted": {
+"file": "ui-wanted.webp",
+"w": 344,
+"h": 343
+},
+"vulcano_area_image": {
+"file": "vulcano-area-image.webp",
+"w": 665,
+"h": 624
+}
+}
+}

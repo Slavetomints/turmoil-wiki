@@ -1,0 +1,130 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": 0,
+   "kind": "portrait",
+   "name": "Blanche"
+  },
+  {
+   "id": 1,
+   "kind": "portrait",
+   "name": "Blanche"
+  },
+  {
+   "id": 2,
+   "kind": "portrait",
+   "name": "Daisy"
+  },
+  {
+   "id": 3,
+   "kind": "portrait",
+   "name": "Henry"
+  },
+  {
+   "id": 4,
+   "kind": "portrait",
+   "name": "Ida"
+  },
+  {
+   "id": 5,
+   "kind": "portrait",
+   "name": "Isabelle"
+  },
+  {
+   "id": 6,
+   "kind": "portrait",
+   "name": "Jim Bob"
+  },
+  {
+   "id": 7,
+   "kind": "portrait",
+   "name": "Joshua"
+  },
+  {
+   "id": 8,
+   "kind": "portrait",
+   "name": "Joshua"
+  },
+  {
+   "id": 9,
+   "kind": "portrait",
+   "name": "Kai"
+  },
+  {
+   "id": 10,
+   "kind": "portrait",
+   "name": "Larry"
+  },
+  {
+   "id": 11,
+   "kind": "portrait",
+   "name": "Lisa"
+  },
+  {
+   "id": 12,
+   "kind": "portrait",
+   "name": "Pedro"
+  },
+  {
+   "id": 13,
+   "kind": "portrait",
+   "name": "Ricardo"
+  },
+  {
+   "id": 14,
+   "kind": "frame",
+   "name": "Standard"
+  },
+  {
+   "id": 15,
+   "kind": "frame",
+   "name": "Fossil"
+  },
+  {
+   "id": 16,
+   "kind": "frame",
+   "name": "Golden"
+  },
+  {
+   "id": 17,
+   "kind": "frame",
+   "name": "Lab"
+  },
+  {
+   "id": 18,
+   "kind": "frame",
+   "name": "Money"
+  },
+  {
+   "id": 19,
+   "kind": "frame",
+   "name": "Pipe"
+  },
+  {
+   "id": 20,
+   "kind": "frame",
+   "name": "Prison"
+  },
+  {
+   "id": 21,
+   "kind": "frame",
+   "name": "Rock"
+  },
+  {
+   "id": 22,
+   "kind": "frame",
+   "name": "Stamp"
+  },
+  {
+   "id": 23,
+   "kind": "frame",
+   "name": "Farm"
+  },
+  {
+   "id": 24,
+   "kind": "frame",
+   "name": "Wanted"
+  }
+ ]
+}

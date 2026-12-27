@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<h1>Turmoil, by the numbers</h1>
+<p>Every price, flow rate, auction rule and map in Turmoil {{ site.game_version }}, straight from the game files.</p>
+<ul class="tickets">{% assign doors = "achievements|Achievements|ach-cake,people|People|spr_portrait_daisy_0,guides|Guides|spr_invention_dowser_depth_2_0,auctions|Auctions|BG_auction_menu,maps|Maps|bkg_world,versions|Game versions|Locomotive" | split: "," %}{% for d in doors %}{% assign p = d | split: "|" %}{% for x in site.data.parts %}{% if x.id == p[0] %}<li><a href="{{ x.url | relative_url }}"><i>{{ p[2] | art: "", "", 56 }}</i><span><b>{{ p[1] }}</b><span>{{ x.size }} {% if x.size == 1 %}page{% else %}pages{% endif %}</span></span></a></li>{% endif %}{% endfor %}{% endfor %}</ul>
+<h2>Start here</h2><ul class="cols">{% for g in site.data.lists.guides %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a></li>{% endfor %}</ul>
+<h2>Work it out</h2><ul class="cols">{% for g in site.data.lists.calculators %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a></li>{% endfor %}</ul>

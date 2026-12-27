@@ -1,0 +1,3186 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": "pipe-width-2",
+   "key": "pipe_2",
+   "name": "Width 2",
+   "group": "Pipe",
+   "text": "I’ve found a way to increase the capacity of pipes. Highly recommended!",
+   "intro": null,
+   "art": "spr_invention_pipe_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 7500,
+     "level": 2,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeOilTransfer",
+       "tier": 1,
+       "before": 11.7,
+       "after": 35.1
+      },
+      {
+       "field": "PipeGasTransfer",
+       "tier": 1,
+       "before": 11.7,
+       "after": 17
+      }
+     ]
+    },
+    "thio": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeOilTransfer",
+       "tier": 1,
+       "before": 11.7,
+       "after": 35.1
+      },
+      {
+       "field": "PipeGasTransfer",
+       "tier": 1,
+       "before": 11.7,
+       "after": 17
+      }
+     ]
+    },
+    "underground": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeOilTransfer",
+       "tier": 1,
+       "before": 11.7,
+       "after": 35.1
+      },
+      {
+       "field": "PipeGasTransfer",
+       "tier": 1,
+       "before": 11.7,
+       "after": 17
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 3750,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeOilTransfer",
+       "tier": 1,
+       "before": 11.7,
+       "after": 35.1
+      },
+      {
+       "field": "PipeGasTransfer",
+       "tier": 1,
+       "before": 11.7,
+       "after": 17
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "pipe-width-3",
+   "key": "pipe_3",
+   "name": "Width 3",
+   "group": "Pipe",
+   "text": "If you want to mine the entire field in moments, use my technology to widen pipes.",
+   "intro": null,
+   "art": "spr_invention_pipe_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 2,
+     "needs": [
+      "pipe_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeOilTransfer",
+       "tier": 2,
+       "before": 35.1,
+       "after": 78
+      },
+      {
+       "field": "PipeGasTransfer",
+       "tier": 2,
+       "before": 17,
+       "after": 25
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "pipe_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeOilTransfer",
+       "tier": 2,
+       "before": 35.1,
+       "after": 78
+      },
+      {
+       "field": "PipeGasTransfer",
+       "tier": 2,
+       "before": 17,
+       "after": 25
+      }
+     ]
+    },
+    "underground": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "pipe_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeOilTransfer",
+       "tier": 2,
+       "before": 35.1,
+       "after": 78
+      },
+      {
+       "field": "PipeGasTransfer",
+       "tier": 2,
+       "before": 17,
+       "after": 25
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 7500,
+     "level": 1,
+     "needs": [
+      "pipe_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeOilTransfer",
+       "tier": 2,
+       "before": 35.1,
+       "after": 78
+      },
+      {
+       "field": "PipeGasTransfer",
+       "tier": 2,
+       "before": 17,
+       "after": 25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "silo-size-2",
+   "key": "silo_2",
+   "name": "Size 2",
+   "group": "Silo",
+   "text": "It turns out you can build an extra layer on top of an existing silo, to make it bigger.",
+   "intro": null,
+   "art": "spr_invention_silo_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 7500,
+     "level": 2,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SiloPrice",
+       "tier": 1,
+       "before": 250,
+       "after": 100
+      },
+      {
+       "field": "SiloOilStorage",
+       "tier": 1,
+       "before": 1950,
+       "after": 2665
+      }
+     ]
+    },
+    "thio": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SiloPrice",
+       "tier": 1,
+       "before": 250,
+       "after": 100
+      },
+      {
+       "field": "SiloOilStorage",
+       "tier": 1,
+       "before": 1950,
+       "after": 2665
+      }
+     ]
+    },
+    "underground": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SiloPrice",
+       "tier": 1,
+       "before": 250,
+       "after": 100
+      },
+      {
+       "field": "SiloOilStorage",
+       "tier": 1,
+       "before": 1950,
+       "after": 2665
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 3750,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SiloPrice",
+       "tier": 1,
+       "before": 250,
+       "after": 100
+      },
+      {
+       "field": "SiloOilStorage",
+       "tier": 1,
+       "before": 1950,
+       "after": 2665
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "silo-size-3",
+   "key": "silo_3",
+   "name": "Size 3",
+   "group": "Silo",
+   "text": "I have calculated the maximum height silos can have, and this is the result.",
+   "intro": null,
+   "art": "spr_invention_silo_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 2,
+     "needs": [
+      "silo_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SiloOilStorage",
+       "tier": 2,
+       "before": 2665,
+       "after": 3380
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "silo_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SiloOilStorage",
+       "tier": 2,
+       "before": 2665,
+       "after": 3380
+      }
+     ]
+    },
+    "underground": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "silo_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SiloOilStorage",
+       "tier": 2,
+       "before": 2665,
+       "after": 3380
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 7500,
+     "level": 1,
+     "needs": [
+      "silo_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SiloOilStorage",
+       "tier": 2,
+       "before": 2665,
+       "after": 3380
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rig-timer-2",
+   "key": "rig_timer_2",
+   "name": "Timer 2",
+   "group": "Rig",
+   "text": "Rigs are now better resistant against high pressures, so they are less likely to spill.",
+   "intro": null,
+   "art": "spr_invention_rig_timer_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 20000,
+     "level": 2,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigTimer",
+       "tier": 0,
+       "before": 6.6,
+       "after": 9.3
+      }
+     ]
+    },
+    "thio": {
+     "price": 20000,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigTimer",
+       "tier": 0,
+       "before": 6.6,
+       "after": 9.3
+      }
+     ]
+    },
+    "underground": {
+     "price": 20000,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigTimer",
+       "tier": 0,
+       "before": 6.6,
+       "after": 9.3
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 10000,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigTimer",
+       "tier": 0,
+       "before": 6.6,
+       "after": 9.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rig-timer-3",
+   "key": "rig_timer_3",
+   "name": "Timer 3",
+   "group": "Rig",
+   "text": "Rig pressure resistance has been fully optimized. It will now take very long before they spill.",
+   "intro": null,
+   "art": "spr_invention_rig_timer_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 30000,
+     "level": 2,
+     "needs": [
+      "rig_timer_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigTimer",
+       "tier": 0,
+       "before": 9.3,
+       "after": 13.0
+      }
+     ]
+    },
+    "thio": {
+     "price": 30000,
+     "level": 1,
+     "needs": [
+      "rig_timer_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigTimer",
+       "tier": 0,
+       "before": 9.3,
+       "after": 13.0
+      }
+     ]
+    },
+    "underground": {
+     "price": 30000,
+     "level": 1,
+     "needs": [
+      "rig_timer_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigTimer",
+       "tier": 0,
+       "before": 9.3,
+       "after": 13.0
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "rig_timer_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigTimer",
+       "tier": 0,
+       "before": 9.3,
+       "after": 13.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "joint-branch-2",
+   "key": "branch_2",
+   "name": "Branch 2",
+   "group": "Joint",
+   "text": "I modified the joints between pipes, so you can now connect three pipes to each joint.",
+   "intro": null,
+   "art": "spr_invention_branch_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 12500,
+     "level": 2,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ElbowMaxBranch",
+       "tier": 0,
+       "before": 2,
+       "after": 3
+      }
+     ]
+    },
+    "thio": {
+     "price": 12500,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ElbowMaxBranch",
+       "tier": 0,
+       "before": 2,
+       "after": 3
+      }
+     ]
+    },
+    "underground": {
+     "price": 12500,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ElbowMaxBranch",
+       "tier": 0,
+       "before": 2,
+       "after": 3
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 6250,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ElbowMaxBranch",
+       "tier": 0,
+       "before": 2,
+       "after": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "joint-branch-3",
+   "key": "branch_3",
+   "name": "Branch 3",
+   "group": "Joint",
+   "text": "I optimized the joints between pipes, so you can now connect five pipes to each joint.",
+   "intro": null,
+   "art": "spr_invention_branch_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 25000,
+     "level": 2,
+     "needs": [
+      "branch_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ElbowMaxBranch",
+       "tier": 0,
+       "before": 3,
+       "after": 5
+      }
+     ]
+    },
+    "thio": {
+     "price": 25000,
+     "level": 1,
+     "needs": [
+      "branch_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ElbowMaxBranch",
+       "tier": 0,
+       "before": 3,
+       "after": 5
+      }
+     ]
+    },
+    "underground": {
+     "price": 25000,
+     "level": 1,
+     "needs": [
+      "branch_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ElbowMaxBranch",
+       "tier": 0,
+       "before": 3,
+       "after": 5
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 12500,
+     "level": 1,
+     "needs": [
+      "branch_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ElbowMaxBranch",
+       "tier": 0,
+       "before": 3,
+       "after": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "dowser-depth-2",
+   "key": "dowser_depth_2",
+   "name": "Depth 2",
+   "group": "Dowser",
+   "text": "I improved the dowsing rod, so dowsers can search deeper.",
+   "intro": null,
+   "art": "spr_invention_dowser_depth_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 7500,
+     "level": 3,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserMaxSearchDepthFactor",
+       "tier": 2,
+       "before": 0.52,
+       "after": 0.76
+      }
+     ]
+    },
+    "thio": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserMaxSearchDepthFactor",
+       "tier": 2,
+       "before": 0.52,
+       "after": 0.76
+      }
+     ]
+    },
+    "underground": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserMaxSearchDepthFactor",
+       "tier": 2,
+       "before": 0.52,
+       "after": 0.76
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 3750,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserMaxSearchDepthFactor",
+       "tier": 2,
+       "before": 0.52,
+       "after": 0.76
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "dowser-depth-3",
+   "key": "dowser_depth_3",
+   "name": "Depth 3",
+   "group": "Dowser",
+   "text": "I found out how to utilize the maximum depth of dowsing rods.",
+   "intro": null,
+   "art": "spr_invention_dowser_depth_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 3,
+     "needs": [
+      "dowser_depth_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserMaxSearchDepthFactor",
+       "tier": 0,
+       "before": 0.76,
+       "after": 1.0
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "dowser_depth_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserMaxSearchDepthFactor",
+       "tier": 0,
+       "before": 0.76,
+       "after": 1.0
+      }
+     ]
+    },
+    "underground": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "dowser_depth_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserMaxSearchDepthFactor",
+       "tier": 0,
+       "before": 0.76,
+       "after": 1.0
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 7500,
+     "level": 1,
+     "needs": [
+      "dowser_depth_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserMaxSearchDepthFactor",
+       "tier": 0,
+       "before": 0.76,
+       "after": 1.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "dowser-speed-2",
+   "key": "dowser_speed_2",
+   "name": "Speed 2",
+   "group": "Dowser",
+   "text": "Tired of dowsers taking forever? This will make them find oil faster.",
+   "intro": null,
+   "art": "spr_invention_dowser_speed_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 7500,
+     "level": 3,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserSpeed",
+       "tier": 0,
+       "before": 36,
+       "after": 54
+      }
+     ]
+    },
+    "thio": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserSpeed",
+       "tier": 0,
+       "before": 36,
+       "after": 54
+      }
+     ]
+    },
+    "underground": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserSpeed",
+       "tier": 0,
+       "before": 36,
+       "after": 54
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 3750,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserSpeed",
+       "tier": 0,
+       "before": 36,
+       "after": 54
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "dowser-speed-3",
+   "key": "dowser_speed_3",
+   "name": "Speed 3",
+   "group": "Dowser",
+   "text": "A good dowser is a fast dowser! Buy this for extra speed.",
+   "intro": null,
+   "art": "spr_invention_dowser_speed_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 3,
+     "needs": [
+      "dowser_speed_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserSpeed",
+       "tier": 0,
+       "before": 54,
+       "after": 72
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "dowser_speed_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserSpeed",
+       "tier": 0,
+       "before": 54,
+       "after": 72
+      }
+     ]
+    },
+    "underground": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "dowser_speed_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserSpeed",
+       "tier": 0,
+       "before": 54,
+       "after": 72
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 7500,
+     "level": 1,
+     "needs": [
+      "dowser_speed_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "DowserSpeed",
+       "tier": 0,
+       "before": 54,
+       "after": 72
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole",
+   "key": "mole",
+   "name": "Mole",
+   "group": "Mole",
+   "text": "Would you like to have this lovely mole? He’ll dig for you, but he’s kinda erratic.",
+   "intro": null,
+   "art": "spr_invention_mole_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 10000,
+     "level": 3,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MolePrice",
+       "tier": 0,
+       "before": -1,
+       "after": 100
+      }
+     ]
+    },
+    "thio": {
+     "price": 10000,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MolePrice",
+       "tier": 0,
+       "before": -1,
+       "after": 100
+      }
+     ]
+    },
+    "underground": {
+     "price": 10000,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MolePrice",
+       "tier": 0,
+       "before": -1,
+       "after": 100
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 5000,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MolePrice",
+       "tier": 0,
+       "before": -1,
+       "after": 100
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-cells-2",
+   "key": "mole_cells_2",
+   "name": "Cells 2",
+   "group": "Mole",
+   "text": "Moles will now uncover three more cells each.",
+   "intro": null,
+   "art": "spr_invention_mole_cells_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 10000,
+     "level": 3,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleCells",
+       "tier": 0,
+       "before": 6,
+       "after": 9
+      }
+     ]
+    },
+    "thio": {
+     "price": 10000,
+     "level": 1,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleCells",
+       "tier": 0,
+       "before": 6,
+       "after": 9
+      }
+     ]
+    },
+    "underground": {
+     "price": 10000,
+     "level": 1,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleCells",
+       "tier": 0,
+       "before": 6,
+       "after": 9
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 5000,
+     "level": 1,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleCells",
+       "tier": 0,
+       "before": 6,
+       "after": 9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-cells-3",
+   "key": "mole_cells_3",
+   "name": "Cells 3",
+   "group": "Mole",
+   "text": "Moles will now uncover 12 cells each instead of 9.",
+   "intro": null,
+   "art": "spr_invention_mole_cells_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 20000,
+     "level": 3,
+     "needs": [
+      "mole_cells_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleCells",
+       "tier": 0,
+       "before": 9,
+       "after": 12
+      }
+     ]
+    },
+    "thio": {
+     "price": 20000,
+     "level": 1,
+     "needs": [
+      "mole_cells_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleCells",
+       "tier": 0,
+       "before": 9,
+       "after": 12
+      }
+     ]
+    },
+    "underground": {
+     "price": 20000,
+     "level": 1,
+     "needs": [
+      "mole_cells_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleCells",
+       "tier": 0,
+       "before": 9,
+       "after": 12
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 10000,
+     "level": 1,
+     "needs": [
+      "mole_cells_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleCells",
+       "tier": 0,
+       "before": 9,
+       "after": 12
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-speed-2",
+   "key": "mole_speed_2",
+   "name": "Speed 2",
+   "group": "Mole",
+   "text": "Moles will now dig faster.",
+   "intro": null,
+   "art": "spr_invention_mole_speed_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 10000,
+     "level": 3,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSpeed",
+       "tier": 0,
+       "before": 16.2,
+       "after": 23.7
+      }
+     ]
+    },
+    "thio": {
+     "price": 10000,
+     "level": 1,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSpeed",
+       "tier": 0,
+       "before": 16.2,
+       "after": 23.7
+      }
+     ]
+    },
+    "underground": {
+     "price": 10000,
+     "level": 1,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSpeed",
+       "tier": 0,
+       "before": 16.2,
+       "after": 23.7
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 5000,
+     "level": 1,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSpeed",
+       "tier": 0,
+       "before": 16.2,
+       "after": 23.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-speed-3",
+   "key": "mole_speed_3",
+   "name": "Speed 3",
+   "group": "Mole",
+   "text": "Moles will dig even faster, and uncover cells faster.",
+   "intro": null,
+   "art": "spr_invention_mole_speed_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 20000,
+     "level": 3,
+     "needs": [
+      "mole_speed_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSpeed",
+       "tier": 0,
+       "before": 23.7,
+       "after": 31.2
+      }
+     ]
+    },
+    "thio": {
+     "price": 20000,
+     "level": 1,
+     "needs": [
+      "mole_speed_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSpeed",
+       "tier": 0,
+       "before": 23.7,
+       "after": 31.2
+      }
+     ]
+    },
+    "underground": {
+     "price": 20000,
+     "level": 1,
+     "needs": [
+      "mole_speed_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSpeed",
+       "tier": 0,
+       "before": 23.7,
+       "after": 31.2
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 10000,
+     "level": 1,
+     "needs": [
+      "mole_speed_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSpeed",
+       "tier": 0,
+       "before": 23.7,
+       "after": 31.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "scanner",
+   "key": "scanner",
+   "name": "Scanner",
+   "group": "Scanner",
+   "text": "If you want to know exactly what sits where under the surface, use the scanner.",
+   "intro": null,
+   "art": "spr_invention_scanner_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 25000,
+     "level": 3,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerBasePrice",
+       "tier": 0,
+       "before": -1,
+       "after": 100
+      }
+     ]
+    },
+    "thio": {
+     "price": 25000,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerBasePrice",
+       "tier": 0,
+       "before": -1,
+       "after": 100
+      }
+     ]
+    },
+    "underground": {
+     "price": 25000,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerBasePrice",
+       "tier": 0,
+       "before": -1,
+       "after": 100
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 15000,
+     "level": 1,
+     "needs": [],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerBasePrice",
+       "tier": 0,
+       "before": -1,
+       "after": 100
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "scanner-size-2",
+   "key": "scanner_size_2",
+   "name": "Size 2",
+   "group": "Scanner",
+   "text": "It turns out that much larger scans are possible.",
+   "intro": null,
+   "art": "spr_invention_scanner_size_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 3,
+     "needs": [
+      "scanner"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerMaxRadius",
+       "tier": 0,
+       "before": 41.9,
+       "after": 106.96
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "scanner"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerMaxRadius",
+       "tier": 0,
+       "before": 41.9,
+       "after": 106.96
+      }
+     ]
+    },
+    "underground": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "scanner"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerMaxRadius",
+       "tier": 0,
+       "before": 41.9,
+       "after": 106.96
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 7500,
+     "level": 1,
+     "needs": [
+      "scanner"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerMaxRadius",
+       "tier": 0,
+       "before": 41.9,
+       "after": 106.96
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "scanner-size-3",
+   "key": "scanner_size_3",
+   "name": "Size 3",
+   "group": "Scanner",
+   "text": "Scans of any size can now reliably be done!",
+   "intro": null,
+   "art": "spr_invention_scanner_size_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 3,
+     "needs": [
+      "scanner_size_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerMaxRadius",
+       "tier": 0,
+       "before": 106.96,
+       "after": 800
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "scanner_size_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerMaxRadius",
+       "tier": 0,
+       "before": 106.96,
+       "after": 800
+      }
+     ]
+    },
+    "underground": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "scanner_size_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerMaxRadius",
+       "tier": 0,
+       "before": 106.96,
+       "after": 800
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 12500,
+     "level": 1,
+     "needs": [
+      "scanner_size_2"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "ScannerMaxRadius",
+       "tier": 0,
+       "before": 106.96,
+       "after": 800
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "wagon-counter",
+   "key": "wagon_counter",
+   "name": "Counter",
+   "group": "Wagon",
+   "text": "Keep track of how many horses you have with this handy horse counter.",
+   "intro": null,
+   "art": "spr_invention_wagon_counter_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 5000,
+     "level": 4,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonShowCounter",
+       "tier": 0,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    },
+    "thio": {
+     "price": 5000,
+     "level": 1,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonShowCounter",
+       "tier": 0,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    },
+    "underground": {
+     "price": 5000,
+     "level": 1,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonShowCounter",
+       "tier": 0,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 2500,
+     "level": 1,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonShowCounter",
+       "tier": 0,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "wagon-size",
+   "key": "wagon_2",
+   "name": "Size",
+   "group": "Wagon",
+   "text": "This new training method makes the horses stronger, so they can pull larger wagons.",
+   "intro": null,
+   "art": "spr_invention_wagon_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 4,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonUpgradePrice",
+       "tier": 0,
+       "before": null,
+       "after": 750
+      },
+      {
+       "field": "WagonTransfer",
+       "tier": 1,
+       "before": 54.6,
+       "after": 132.6
+      },
+      {
+       "field": "WagonOilStorage",
+       "tier": 1,
+       "before": 195,
+       "after": 292.5
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonUpgradePrice",
+       "tier": 0,
+       "before": null,
+       "after": 750
+      },
+      {
+       "field": "WagonTransfer",
+       "tier": 1,
+       "before": 54.6,
+       "after": 132.6
+      },
+      {
+       "field": "WagonOilStorage",
+       "tier": 1,
+       "before": 195,
+       "after": 292.5
+      }
+     ]
+    },
+    "underground": {
+     "price": 15000,
+     "level": 1,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonUpgradePrice",
+       "tier": 0,
+       "before": null,
+       "after": 750
+      },
+      {
+       "field": "WagonTransfer",
+       "tier": 1,
+       "before": 54.6,
+       "after": 132.6
+      },
+      {
+       "field": "WagonOilStorage",
+       "tier": 1,
+       "before": 195,
+       "after": 292.5
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonUpgradePrice",
+       "tier": 0,
+       "before": null,
+       "after": 750
+      },
+      {
+       "field": "WagonTransfer",
+       "tier": 1,
+       "before": 54.6,
+       "after": 132.6
+      },
+      {
+       "field": "WagonOilStorage",
+       "tier": 1,
+       "before": 195,
+       "after": 292.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "wagon-speed",
+   "key": "wagon_3",
+   "name": "Speed",
+   "group": "Wagon",
+   "text": "I can train your horses so they can run much faster without spilling oil. Maximum efficiency!",
+   "intro": null,
+   "art": "spr_invention_wagon_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 25000,
+     "level": 4,
+     "needs": [
+      "wagon_2"
+     ],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonUpgradePrice",
+       "tier": 1,
+       "before": 750,
+       "after": 1000
+      },
+      {
+       "field": "WagonMaxSpeed",
+       "tier": 2,
+       "before": 60,
+       "after": 96
+      },
+      {
+       "field": "WagonAcceleration",
+       "tier": 2,
+       "before": 99,
+       "after": 180
+      },
+      {
+       "field": "WagonDeceleration",
+       "tier": 2,
+       "before": 450,
+       "after": 630
+      }
+     ]
+    },
+    "thio": {
+     "price": 25000,
+     "level": 1,
+     "needs": [
+      "wagon_2"
+     ],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonUpgradePrice",
+       "tier": 1,
+       "before": 750,
+       "after": 1000
+      },
+      {
+       "field": "WagonMaxSpeed",
+       "tier": 2,
+       "before": 60,
+       "after": 96
+      },
+      {
+       "field": "WagonAcceleration",
+       "tier": 2,
+       "before": 99,
+       "after": 180
+      },
+      {
+       "field": "WagonDeceleration",
+       "tier": 2,
+       "before": 450,
+       "after": 630
+      }
+     ]
+    },
+    "underground": {
+     "price": 25000,
+     "level": 1,
+     "needs": [
+      "wagon_2"
+     ],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonUpgradePrice",
+       "tier": 1,
+       "before": 750,
+       "after": 1000
+      },
+      {
+       "field": "WagonMaxSpeed",
+       "tier": 2,
+       "before": 60,
+       "after": 96
+      },
+      {
+       "field": "WagonAcceleration",
+       "tier": 2,
+       "before": 99,
+       "after": 180
+      },
+      {
+       "field": "WagonDeceleration",
+       "tier": 2,
+       "before": 450,
+       "after": 630
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 12500,
+     "level": 1,
+     "needs": [
+      "wagon_2"
+     ],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonUpgradePrice",
+       "tier": 1,
+       "before": 750,
+       "after": 1000
+      },
+      {
+       "field": "WagonMaxSpeed",
+       "tier": 2,
+       "before": 60,
+       "after": 96
+      },
+      {
+       "field": "WagonAcceleration",
+       "tier": 2,
+       "before": 99,
+       "after": 180
+      },
+      {
+       "field": "WagonDeceleration",
+       "tier": 2,
+       "before": 450,
+       "after": 630
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "wagon-herd-size-2",
+   "key": "wagon_herd_2",
+   "name": "Herd size 2",
+   "group": "Wagon",
+   "text": "I will buy 10 extra horses, so you can now have 25 of them!",
+   "intro": null,
+   "art": "spr_invention_wagon_herd_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 4,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonHerd",
+       "tier": 0,
+       "before": 15,
+       "after": 25
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonHerd",
+       "tier": 0,
+       "before": 15,
+       "after": 25
+      }
+     ]
+    },
+    "underground": {
+     "price": 15000,
+     "level": 1,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonHerd",
+       "tier": 0,
+       "before": 15,
+       "after": 25
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonHerd",
+       "tier": 0,
+       "before": 15,
+       "after": 25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "wagon-herd-size-3",
+   "key": "wagon_herd_3",
+   "name": "Herd size 3",
+   "group": "Wagon",
+   "text": "I will expand the stables with room for 15 extra horses, so you can now have 40 of them!",
+   "intro": null,
+   "art": "spr_invention_wagon_herd_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 30000,
+     "level": 4,
+     "needs": [
+      "wagon_herd_2"
+     ],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonHerd",
+       "tier": 0,
+       "before": 25,
+       "after": 40
+      }
+     ]
+    },
+    "thio": {
+     "price": 30000,
+     "level": 1,
+     "needs": [
+      "wagon_herd_2"
+     ],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonHerd",
+       "tier": 0,
+       "before": 25,
+       "after": 40
+      }
+     ]
+    },
+    "underground": {
+     "price": 30000,
+     "level": 1,
+     "needs": [
+      "wagon_herd_2"
+     ],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonHerd",
+       "tier": 0,
+       "before": 25,
+       "after": 40
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "wagon_herd_2"
+     ],
+     "shop": "stable",
+     "effects": [
+      {
+       "field": "WagonHerd",
+       "tier": 0,
+       "before": 25,
+       "after": 40
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rig-drill",
+   "key": "rig_rocks",
+   "name": "Drill",
+   "group": "Rig",
+   "text": "I have found a new drilling method, which allows you to drill through rocks.",
+   "intro": null,
+   "art": "spr_invention_rig_drill_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 30000,
+     "level": 9,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigDrillPrice",
+       "tier": 0,
+       "before": -1,
+       "after": 750
+      }
+     ]
+    },
+    "thio": {
+     "price": 30000,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigDrillPrice",
+       "tier": 0,
+       "before": -1,
+       "after": 750
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 15000,
+     "level": 2,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigDrillPrice",
+       "tier": 0,
+       "before": -1,
+       "after": 750
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "supersilo",
+   "key": "supersilo",
+   "name": "Supersilo",
+   "group": "Supersilo",
+   "text": "Combine two silos into a supersilo when they’re next to each other!",
+   "intro": null,
+   "art": "spr_invention_supersilo_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 35000,
+     "level": 24,
+     "needs": [
+      "silo_3"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SuperSiloPrice",
+       "tier": 0,
+       "before": -1,
+       "after": 750
+      }
+     ]
+    },
+    "thio": {
+     "price": 35000,
+     "level": 1,
+     "needs": [
+      "silo_3"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SuperSiloPrice",
+       "tier": 0,
+       "before": -1,
+       "after": 750
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 17500,
+     "level": 5,
+     "needs": [
+      "silo_3"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SuperSiloPrice",
+       "tier": 0,
+       "before": -1,
+       "after": 750
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "joint-thermal",
+   "key": "elbow_thermal",
+   "name": "Thermal",
+   "group": "Joint",
+   "text": "Activate all joints in a pipeline that encircles gas. This will cause the gas to expand!",
+   "intro": null,
+   "art": "spr_invention_elbow_thermal_1_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 60000,
+     "level": 30,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ThermalGasGrowth",
+       "tier": 0,
+       "before": 0,
+       "after": 54
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 25000,
+     "level": 9,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ThermalGasGrowth",
+       "tier": 0,
+       "before": 0,
+       "after": 54
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "joint-thermal-2",
+   "key": "elbow_thermal_2",
+   "name": "Thermal 2",
+   "group": "Joint",
+   "text": "Gas will expand faster using the thermal process.",
+   "intro": null,
+   "art": "spr_invention_elbow_thermal_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 30000,
+     "level": 30,
+     "needs": [
+      "elbow_thermal"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ThermalGasGrowth",
+       "tier": 0,
+       "before": 54,
+       "after": 75
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 12500,
+     "level": 9,
+     "needs": [
+      "elbow_thermal"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ThermalGasGrowth",
+       "tier": 0,
+       "before": 54,
+       "after": 75
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "joint-thermal-3",
+   "key": "elbow_thermal_3",
+   "name": "Thermal 3",
+   "group": "Joint",
+   "text": "Gas will expand even faster using the thermal process.",
+   "intro": null,
+   "art": "spr_invention_elbow_thermal_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 30000,
+     "level": 30,
+     "needs": [
+      "elbow_thermal_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ThermalGasGrowth",
+       "tier": 0,
+       "before": 75,
+       "after": 93
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 12500,
+     "level": 9,
+     "needs": [
+      "elbow_thermal_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "ThermalGasGrowth",
+       "tier": 0,
+       "before": 75,
+       "after": 93
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "link-left-link",
+   "key": "elbow_left",
+   "name": "Left link",
+   "group": "Link",
+   "text": "Use this link to transport gas underground to Left Inc. to boost the oil price.",
+   "intro": null,
+   "art": "spr_invention_elbow_left_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 30000,
+     "level": 19,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "CompanyElbowAvailable",
+       "tier": 0,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 12500,
+     "level": 5,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "CompanyElbowAvailable",
+       "tier": 0,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "link-right-link",
+   "key": "elbow_right",
+   "name": "Right link",
+   "group": "Link",
+   "text": "Use this link to transport gas underground to Right Inc. to boost the oil price.",
+   "intro": null,
+   "art": "spr_invention_elbow_right_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 30000,
+     "level": 19,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "CompanyElbowAvailable",
+       "tier": 1,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 12500,
+     "level": 5,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "CompanyElbowAvailable",
+       "tier": 1,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-gas",
+   "key": "mole_gas",
+   "name": "Gas",
+   "group": "Mole",
+   "text": "Moles will look for gas near every cell they uncover.",
+   "intro": null,
+   "art": "spr_invention_mole_gas_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 19,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleGasRadiusSquared",
+       "tier": 0,
+       "before": -1,
+       "after": 676
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleGasRadiusSquared",
+       "tier": 0,
+       "before": -1,
+       "after": 676
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 7500,
+     "level": 5,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleGasRadiusSquared",
+       "tier": 0,
+       "before": -1,
+       "after": 676
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-diamonds",
+   "key": "mole_diamond",
+   "name": "Diamonds",
+   "group": "Mole",
+   "text": "I can train moles so they can dig up diamonds.",
+   "intro": null,
+   "art": "spr_invention_mole_diamond_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 20000,
+     "level": 9,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MolePickupDiamond",
+       "tier": 0,
+       "before": -1,
+       "after": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rig-speed-2",
+   "key": "rig_speed_2",
+   "name": "Speed 2",
+   "group": "Rig",
+   "text": "It seems by changing the way of drilling, it is possible to drill faster.",
+   "intro": null,
+   "art": "spr_invention_rig_speed_2_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 15000,
+     "level": 30,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigSpeedPrice",
+       "tier": 0,
+       "before": null,
+       "after": 500
+      },
+      {
+       "field": "PipeDrillSpeed",
+       "tier": 1,
+       "before": 9,
+       "after": 15.75
+      }
+     ]
+    },
+    "thio": {
+     "price": 15000,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigSpeedPrice",
+       "tier": 0,
+       "before": null,
+       "after": 500
+      },
+      {
+       "field": "PipeDrillSpeed",
+       "tier": 1,
+       "before": 9,
+       "after": 15.75
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 7500,
+     "level": 1,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigSpeedPrice",
+       "tier": 0,
+       "before": null,
+       "after": 500
+      },
+      {
+       "field": "PipeDrillSpeed",
+       "tier": 1,
+       "before": 9,
+       "after": 15.75
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rig-speed-3",
+   "key": "rig_speed_3",
+   "name": "Speed 3",
+   "group": "Rig",
+   "text": "I found out how to the maximize the drilling speed. Do you want it?",
+   "intro": null,
+   "art": "spr_invention_rig_speed_3_0.png",
+   "campaigns": {
+    "turmoil": {
+     "price": 30000,
+     "level": 30,
+     "needs": [
+      "rig_speed_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigSpeedPrice",
+       "tier": 1,
+       "before": 500,
+       "after": 750
+      },
+      {
+       "field": "PipeDrillSpeed",
+       "tier": 2,
+       "before": 15.75,
+       "after": 27
+      }
+     ]
+    },
+    "thio": {
+     "price": 30000,
+     "level": 1,
+     "needs": [
+      "rig_speed_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigSpeedPrice",
+       "tier": 1,
+       "before": 500,
+       "after": 750
+      },
+      {
+       "field": "PipeDrillSpeed",
+       "tier": 2,
+       "before": 15.75,
+       "after": 27
+      }
+     ]
+    },
+    "turmoil_mpmap": {
+     "price": 15000,
+     "level": 1,
+     "needs": [
+      "rig_speed_2"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RigSpeedPrice",
+       "tier": 1,
+       "before": 500,
+       "after": 750
+      },
+      {
+       "field": "PipeDrillSpeed",
+       "tier": 2,
+       "before": 15.75,
+       "after": 27
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-treasures",
+   "key": "mole_artefact",
+   "name": "Treasures",
+   "group": "Mole",
+   "text": "With this upgrade, moles can dig up underground treasures!",
+   "intro": null,
+   "art": "spr_invention_mole_diamond_0.png",
+   "campaigns": {
+    "thio": {
+     "price": 10000,
+     "level": 4,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MolePickupArtifact",
+       "tier": 0,
+       "before": -1,
+       "after": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-magma",
+   "key": "mole_lava",
+   "name": "Magma",
+   "group": "Mole",
+   "text": "With this upgrade, moles will uncover magma if they're close to it.",
+   "intro": null,
+   "art": "spr_invention_mole_lava_0.png",
+   "campaigns": {
+    "thio": {
+     "price": 10000,
+     "level": 3,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleLavaRadiusSquared",
+       "tier": 0,
+       "before": -1,
+       "after": 1764
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "heat-resistance",
+   "key": "heat_resistance_1",
+   "name": "Heat Resistance",
+   "group": "Magma",
+   "text": "With heat resistance, you can drill straight through magma!",
+   "intro": null,
+   "art": "spr_invention_heat_resistance_0.png",
+   "campaigns": {
+    "thio": {
+     "price": 30000,
+     "level": 2,
+     "needs": [],
+     "shop": "shed",
+     "effects": [
+      {
+       "field": "HeatResistance",
+       "tier": 0,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "conductivity",
+   "key": "heat_resistance_2",
+   "name": "Conductivity",
+   "group": "Magma",
+   "text": "Connect your pipe network to magma, and the heat will speed up the oil flow!",
+   "intro": null,
+   "art": "spr_invention_heat_resistance_2_0.png",
+   "campaigns": {
+    "thio": {
+     "price": 20000,
+     "level": 2,
+     "needs": [
+      "heat_resistance_1"
+     ],
+     "shop": "shed",
+     "effects": [
+      {
+       "field": "ElbowLavaHeat",
+       "tier": 0,
+       "before": 0,
+       "after": 3.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "gas-growth",
+   "key": "heat_growth_1",
+   "name": "Gas Growth",
+   "group": "Magma",
+   "text": "Connect magma with gas and start expanding it with this upgrade!",
+   "intro": null,
+   "art": "spr_invention_heat_growth_0.png",
+   "campaigns": {
+    "thio": {
+     "price": 40000,
+     "level": 11,
+     "needs": [
+      "heat_resistance_2"
+     ],
+     "shop": "shed",
+     "effects": [
+      {
+       "field": "HeatGasGrowth",
+       "tier": 0,
+       "before": 0,
+       "after": 2.1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "gas-growth-speed",
+   "key": "heat_growth_2",
+   "name": "Gas Growth Speed",
+   "group": "Magma",
+   "text": "Expand gas using heat from magma, but faster!",
+   "intro": null,
+   "art": "spr_invention_heat_growth_2_0.png",
+   "campaigns": {
+    "thio": {
+     "price": 25000,
+     "level": 11,
+     "needs": [
+      "heat_growth_1"
+     ],
+     "shop": "shed",
+     "effects": [
+      {
+       "field": "HeatGasGrowth",
+       "tier": 0,
+       "before": 2.1,
+       "after": 2.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "oil-conversion",
+   "key": "heat_conversion_1",
+   "name": "Oil Conversion",
+   "group": "Magma",
+   "text": "No gas? No problem! With this invention you can turn oil into gas, using magma heat!",
+   "intro": null,
+   "art": "spr_invention_heat_conversion_0.png",
+   "campaigns": {
+    "thio": {
+     "price": 45000,
+     "level": 21,
+     "needs": [
+      "heat_resistance_2"
+     ],
+     "shop": "shed",
+     "effects": [
+      {
+       "field": "HeatConversionAmount",
+       "tier": 0,
+       "before": 0,
+       "after": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "conversion-speed",
+   "key": "heat_conversion_2",
+   "name": "Conversion Speed",
+   "group": "Magma",
+   "text": "Increase the speed at which oil is converted to gas.",
+   "intro": null,
+   "art": "spr_invention_heat_conversion_2_0.png",
+   "campaigns": {
+    "thio": {
+     "price": 30000,
+     "level": 21,
+     "needs": [
+      "heat_conversion_1"
+     ],
+     "shop": "shed",
+     "effects": [
+      {
+       "field": "HeatConversionDelay",
+       "tier": 0,
+       "before": 1.5,
+       "after": 1.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "refinery",
+   "key": "refinery",
+   "name": "Refinery",
+   "group": "Refinery",
+   "text": "Upgrade your silo to a refinery and use water and oil to create petrol!",
+   "intro": null,
+   "art": "spr_invention_refinery.png",
+   "campaigns": {
+    "underground": {
+     "price": 20000,
+     "level": 3,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "SiloConversionPrice",
+       "tier": 0,
+       "before": -1,
+       "after": 250
+      },
+      {
+       "field": "CompanySwitchAvailable",
+       "tier": 1,
+       "before": 0,
+       "after": 1
+      },
+      {
+       "field": "CompanySwitchAvailable",
+       "tier": 0,
+       "before": 0,
+       "after": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "refinery-efficiency-1",
+   "key": "refinery_efficiency_1",
+   "name": "Refinery efficiency 1",
+   "group": "Refinery",
+   "text": "With this efficiency upgrade, you will get more petrol out of oil.",
+   "intro": null,
+   "art": "spr_invention_refinery_efficiency_1.png",
+   "campaigns": {
+    "underground": {
+     "price": 10000,
+     "level": 6,
+     "needs": [
+      "refinery"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RefineryPetrolProduction",
+       "tier": 0,
+       "before": 25,
+       "after": 32.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "refinery-efficiency-2",
+   "key": "refinery_efficiency_2",
+   "name": "Refinery efficiency 2",
+   "group": "Refinery",
+   "text": "With this efficiency upgrade, you will get even more petrol out of oil.",
+   "intro": null,
+   "art": "spr_invention_refinery_efficiency_2.png",
+   "campaigns": {
+    "underground": {
+     "price": 15000,
+     "level": 6,
+     "needs": [
+      "refinery_efficiency_1"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RefineryPetrolProduction",
+       "tier": 0,
+       "before": 32.5,
+       "after": 40.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "refinery-durability-1",
+   "key": "refinery_durability_1",
+   "name": "Refinery durability 1",
+   "group": "Refinery",
+   "text": "Increase the time it takes before your refineries overheat",
+   "intro": null,
+   "art": "spr_invention_refinery_durability_1.png",
+   "campaigns": {
+    "underground": {
+     "price": 10000,
+     "level": 6,
+     "needs": [
+      "refinery"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RefineryOverheatTimer",
+       "tier": 0,
+       "before": 7.5,
+       "after": 12.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "refinery-durability-2",
+   "key": "refinery_durability_2",
+   "name": "Refinery durability 2",
+   "group": "Refinery",
+   "text": "Increase the time it takes before your refineries overheat",
+   "intro": null,
+   "art": "spr_invention_refinery_durability_2.png",
+   "campaigns": {
+    "underground": {
+     "price": 15000,
+     "level": 6,
+     "needs": [
+      "refinery_durability_1"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RefineryOverheatTimer",
+       "tier": 0,
+       "before": 12.5,
+       "after": 17.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "refinery-booster",
+   "key": "refinery_booster",
+   "name": "Refinery booster",
+   "group": "Refinery",
+   "text": "Hold the booster button to speed up the production of that refinery.",
+   "intro": null,
+   "art": "spr_invention_refinery_booster.png",
+   "campaigns": {
+    "underground": {
+     "price": 20000,
+     "level": 9,
+     "needs": [
+      "refinery"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "RefineryBoostProductionMultiplier",
+       "tier": 0,
+       "before": 1,
+       "after": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-water-mole",
+   "key": "mole_water",
+   "name": "Water Mole",
+   "group": "Mole",
+   "text": "Moles will look for water near every cell they dig, and uncover it for you.",
+   "intro": null,
+   "art": "spr_invention_mole_water_0.png",
+   "campaigns": {
+    "underground": {
+     "price": 10000,
+     "level": 2,
+     "needs": [
+      "mole"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleWaterRadiusSquared",
+       "tier": 0,
+       "before": 0,
+       "after": 1764
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-range-1",
+   "key": "mole_range_1",
+   "name": "Mole Range 1",
+   "group": "Mole",
+   "text": "Moles will look for resources in a greater range",
+   "intro": null,
+   "art": "spr_invention_mole_range_1.png",
+   "campaigns": {
+    "underground": {
+     "price": 10000,
+     "level": 7,
+     "needs": [
+      "mole_water"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSearchRangeMultiplier",
+       "tier": 0,
+       "before": 1,
+       "after": 1.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mole-range-2",
+   "key": "mole_range_2",
+   "name": "Mole Range 2",
+   "group": "Mole",
+   "text": "Moles will look for resources in a greater range",
+   "intro": null,
+   "art": "spr_invention_mole_range_2.png",
+   "campaigns": {
+    "underground": {
+     "price": 12500,
+     "level": 7,
+     "needs": [
+      "mole_range_1"
+     ],
+     "shop": "workshop",
+     "effects": [
+      {
+       "field": "MoleSearchRangeMultiplier",
+       "tier": 0,
+       "before": 1.5,
+       "after": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "pipe-reveal-range-1",
+   "key": "pipe_reveal_range_1",
+   "name": "Pipe reveal range 1",
+   "group": "Pipe",
+   "text": "Make your pipes reveal a bigger area!",
+   "intro": null,
+   "art": "spr_invention_pipe_reveal_range_1.png",
+   "campaigns": {
+    "underground": {
+     "price": 10000,
+     "level": 7,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeFogUncoverRange",
+       "tier": 0,
+       "before": 10,
+       "after": 25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "pipe-reveal-range-2",
+   "key": "pipe_reveal_range_2",
+   "name": "Pipe reveal range 2",
+   "group": "Pipe",
+   "text": "Make your pipes reveal a bigger area!",
+   "intro": null,
+   "art": "spr_invention_pipe_reveal_range_2.png",
+   "campaigns": {
+    "underground": {
+     "price": 15000,
+     "level": 7,
+     "needs": [
+      "pipe_reveal_range_1"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "PipeFogUncoverRange",
+       "tier": 0,
+       "before": 25,
+       "after": 40
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "company-switch-speed-1",
+   "key": "company_switch_speed_1",
+   "name": "Company switch speed 1",
+   "group": "Oil companies",
+   "text": "Sick of the companies taking too long when switching products? With this I can convince them to hurry up.",
+   "intro": null,
+   "art": "spr_invention_company_switch_speed_1.png",
+   "campaigns": {
+    "underground": {
+     "price": 5000,
+     "level": 5,
+     "needs": [],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "CompanyChangeProductTime",
+       "tier": 0,
+       "before": 10,
+       "after": 5.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "company-switch-speed-2",
+   "key": "company_switch_speed_2",
+   "name": "Company switch speed 2",
+   "group": "Oil companies",
+   "text": "Sick of the companies taking too long when switching products? With this I can convince them to hurry up.",
+   "intro": null,
+   "art": "spr_invention_company_switch_speed_2.png",
+   "campaigns": {
+    "underground": {
+     "price": 10000,
+     "level": 5,
+     "needs": [
+      "company_switch_speed_1"
+     ],
+     "shop": "factory",
+     "effects": [
+      {
+       "field": "CompanyChangeProductTime",
+       "tier": 0,
+       "before": 5.25,
+       "after": 1.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "water-powered-drill-1",
+   "key": "water_drill_1",
+   "name": "Water powered drill 1",
+   "group": "Drill",
+   "text": "This upgrade lets you drill cheaper and faster when connected to water.",
+   "intro": null,
+   "art": "spr_invention_water_drill.png",
+   "campaigns": {
+    "underground": {
+     "price": 10000,
+     "level": 2,
+     "needs": [],
+     "shop": "water",
+     "effects": [
+      {
+       "field": "DrillWaterCostMultiplier",
+       "tier": 0,
+       "before": 1,
+       "after": 0.75
+      },
+      {
+       "field": "DrillWaterRockCostMultiplier",
+       "tier": 0,
+       "before": 1,
+       "after": 0.75
+      },
+      {
+       "field": "DrillWaterSpeedMultiplier",
+       "tier": 0,
+       "before": 1,
+       "after": 1.33
+      },
+      {
+       "field": "DrillWaterConsumption",
+       "tier": 0,
+       "before": 0,
+       "after": 0.75
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "water-powered-drill-2",
+   "key": "water_drill_2",
+   "name": "Water powered drill 2",
+   "group": "Drill",
+   "text": "Drilling with water becomes even faster and cheaper with this upgrade.",
+   "intro": null,
+   "art": "spr_invention_water_drill_efficiency_2.png",
+   "campaigns": {
+    "underground": {
+     "price": 15000,
+     "level": 2,
+     "needs": [
+      "water_drill_1"
+     ],
+     "shop": "water",
+     "effects": [
+      {
+       "field": "DrillWaterCostMultiplier",
+       "tier": 0,
+       "before": 0.75,
+       "after": 0.25
+      },
+      {
+       "field": "DrillWaterRockCostMultiplier",
+       "tier": 0,
+       "before": 0.75,
+       "after": 0.25
+      },
+      {
+       "field": "DrillWaterSpeedMultiplier",
+       "tier": 0,
+       "before": 1.33,
+       "after": 2.5
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

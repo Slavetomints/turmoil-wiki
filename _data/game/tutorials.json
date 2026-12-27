@@ -1,0 +1,341 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": "boosting-oil-prices",
+   "name": "Boosting Oil Prices",
+   "area": "plains",
+   "upgrades": []
+  },
+  {
+   "id": "bottlenecks",
+   "name": "Bottlenecks",
+   "area": "plains",
+   "upgrades": []
+  },
+  {
+   "id": "branch-2-pipe",
+   "name": "Branch 2 pipe",
+   "area": "desert",
+   "upgrades": [
+    "joint-branch-2"
+   ]
+  },
+  {
+   "id": "branch-3-pipe",
+   "name": "Branch 3 pipe",
+   "area": "desert",
+   "upgrades": [
+    "joint-branch-3"
+   ]
+  },
+  {
+   "id": "company-switching-speed-1",
+   "name": "Company switching speed_1",
+   "area": "valley",
+   "upgrades": [
+    "company-switch-speed-1"
+   ]
+  },
+  {
+   "id": "company-switching-speed-2",
+   "name": "Company switching speed_2",
+   "area": "valley",
+   "upgrades": [
+    "company-switch-speed-2"
+   ]
+  },
+  {
+   "id": "conductivity",
+   "name": "Conductivity",
+   "area": "volcano",
+   "upgrades": [
+    "conductivity"
+   ]
+  },
+  {
+   "id": "conversion",
+   "name": "Conversion",
+   "area": "valley",
+   "upgrades": []
+  },
+  {
+   "id": "dowser-depth",
+   "name": "Dowser Depth",
+   "area": "desert",
+   "upgrades": []
+  },
+  {
+   "id": "dowsers-leaving",
+   "name": "Dowsers leaving",
+   "area": "fertile",
+   "upgrades": []
+  },
+  {
+   "id": "drill-rock",
+   "name": "Drill rock",
+   "area": "desert",
+   "upgrades": [
+    "rig-drill"
+   ]
+  },
+  {
+   "id": "drilling-around",
+   "name": "Drilling around",
+   "area": "desert",
+   "upgrades": []
+  },
+  {
+   "id": "dynamite",
+   "name": "Dynamite",
+   "area": "valley",
+   "upgrades": []
+  },
+  {
+   "id": "evaporating",
+   "name": "Evaporating",
+   "area": "valley",
+   "upgrades": []
+  },
+  {
+   "id": "gas-bonus",
+   "name": "Gas Bonus",
+   "area": "plains",
+   "upgrades": []
+  },
+  {
+   "id": "gas-growth",
+   "name": "Gas Growth",
+   "area": "mountains",
+   "upgrades": [
+    "gas-growth"
+   ]
+  },
+  {
+   "id": "gas-mole",
+   "name": "Gas mole",
+   "area": "plains",
+   "upgrades": [
+    "mole-gas"
+   ]
+  },
+  {
+   "id": "heat-resistance",
+   "name": "Heat Resistance",
+   "area": "volcano",
+   "upgrades": [
+    "heat-resistance"
+   ]
+  },
+  {
+   "id": "increasing-oil-flow",
+   "name": "Increasing Oil Flow",
+   "area": "plains",
+   "upgrades": []
+  },
+  {
+   "id": "left-link",
+   "name": "Left link",
+   "area": "plains",
+   "upgrades": [
+    "link-left-link"
+   ]
+  },
+  {
+   "id": "link-rig-upgrades",
+   "name": "Link Rig Upgrades",
+   "area": "desert",
+   "upgrades": []
+  },
+  {
+   "id": "magma",
+   "name": "Magma",
+   "area": "mountains",
+   "upgrades": [
+    "mole-magma"
+   ]
+  },
+  {
+   "id": "mole",
+   "name": "Mole",
+   "area": "fertile",
+   "upgrades": [
+    "mole"
+   ]
+  },
+  {
+   "id": "moles-diamond",
+   "name": "Moles diamond",
+   "area": "desert",
+   "upgrades": [
+    "mole-diamonds"
+   ]
+  },
+  {
+   "id": "oil-conversion",
+   "name": "Oil Conversion",
+   "area": "volcano",
+   "upgrades": [
+    "oil-conversion"
+   ]
+  },
+  {
+   "id": "overheating",
+   "name": "Overheating",
+   "area": "valley",
+   "upgrades": []
+  },
+  {
+   "id": "pipe-reach",
+   "name": "Pipe Reach",
+   "area": "plains",
+   "upgrades": []
+  },
+  {
+   "id": "refinery-booster",
+   "name": "Refinery Booster",
+   "area": "cliffs",
+   "upgrades": [
+    "refinery-booster"
+   ]
+  },
+  {
+   "id": "refinery-upgrade",
+   "name": "Refinery upgrade",
+   "area": "valley",
+   "upgrades": [
+    "refinery"
+   ]
+  },
+  {
+   "id": "right-link",
+   "name": "Right link",
+   "area": "plains",
+   "upgrades": [
+    "link-right-link"
+   ]
+  },
+  {
+   "id": "scanner",
+   "name": "Scanner",
+   "area": "fertile",
+   "upgrades": [
+    "scanner"
+   ]
+  },
+  {
+   "id": "seperate-oil-and-water-flows",
+   "name": "Seperate oil and water flows",
+   "area": "valley",
+   "upgrades": []
+  },
+  {
+   "id": "size-2-scanner",
+   "name": "Size 2 scanner",
+   "area": "fertile",
+   "upgrades": [
+    "scanner-size-2"
+   ]
+  },
+  {
+   "id": "size-2-silo",
+   "name": "Size 2 silo",
+   "area": "fertile",
+   "upgrades": [
+    "silo-size-2"
+   ]
+  },
+  {
+   "id": "size-3-scanner",
+   "name": "Size 3 scanner",
+   "area": "fertile",
+   "upgrades": [
+    "scanner-size-3"
+   ]
+  },
+  {
+   "id": "size-3-silo",
+   "name": "Size 3 silo",
+   "area": "fertile",
+   "upgrades": [
+    "silo-size-3"
+   ]
+  },
+  {
+   "id": "supersilo",
+   "name": "Supersilo",
+   "area": "plains",
+   "upgrades": [
+    "supersilo"
+   ]
+  },
+  {
+   "id": "supplying-refineries",
+   "name": "Supplying refineries",
+   "area": "valley",
+   "upgrades": []
+  },
+  {
+   "id": "thermal",
+   "name": "Thermal",
+   "area": "snow",
+   "upgrades": [
+    "joint-thermal"
+   ]
+  },
+  {
+   "id": "timer-2-rig",
+   "name": "Timer 2 rig",
+   "area": "fertile",
+   "upgrades": [
+    "rig-timer-2"
+   ]
+  },
+  {
+   "id": "timer-3-rig",
+   "name": "Timer 3 rig",
+   "area": "fertile",
+   "upgrades": [
+    "rig-timer-3"
+   ]
+  },
+  {
+   "id": "treasure",
+   "name": "Treasure",
+   "area": "mountains",
+   "upgrades": [
+    "mole-treasures"
+   ]
+  },
+  {
+   "id": "wagons-storing-oil",
+   "name": "Wagons Storing Oil",
+   "area": "fertile",
+   "upgrades": []
+  },
+  {
+   "id": "water-mole",
+   "name": "Water Mole",
+   "area": "valley",
+   "upgrades": [
+    "mole-water-mole"
+   ]
+  },
+  {
+   "id": "width-2-pipe",
+   "name": "Width 2 pipe",
+   "area": "fertile",
+   "upgrades": [
+    "pipe-width-2"
+   ]
+  },
+  {
+   "id": "width-3-pipe",
+   "name": "Width 3 pipe",
+   "area": "fertile",
+   "upgrades": [
+    "pipe-width-3"
+   ]
+  }
+ ]
+}

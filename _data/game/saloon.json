@@ -1,0 +1,1282 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": "turmoil-offer_saloon_left",
+   "campaign": "turmoil",
+   "guy": "kyle",
+   "text": "Tired of low prices? Slip me some cash and the price at Left Inc. will never go below $@{oilprice} next year.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      500,
+      1500
+     ],
+     "values": [
+      [
+       0.6,
+       0.76
+      ]
+     ]
+    },
+    {
+     "price": [
+      1000,
+      2500
+     ],
+     "values": [
+      [
+       0.68,
+       0.84
+      ]
+     ]
+    },
+    {
+     "price": [
+      1800,
+      3500
+     ],
+     "values": [
+      [
+       0.76,
+       0.92
+      ]
+     ]
+    },
+    {
+     "price": [
+      3000,
+      5500
+     ],
+     "values": [
+      [
+       0.84,
+       1
+      ]
+     ]
+    },
+    {
+     "price": [
+      3500,
+      6000
+     ],
+     "values": [
+      [
+       0.92,
+       1.08
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPrices",
+     "settier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "turmoil-offer_saloon_right",
+   "campaign": "turmoil",
+   "guy": "onno",
+   "text": "At Right Inc. the price can be even more right. For a small personal donation, our price will stay above $@{oilprice} for the coming year.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      500,
+      1500
+     ],
+     "values": [
+      [
+       0.6,
+       0.76
+      ]
+     ]
+    },
+    {
+     "price": [
+      1000,
+      2500
+     ],
+     "values": [
+      [
+       0.68,
+       0.84
+      ]
+     ]
+    },
+    {
+     "price": [
+      1800,
+      3500
+     ],
+     "values": [
+      [
+       0.76,
+       0.92
+      ]
+     ]
+    },
+    {
+     "price": [
+      3000,
+      5500
+     ],
+     "values": [
+      [
+       0.84,
+       1
+      ]
+     ]
+    },
+    {
+     "price": [
+      3500,
+      6000
+     ],
+     "values": [
+      [
+       0.92,
+       1.08
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPrices",
+     "settier",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "turmoil-offer_saloon_spillage_discount",
+   "campaign": "turmoil",
+   "guy": "barney",
+   "text": "I can offer you a @{percentage}% discount on those hefty spilling fines for one year. Just pay me some cash, and tell nobody, OK?",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "tiers": [
+    {
+     "price": [
+      100,
+      400
+     ],
+     "values": [
+      [
+       0.5,
+       0.5
+      ]
+     ]
+    },
+    {
+     "price": [
+      300,
+      600
+     ],
+     "values": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "SpillageFineFactor",
+     "multiplier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "turmoil-offer_saloon_interest",
+   "campaign": "turmoil",
+   "guy": "william",
+   "text": "Does a lower interest sound interesting? Pay me some cash and I’ll reduce next year’s interest rates by @{percentage}%.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      120,
+      280
+     ],
+     "values": [
+      [
+       0.81,
+       0.96
+      ]
+     ]
+    },
+    {
+     "price": [
+      200,
+      400
+     ],
+     "values": [
+      [
+       0.73,
+       0.89
+      ]
+     ]
+    },
+    {
+     "price": [
+      280,
+      640
+     ],
+     "values": [
+      [
+       0.66,
+       0.81
+      ]
+     ]
+    },
+    {
+     "price": [
+      400,
+      960
+     ],
+     "values": [
+      [
+       0.58,
+       0.73
+      ]
+     ]
+    },
+    {
+     "price": [
+      640,
+      1440
+     ],
+     "values": [
+      [
+       0.5,
+       0.66
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "LoanInterestFactor",
+     "multiplier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "thio-offer_saloon_left",
+   "campaign": "thio",
+   "guy": "kyle",
+   "text": "Tired of low prices? Slip me some cash and the price at Left Inc. will never go below $@{oilprice} next year.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      500,
+      1500
+     ],
+     "values": [
+      [
+       0.6,
+       0.76
+      ]
+     ]
+    },
+    {
+     "price": [
+      1000,
+      2500
+     ],
+     "values": [
+      [
+       0.68,
+       0.84
+      ]
+     ]
+    },
+    {
+     "price": [
+      1800,
+      3500
+     ],
+     "values": [
+      [
+       0.76,
+       0.92
+      ]
+     ]
+    },
+    {
+     "price": [
+      3000,
+      5500
+     ],
+     "values": [
+      [
+       0.84,
+       1
+      ]
+     ]
+    },
+    {
+     "price": [
+      3500,
+      6000
+     ],
+     "values": [
+      [
+       0.92,
+       1.08
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPrices",
+     "settier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "thio-offer_saloon_right",
+   "campaign": "thio",
+   "guy": "onno",
+   "text": "At Right Inc. the price can be even more right. For a small personal donation, our price will stay above $@{oilprice} for the coming year.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      500,
+      1500
+     ],
+     "values": [
+      [
+       0.6,
+       0.76
+      ]
+     ]
+    },
+    {
+     "price": [
+      1000,
+      2500
+     ],
+     "values": [
+      [
+       0.68,
+       0.84
+      ]
+     ]
+    },
+    {
+     "price": [
+      1800,
+      3500
+     ],
+     "values": [
+      [
+       0.76,
+       0.92
+      ]
+     ]
+    },
+    {
+     "price": [
+      3000,
+      5500
+     ],
+     "values": [
+      [
+       0.84,
+       1
+      ]
+     ]
+    },
+    {
+     "price": [
+      3500,
+      6000
+     ],
+     "values": [
+      [
+       0.92,
+       1.08
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPrices",
+     "settier",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "thio-offer_saloon_spillage_discount",
+   "campaign": "thio",
+   "guy": "barney",
+   "text": "I can offer you a @{percentage}% discount on those hefty spilling fines for one year. Just pay me some cash, and tell nobody, OK?",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "tiers": [
+    {
+     "price": [
+      100,
+      400
+     ],
+     "values": [
+      [
+       0.5,
+       0.5
+      ]
+     ]
+    },
+    {
+     "price": [
+      300,
+      600
+     ],
+     "values": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "SpillageFineFactor",
+     "multiplier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "thio-offer_saloon_interest",
+   "campaign": "thio",
+   "guy": "william",
+   "text": "Does a lower interest sound interesting? Pay me some cash and I’ll reduce next year’s interest rates by @{percentage}%.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      120,
+      280
+     ],
+     "values": [
+      [
+       0.81,
+       0.96
+      ]
+     ]
+    },
+    {
+     "price": [
+      200,
+      400
+     ],
+     "values": [
+      [
+       0.73,
+       0.89
+      ]
+     ]
+    },
+    {
+     "price": [
+      280,
+      640
+     ],
+     "values": [
+      [
+       0.66,
+       0.81
+      ]
+     ]
+    },
+    {
+     "price": [
+      400,
+      960
+     ],
+     "values": [
+      [
+       0.58,
+       0.73
+      ]
+     ]
+    },
+    {
+     "price": [
+      640,
+      1440
+     ],
+     "values": [
+      [
+       0.5,
+       0.66
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "LoanInterestFactor",
+     "multiplier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "underground-offer_saloon_left_oil_underground",
+   "campaign": "underground",
+   "guy": "kyle",
+   "text": "Tired of low prices? Slip me some cash and the oil price at Left Inc. will never go below $@{oilprice} next year.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      500,
+      1500
+     ],
+     "values": [
+      [
+       0.6,
+       0.76
+      ]
+     ]
+    },
+    {
+     "price": [
+      1000,
+      2500
+     ],
+     "values": [
+      [
+       0.68,
+       0.84
+      ]
+     ]
+    },
+    {
+     "price": [
+      1800,
+      3500
+     ],
+     "values": [
+      [
+       0.76,
+       0.92
+      ]
+     ]
+    },
+    {
+     "price": [
+      3000,
+      5500
+     ],
+     "values": [
+      [
+       0.84,
+       1
+      ]
+     ]
+    },
+    {
+     "price": [
+      3500,
+      6000
+     ],
+     "values": [
+      [
+       0.92,
+       1.08
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPrices",
+     "settier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "underground-offer_saloon_left_petrol_underground",
+   "campaign": "underground",
+   "guy": "kyle",
+   "text": "Tired of low prices? Slip me some cash and the petrol price at Left Inc. will never go below $@{petrolprice} next year.",
+   "chance": 0.75,
+   "from_level": 6,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      500,
+      1500
+     ],
+     "values": [
+      [
+       1.96,
+       2.12
+      ]
+     ]
+    },
+    {
+     "price": [
+      1000,
+      2500
+     ],
+     "values": [
+      [
+       2.2,
+       2.36
+      ]
+     ]
+    },
+    {
+     "price": [
+      1800,
+      3500
+     ],
+     "values": [
+      [
+       2.44,
+       2.6
+      ]
+     ]
+    },
+    {
+     "price": [
+      3000,
+      5500
+     ],
+     "values": [
+      [
+       2.68,
+       2.84
+      ]
+     ]
+    },
+    {
+     "price": [
+      3500,
+      6000
+     ],
+     "values": [
+      [
+       2.92,
+       3.08
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPetrolPrices",
+     "settier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "underground-offer_saloon_right_oil_underground",
+   "campaign": "underground",
+   "guy": "onno",
+   "text": "At Right Inc. the price can be even more right. For a small personal donation, our oil price will stay above $@{oilprice} for the coming year.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      500,
+      1500
+     ],
+     "values": [
+      [
+       0.6,
+       0.76
+      ]
+     ]
+    },
+    {
+     "price": [
+      1000,
+      2500
+     ],
+     "values": [
+      [
+       0.68,
+       0.84
+      ]
+     ]
+    },
+    {
+     "price": [
+      1800,
+      3500
+     ],
+     "values": [
+      [
+       0.76,
+       0.92
+      ]
+     ]
+    },
+    {
+     "price": [
+      3000,
+      5500
+     ],
+     "values": [
+      [
+       0.84,
+       1
+      ]
+     ]
+    },
+    {
+     "price": [
+      3500,
+      6000
+     ],
+     "values": [
+      [
+       0.92,
+       1.08
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPrices",
+     "settier",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "underground-offer_saloon_right_petrol_underground",
+   "campaign": "underground",
+   "guy": "onno",
+   "text": "At Right Inc. the price can be even more right. For a small personal donation, our petrol price will stay above $@{petrolprice} for the coming year.",
+   "chance": 0.75,
+   "from_level": 6,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      500,
+      1500
+     ],
+     "values": [
+      [
+       1.96,
+       2.12
+      ]
+     ]
+    },
+    {
+     "price": [
+      1000,
+      2500
+     ],
+     "values": [
+      [
+       2.2,
+       2.36
+      ]
+     ]
+    },
+    {
+     "price": [
+      1800,
+      3500
+     ],
+     "values": [
+      [
+       2.44,
+       2.6
+      ]
+     ]
+    },
+    {
+     "price": [
+      3000,
+      5500
+     ],
+     "values": [
+      [
+       2.68,
+       2.84
+      ]
+     ]
+    },
+    {
+     "price": [
+      3500,
+      6000
+     ],
+     "values": [
+      [
+       2.92,
+       3.08
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPetrolPrices",
+     "settier",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "underground-offer_saloon_spillage_discount_underground",
+   "campaign": "underground",
+   "guy": "barney",
+   "text": "I can offer you a @{percentage}% discount on those hefty spilling fines for one year. Just pay me some cash, and tell nobody, OK?",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": [
+    1,
+    2
+   ],
+   "tiers": [
+    {
+     "price": [
+      400,
+      800
+     ],
+     "values": [
+      [
+       0.5,
+       0.5
+      ]
+     ]
+    },
+    {
+     "price": [
+      600,
+      900
+     ],
+     "values": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "SpillageFineFactor",
+     "multiplier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "underground-offer_saloon_interest",
+   "campaign": "underground",
+   "guy": "william",
+   "text": "Does a lower interest sound interesting? Pay me some cash and I’ll reduce next year’s interest rates by @{percentage}%.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      120,
+      280
+     ],
+     "values": [
+      [
+       0.81,
+       0.96
+      ]
+     ]
+    },
+    {
+     "price": [
+      200,
+      400
+     ],
+     "values": [
+      [
+       0.73,
+       0.89
+      ]
+     ]
+    },
+    {
+     "price": [
+      280,
+      640
+     ],
+     "values": [
+      [
+       0.66,
+       0.81
+      ]
+     ]
+    },
+    {
+     "price": [
+      400,
+      960
+     ],
+     "values": [
+      [
+       0.58,
+       0.73
+      ]
+     ]
+    },
+    {
+     "price": [
+      640,
+      1440
+     ],
+     "values": [
+      [
+       0.5,
+       0.66
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "LoanInterestFactor",
+     "multiplier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "turmoil_mpmap-offer_saloon_left_mp",
+   "campaign": "turmoil_mpmap",
+   "guy": "kyle",
+   "text": "Tired of low prices? Slip me some cash and the price at Left Inc. will never go below $@{oilprice} next year.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      375,
+      1125
+     ],
+     "values": [
+      [
+       0.66,
+       0.82
+      ]
+     ]
+    },
+    {
+     "price": [
+      750,
+      1875
+     ],
+     "values": [
+      [
+       0.75,
+       0.92
+      ]
+     ]
+    },
+    {
+     "price": [
+      1350,
+      2625
+     ],
+     "values": [
+      [
+       0.84,
+       1.01
+      ]
+     ]
+    },
+    {
+     "price": [
+      2250,
+      4125
+     ],
+     "values": [
+      [
+       0.92,
+       1.1
+      ]
+     ]
+    },
+    {
+     "price": [
+      2625,
+      4500
+     ],
+     "values": [
+      [
+       1.01,
+       1.19
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPrices",
+     "settier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "turmoil_mpmap-offer_saloon_right_mp",
+   "campaign": "turmoil_mpmap",
+   "guy": "onno",
+   "text": "At Right Inc. the price can be even more right. For a small personal donation, our price will stay above $@{oilprice} for the coming year.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      375,
+      1125
+     ],
+     "values": [
+      [
+       0.66,
+       0.82
+      ]
+     ]
+    },
+    {
+     "price": [
+      750,
+      1875
+     ],
+     "values": [
+      [
+       0.75,
+       0.92
+      ]
+     ]
+    },
+    {
+     "price": [
+      1350,
+      2625
+     ],
+     "values": [
+      [
+       0.84,
+       1.01
+      ]
+     ]
+    },
+    {
+     "price": [
+      2250,
+      4125
+     ],
+     "values": [
+      [
+       0.92,
+       1.1
+      ]
+     ]
+    },
+    {
+     "price": [
+      2625,
+      4500
+     ],
+     "values": [
+      [
+       1.01,
+       1.19
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "CompanyMinPrices",
+     "settier",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "turmoil_mpmap-offer_saloon_spillage_discount_mp",
+   "campaign": "turmoil_mpmap",
+   "guy": "barney",
+   "text": "I can offer you a @{percentage}% discount on those hefty spilling fines for one year. Just pay me some cash, and tell nobody, OK?",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": [
+    1,
+    1.5,
+    2
+   ],
+   "tiers": [
+    {
+     "price": [
+      100,
+      400
+     ],
+     "values": [
+      [
+       0.5,
+       0.5
+      ]
+     ]
+    },
+    {
+     "price": [
+      300,
+      600
+     ],
+     "values": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "SpillageFineFactor",
+     "multiplier",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "turmoil_mpmap-offer_saloon_interest_mp",
+   "campaign": "turmoil_mpmap",
+   "guy": "william",
+   "text": "Does a lower interest sound interesting? Pay me some cash and I’ll reduce next year’s interest rates by @{percentage}%.",
+   "chance": 0.75,
+   "from_level": 0,
+   "area_price_multiplier": null,
+   "tiers": [
+    {
+     "price": [
+      120,
+      280
+     ],
+     "values": [
+      [
+       0.81,
+       0.96
+      ]
+     ]
+    },
+    {
+     "price": [
+      200,
+      400
+     ],
+     "values": [
+      [
+       0.73,
+       0.89
+      ]
+     ]
+    },
+    {
+     "price": [
+      280,
+      640
+     ],
+     "values": [
+      [
+       0.66,
+       0.81
+      ]
+     ]
+    },
+    {
+     "price": [
+      400,
+      960
+     ],
+     "values": [
+      [
+       0.58,
+       0.73
+      ]
+     ]
+    },
+    {
+     "price": [
+      640,
+      1440
+     ],
+     "values": [
+      [
+       0.5,
+       0.66
+      ]
+     ]
+    }
+   ],
+   "changes": [
+    [
+     "LoanInterestFactor",
+     "multiplier",
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>{{ page.seo_title | escape }}</title>
+<meta name="description" content="{{ page.seo_description | escape }}">
+{% if page.sitemap == false %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
+<meta name="theme-color" content="#1b2a33">
+<link rel="preload" href="{{ '/assets/fonts/zilla-slab-700.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+<script src="{{ '/assets/site.js' | relative_url }}" data-base="{{ '/' | relative_url }}" data-index="{{ '/search.json' | relative_url }}" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ page.seo_title | escape }}">
+<meta property="og:description" content="{{ page.seo_description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ page.seo_image | default: '/assets/art/scene-rig.webp' | absolute_url }}">
+<meta name="twitter:card" content="{% if page.seo_image %}summary{% else %}summary_large_image{% endif %}">
+<script type="application/ld+json">{{ page.json_ld }}</script>
+</head>
+{% assign part = page.collection | default: page.part %}<body class="f-{{ site.data.look.frames[part] | default: "generic" }}{% if page.home %} front{% endif %}">
+<a class="skip" href="#content">Skip to content</a>
+{% if page.home %}<div class="above">{% endif %}<header class="town">
+  <div class="top"><a class="brand" href="{{ '/' | relative_url }}">Not Enough Oil<small>Unofficial Turmoil wiki</small></a>
+  <form class="search" role="search" action="{{ '/search/' | relative_url }}"><input type="search" id="q" placeholder="Search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><ul id="hits" role="listbox" aria-label="Pages" hidden></ul></form></div>
+  <nav class="signs" aria-label="Main">{% include menu.html %}</nav>
+  <details class="burger"><summary>Menu</summary><nav aria-label="Menu">{% include menu.html %}</nav></details>
+</header>
+{% if page.home %}<div class="street" tabindex="0" role="region" aria-label="Main street"><ul>{% for b in site.data.look.street %}<li><a href="{{ b[2] | relative_url }}"><img src="{{ 'street-' | append: b[0] | art_url | relative_url }}" alt="" style="--h:{{ b[3] }}px"><span class="plate">{{ b[1] }}</span></a></li>{% endfor %}</ul></div></div>{% endif %}
+<div class="dirt"><div class="wrap{% if page.wide %} wide{% endif %}">
+<div class="side"><!--toc--></div>
+<main id="content">
+{% if page.crumbs.size > 1 %}<nav class="crumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / {% for c in page.crumbs %}{% if forloop.last %}<span aria-current="page">{{ c[0] }}</span>{% else %}<a href="{{ c[1] | relative_url }}">{{ c[0] }}</a> / {% endif %}{% endfor %}</nav>{% endif %}
+<!--body-->{% if page.layout == "default" %}<h1>{{ page.title }}</h1>{% endif %}{{ content }}<!--/body-->
+{% unless page.bare %}{% if page.see %}<section class="see"><h2>See also</h2><ul class="cols">{% for s in page.see %}<li>{{ s | wl }}</li>{% endfor %}</ul></section>{% endif %}
+<!--sources-->
+{% if page.cat_links.size > 0 %}<p class="cats">Categories: {% for c in page.cat_links %}<a href="{{ c.url | relative_url }}">{{ c.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+<div class="folds"><!--links--><details class="fold"><summary>Cite this page</summary><p>"{{ page.title | escape }}". {{ site.title }}.{% if page.changed %} Last edited {{ page.changed | date: "%-d %B %Y" }}.{% endif %} Turmoil build {{ site.game_build }}. {{ page.url | absolute_url }}</p></details></div>
+<div class="fix">{% if page.changed %}<span>Last edited {{ page.changed | date: "%-d %B %Y" }}</span>{% endif %} {% unless page.generated %}<a href="{{ site.repo_url }}/commits/main/{{ page.path }}">Page history</a> <a href="{{ site.repo_url }}/edit/main/{{ page.path }}">Edit this page</a>{% endunless %} {% include report.html %}</div>{% endunless %}
+</main></div>
+<footer><div class="wrap foot">
+<p><strong>This is an unofficial fan wiki.</strong> It isn't made, run or endorsed by Gamious. Turmoil, its name and its art belong to them.</p>
+<p class="links"><a href="{{ site.studio_url }}">Turmoil at Gamious</a> <a href="{{ site.steam_url }}">Turmoil on Steam</a> <a href="{{ site.discord_url }}">Official Discord</a></p>
+<p class="links"><a href="{{ '/about/' | relative_url }}">About</a> <a href="{{ '/changes/' | relative_url }}">Recent changes</a> <a class="random" href="{{ '/sitemap/' | relative_url }}">Random page</a> <a href="{{ '/sitemap/' | relative_url }}">Site map</a> <a href="{{ '/categories/' | relative_url }}">Categories</a> <a href="{{ '/privacy/' | relative_url }}">Privacy</a></p>
+<p>Numbers are from Turmoil {{ site.game_version }}, build {{ site.game_build }}.</p>
+{% if jekyll.environment == "development" %}<p class="links"><a href="/progress/">Progress page (local only)</a></p>{% endif %}
+</div></footer></div>
+</body>
+</html>

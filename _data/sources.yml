@@ -1,0 +1,38 @@
+kinds:
+  level: { text: "Turmoil build BUILD, level settings for each campaign" }
+  campaign: { text: "Turmoil build BUILD, campaign settings" }
+  upgrades: { text: "Turmoil build BUILD, upgrade list of each campaign" }
+  code: { text: "Turmoil build BUILD, game rules" }
+  text: { text: "Turmoil build BUILD, English game text" }
+  areas: { text: "Turmoil build BUILD, area and map files" }
+  ai: { text: "Turmoil build BUILD, rival settings" }
+  art: { text: "Turmoil build BUILD, game art. All of it belongs to Gamious." }
+  steam: { text: "Turmoil achievements on Steam", link: "https://steamcommunity.com/stats/361280/achievements" }
+  news: { text: "Gamious update posts on Steam", link: "https://store.steampowered.com/news/app/361280" }
+  store: { text: "Turmoil on Steam", link: steam_url }
+  ost: { text: "Turmoil Original Soundtrack on Steam", link: "https://store.steampowered.com/app/539310/" }
+  composer: { text: "Jan Jaap Doeven, composer", link: "https://www.doevenmusic.nl" }
+defaults:
+  upgrades: [upgrades]
+  tools: [level, code]
+  companies: [level, code]
+  ground: [level, code]
+  treasures: [campaign, code]
+  animals: [code]
+  buildings: [campaign, upgrades]
+  services: [campaign, code]
+  auctions: [campaign, code]
+  areas: [areas]
+  maps: [areas]
+  people: [campaign, text]
+  campaigns: [campaign, code]
+  awards: [code, text]
+  achievements: [steam, code]
+  mechanics: [level, code]
+  music: [ost]
+  versions: [news]
+  cut: [code]
+  reference: [text]
+  calculators: [level, code]
+  guides: [level, code]
+  walkthroughs: [campaign, code]

@@ -1,0 +1,16 @@
+- name: Digging
+  links: [["Buildings and tools", /tools/], ["Oil companies", /companies/], ["Under the ground", /ground/], ["Treasures", /treasures/], ["Animals", /animals/]]
+- name: Town
+  links: [["Upgrades", /upgrades/], ["Town buildings", /town/], ["Deals and services", /services/], ["Auctions", /auctions/]]
+- name: Places
+  links: [["Areas", /areas/], ["Maps", /maps/]]
+- name: People
+  links: [["Everyone", /people/], ["Playable characters", /categories/playable-characters/], ["Townspeople", /categories/townspeople/]]
+- name: Campaigns
+  links: [["Campaigns and modes", /campaigns/], ["Walkthroughs", /walkthroughs/], ["Multiplayer awards", /awards/]]
+- name: Reference
+  links: [["Achievements", /achievements/], ["How it works", /mechanics/], ["Tips, tutorials and more", /reference/], ["Music", /music/], ["Game versions", /versions/], ["Cut and unused", /cut/], ["Glossary", /glossary/], ["Downloads", /downloads/]]
+- name: Calculators
+  links: [["All calculators", /calculators/], ["Upgrade cost", /calculators/upgrade-cost/], ["Flow", /calculators/flow/], ["Wagons", /calculators/wagons/], ["Compare", /calculators/compare/], ["Achievement tracker", /calculators/achievement-tracker/]]
+- name: Guides
+  links: [["All guides", /guides/], ["Your first campaign", /guides/your-first-campaign/], ["All 39 achievements", /guides/all-achievements/]]

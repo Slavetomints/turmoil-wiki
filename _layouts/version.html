@@ -1,0 +1,6 @@
+---
+layout: default
+---
+{% assign v = page.ids[0] | row_of: "versions" %}<h1>{{ page.title }}</h1>
+<aside class="poster" aria-label="Facts"><p class="kind">Update</p><dl><div><dt>Released</dt><dd>{{ v.date | day }}</dd></div>{% if page.version %}<div><dt>Version</dt><dd>{{ page.version }}</dd></div>{% endif %}<div><dt>Post</dt><dd><a href="{{ v.url }}">Read it on Steam</a></dd></div>{% assign all = site.data.game.versions.data | sort: "date" %}{% for o in all %}{% if o.id == v.id %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}{% if i > 0 %}{% assign b = i | minus: 1 %}{% assign ref = "versions/" | append: all[b].id %}<div><dt>Before</dt><dd>{{ ref | wl: all[b].name }}</dd></div>{% endif %}{% assign f = i | plus: 1 %}{% if all[f] %}{% assign ref = "versions/" | append: all[f].id %}<div><dt>After</dt><dd>{{ ref | wl: all[f].name }}</dd></div>{% endif %}</dl></aside>
+<div class="prose">{{ content }}</div>

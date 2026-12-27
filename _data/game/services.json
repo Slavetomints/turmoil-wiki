@@ -1,0 +1,57 @@
+{
+ "game_build": "19270738",
+ "data": {
+  "higher_lower": {
+   "costs": [
+    500,
+    750,
+    1000
+   ],
+   "prizes": [
+    2000,
+    3000,
+    4000
+   ],
+   "cards": 4,
+   "from_level": 3
+  },
+  "dice": {
+   "costs": [
+    1000,
+    1000
+   ],
+   "max_per_level": 3
+  },
+  "dynamite": {
+   "price": 150,
+   "step": 50,
+   "amount": [
+    1,
+    5
+   ],
+   "from_level": 6
+  },
+  "water_test": {
+   "prices": [
+    1000,
+    1500,
+    2500
+   ],
+   "max": 3,
+   "from_level": 4
+  },
+  "diamonds": {
+   "min": [
+    800,
+    1200,
+    1800
+   ],
+   "max": [
+    1800,
+    3000,
+    5000
+   ]
+  },
+  "market_size": 4
+ }
+}

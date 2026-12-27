@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% assign t = page.ids[0] | row_of: "treasures" %}<h1>{{ page.title }}</h1>
+<aside class="poster" aria-label="Facts"><p class="kind">Treasure</p><div class="face night">{{ t.art | art: page.title }}</div><dl>
+<div><dt>Dug up from</dt><dd>{% for a in site.data.game.areas.data %}{% if a.key == t.area %}{% assign ref = "areas/" | append: a.id %}{{ ref | wl: a.name }}{% endif %}{% endfor %}</dd></div>
+<div><dt>Buyers pay</dt><dd>${{ t.you_sell | range }}</dd></div><div><dt>Sellers ask</dt><dd>${{ t.you_buy | range }}</dd></div></dl></aside>
+<div class="prose"><figure class="says"><span class="who">{{ "spr_portrait_anthony_0" | art: "Anthony", "", 110 }}</span><blockquote>{{ t.text | said }}</blockquote></figure>
+{{ content }}
+<h2>Finding one</h2><p>{{ "It turns up from its own area onwards in [[campaigns:the-heat-is-on|The Heat Is On]], and later areas keep handing out the earlier treasures too. Every level hides one treasure. The game is three times as likely to pick one you don't have. A [[tools:mole|mole]] that digs into it brings it up, once you own [[Mole Treasures]]." | fill }}</p>
+<h2>Selling it</h2><p>{{ "Take it to the [[Underground market]] at [[Anthony's]]. Prices are rounded to" | fill }} {{ t.rounding | usd }} {{ "and change every level. Selling any treasure for" | fill }} $2,000 {{ "or more earns [[As Good As It Gets]]. Holding one of all nine at the same time earns [[Digging It]]." | fill }}</p>
+<h2>The other treasures</h2><div class="scroll"><table><thead><tr><th>Treasure</th><th>Area</th><th class="n">Buyers pay</th><th class="n">Sellers ask</th></tr></thead><tbody>{% for o in site.data.game.treasures.data %}{% assign ref = "treasures/" | append: o.id %}<tr{% if o.id == t.id %} class="this"{% endif %}><td>{{ ref | wl: o.name }}</td><td>{% for a in site.data.game.areas.data %}{% if a.key == o.area %}{{ a.name }}{% endif %}{% endfor %}</td><td class="n">${{ o.you_sell | range }}</td><td class="n">${{ o.you_buy | range }}</td></tr>{% endfor %}</tbody></table></div></div>

@@ -1,0 +1,396 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": "town-hall",
+   "name": "Town Hall",
+   "campaigns": {
+    "turmoil": {
+     "key": "townhall",
+     "guy": "mayor",
+     "level": 1,
+     "sells": []
+    },
+    "thio": {
+     "key": "townhall",
+     "guy": "mayor2",
+     "level": 1,
+     "sells": []
+    },
+    "underground": {
+     "key": "townhall",
+     "guy": "mayor3",
+     "level": 1,
+     "sells": []
+    },
+    "turmoil_mpmap": {
+     "key": "townhall",
+     "guy": "mayor",
+     "level": 1,
+     "sells": []
+    }
+   }
+  },
+  {
+   "id": "bank",
+   "name": "Bank",
+   "campaigns": {
+    "turmoil": {
+     "key": "bank",
+     "guy": "william",
+     "level": 1,
+     "sells": []
+    },
+    "thio": {
+     "key": "bank",
+     "guy": "william",
+     "level": 1,
+     "sells": []
+    },
+    "underground": {
+     "key": "bank",
+     "guy": "william",
+     "level": 1,
+     "sells": []
+    },
+    "turmoil_mpmap": {
+     "key": "bank",
+     "guy": "william",
+     "level": 1,
+     "sells": []
+    }
+   }
+  },
+  {
+   "id": "factory",
+   "name": "Factory",
+   "campaigns": {
+    "turmoil": {
+     "key": "factory",
+     "guy": "fred",
+     "level": 2,
+     "sells": [
+      "pipe-width-2",
+      "pipe-width-3",
+      "silo-size-2",
+      "silo-size-3",
+      "rig-timer-2",
+      "rig-timer-3",
+      "joint-branch-2",
+      "joint-branch-3",
+      "rig-drill",
+      "supersilo",
+      "joint-thermal",
+      "joint-thermal-2",
+      "joint-thermal-3",
+      "link-left-link",
+      "link-right-link",
+      "rig-speed-2",
+      "rig-speed-3"
+     ]
+    },
+    "thio": {
+     "key": "factory",
+     "guy": "fred",
+     "level": 1,
+     "sells": [
+      "pipe-width-2",
+      "pipe-width-3",
+      "silo-size-2",
+      "silo-size-3",
+      "rig-timer-2",
+      "rig-timer-3",
+      "joint-branch-2",
+      "joint-branch-3",
+      "rig-speed-2",
+      "rig-speed-3",
+      "rig-drill",
+      "supersilo"
+     ]
+    },
+    "underground": {
+     "key": "factory",
+     "guy": "fred",
+     "level": 1,
+     "sells": [
+      "pipe-width-2",
+      "pipe-width-3",
+      "silo-size-2",
+      "silo-size-3",
+      "rig-timer-2",
+      "rig-timer-3",
+      "joint-branch-2",
+      "joint-branch-3",
+      "refinery",
+      "refinery-efficiency-1",
+      "refinery-efficiency-2",
+      "refinery-durability-1",
+      "refinery-durability-2",
+      "refinery-booster",
+      "pipe-reveal-range-1",
+      "pipe-reveal-range-2",
+      "company-switch-speed-1",
+      "company-switch-speed-2"
+     ]
+    },
+    "turmoil_mpmap": {
+     "key": "factory",
+     "guy": "fred",
+     "level": 1,
+     "sells": [
+      "pipe-width-2",
+      "pipe-width-3",
+      "joint-thermal",
+      "joint-thermal-2",
+      "joint-thermal-3",
+      "link-left-link",
+      "link-right-link",
+      "silo-size-2",
+      "silo-size-3",
+      "supersilo",
+      "rig-timer-2",
+      "rig-timer-3",
+      "joint-branch-2",
+      "joint-branch-3",
+      "rig-drill",
+      "rig-speed-2",
+      "rig-speed-3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "workshop",
+   "name": "Workshop",
+   "campaigns": {
+    "turmoil": {
+     "key": "workshop",
+     "guy": "edward",
+     "level": 3,
+     "sells": [
+      "dowser-depth-2",
+      "dowser-depth-3",
+      "dowser-speed-2",
+      "dowser-speed-3",
+      "mole",
+      "mole-cells-2",
+      "mole-cells-3",
+      "mole-speed-2",
+      "mole-speed-3",
+      "scanner",
+      "scanner-size-2",
+      "scanner-size-3",
+      "mole-gas",
+      "mole-diamonds"
+     ]
+    },
+    "thio": {
+     "key": "workshop",
+     "guy": "edward",
+     "level": 1,
+     "sells": [
+      "dowser-depth-2",
+      "dowser-depth-3",
+      "dowser-speed-2",
+      "dowser-speed-3",
+      "mole",
+      "mole-cells-2",
+      "mole-cells-3",
+      "mole-speed-2",
+      "mole-speed-3",
+      "scanner",
+      "scanner-size-2",
+      "scanner-size-3",
+      "mole-gas",
+      "mole-treasures",
+      "mole-magma"
+     ]
+    },
+    "underground": {
+     "key": "workshop",
+     "guy": "edward",
+     "level": 1,
+     "sells": [
+      "dowser-depth-2",
+      "dowser-depth-3",
+      "dowser-speed-2",
+      "dowser-speed-3",
+      "mole",
+      "mole-cells-2",
+      "mole-cells-3",
+      "mole-speed-2",
+      "mole-speed-3",
+      "scanner",
+      "scanner-size-2",
+      "scanner-size-3",
+      "mole-water-mole",
+      "mole-range-1",
+      "mole-range-2"
+     ]
+    },
+    "turmoil_mpmap": {
+     "key": "workshop",
+     "guy": "edward",
+     "level": 1,
+     "sells": [
+      "dowser-depth-2",
+      "dowser-depth-3",
+      "dowser-speed-2",
+      "dowser-speed-3",
+      "mole",
+      "mole-gas",
+      "mole-cells-2",
+      "mole-cells-3",
+      "mole-speed-2",
+      "mole-speed-3",
+      "scanner",
+      "scanner-size-2",
+      "scanner-size-3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "stable",
+   "name": "Stable",
+   "campaigns": {
+    "turmoil": {
+     "key": "stable",
+     "guy": "raynor",
+     "level": 4,
+     "sells": [
+      "wagon-counter",
+      "wagon-size",
+      "wagon-speed",
+      "wagon-herd-size-2",
+      "wagon-herd-size-3"
+     ]
+    },
+    "thio": {
+     "key": "stable",
+     "guy": "raynor",
+     "level": 1,
+     "sells": [
+      "wagon-counter",
+      "wagon-size",
+      "wagon-speed",
+      "wagon-herd-size-2",
+      "wagon-herd-size-3"
+     ]
+    },
+    "underground": {
+     "key": "stable",
+     "guy": "raynor",
+     "level": 1,
+     "sells": [
+      "wagon-counter",
+      "wagon-size",
+      "wagon-speed",
+      "wagon-herd-size-2",
+      "wagon-herd-size-3"
+     ]
+    },
+    "turmoil_mpmap": {
+     "key": "stable",
+     "guy": "raynor",
+     "level": 1,
+     "sells": [
+      "wagon-counter",
+      "wagon-size",
+      "wagon-speed",
+      "wagon-herd-size-2",
+      "wagon-herd-size-3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "saloon",
+   "name": "Saloon",
+   "campaigns": {
+    "turmoil": {
+     "key": "saloon",
+     "guy": "daphne",
+     "level": 5,
+     "sells": []
+    },
+    "thio": {
+     "key": "saloon2",
+     "guy": "maeve",
+     "level": 3,
+     "sells": []
+    },
+    "underground": {
+     "key": "saloon3",
+     "guy": "sanjay",
+     "level": 3,
+     "sells": []
+    },
+    "turmoil_mpmap": {
+     "key": "saloon",
+     "guy": "daphne",
+     "level": 1,
+     "sells": []
+    }
+   }
+  },
+  {
+   "id": "shed",
+   "name": "Shed",
+   "campaigns": {
+    "thio": {
+     "key": "shed",
+     "guy": "jack",
+     "level": 2,
+     "sells": [
+      "heat-resistance",
+      "conductivity",
+      "gas-growth",
+      "gas-growth-speed",
+      "oil-conversion",
+      "conversion-speed"
+     ]
+    }
+   }
+  },
+  {
+   "id": "anthonys",
+   "name": "Anthony's",
+   "campaigns": {
+    "thio": {
+     "key": "underground",
+     "guy": "anthony",
+     "level": 4,
+     "sells": []
+    }
+   }
+  },
+  {
+   "id": "balloon",
+   "name": "Balloon",
+   "campaigns": {
+    "underground": {
+     "key": "balloon",
+     "guy": "boyd",
+     "level": 4,
+     "sells": []
+    }
+   }
+  },
+  {
+   "id": "water",
+   "name": "Water",
+   "campaigns": {
+    "underground": {
+     "key": "water",
+     "guy": "waterperson",
+     "level": 2,
+     "sells": [
+      "water-powered-drill-1",
+      "water-powered-drill-2"
+     ]
+    }
+   }
+  }
+ ]
+}

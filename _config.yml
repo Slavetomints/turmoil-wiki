@@ -1,0 +1,63 @@
+title: Not Enough Oil
+description: Unofficial Turmoil wiki. Upgrade prices, oil flow, auctions, maps, achievements and calculators, all from the game files.
+game_build: "19270738"
+game_version: "3.2.15.1"
+url: https://slavetomints.com # notenoughoil.wiki once that is registered
+steam_url: https://store.steampowered.com/app/361280/
+studio_url: https://gamious.com/portfolio/turmoil/
+discord_url: https://discord.gg/6RjnzmH
+repo_url: https://github.com/Slavetomints/turmoil-wiki
+permalink: pretty
+markdown: kramdown
+kramdown: { input: GFM, hard_wrap: false, auto_ids: false, parse_block_html: false }
+collections:
+  upgrades: { output: true, permalink: "/upgrades/:name/" }
+  tools: { output: true, permalink: "/tools/:name/" }
+  companies: { output: true, permalink: "/companies/:name/" }
+  ground: { output: true, permalink: "/ground/:name/" }
+  treasures: { output: true, permalink: "/treasures/:name/" }
+  animals: { output: true, permalink: "/animals/:name/" }
+  buildings: { output: true, permalink: "/town/:name/" }
+  services: { output: true, permalink: "/services/:name/" }
+  auctions: { output: true, permalink: "/auctions/:name/" }
+  areas: { output: true, permalink: "/areas/:name/" }
+  maps: { output: true, permalink: "/maps/:name/" }
+  people: { output: true, permalink: "/people/:name/" }
+  campaigns: { output: true, permalink: "/campaigns/:name/" }
+  awards: { output: true, permalink: "/awards/:name/" }
+  achievements: { output: true, permalink: "/achievements/:name/" }
+  mechanics: { output: true, permalink: "/mechanics/:name/" }
+  music: { output: true, permalink: "/music/:name/" }
+  versions: { output: true, permalink: "/versions/:name/" }
+  cut: { output: true, permalink: "/cut/:name/" }
+  reference: { output: true, permalink: "/reference/:name/" }
+  calculators: { output: true, permalink: "/calculators/:name/" }
+  guides: { output: true, permalink: "/guides/:name/" }
+  walkthroughs: { output: true, permalink: "/walkthroughs/:name/" }
+defaults:
+  - { scope: { path: "" }, values: { layout: default } }
+  - { scope: { path: "wip" }, values: { layout: progress, sitemap: false, fill: false } }
+  - { scope: { type: upgrades }, values: { layout: upgrade } }
+  - { scope: { type: tools }, values: { layout: thing } }
+  - { scope: { type: companies }, values: { layout: thing } }
+  - { scope: { type: ground }, values: { layout: thing } }
+  - { scope: { type: treasures }, values: { layout: treasure } }
+  - { scope: { type: animals }, values: { layout: thing } }
+  - { scope: { type: buildings }, values: { layout: building } }
+  - { scope: { type: services }, values: { layout: thing } }
+  - { scope: { type: auctions }, values: { layout: thing } }
+  - { scope: { type: areas }, values: { layout: area } }
+  - { scope: { type: maps }, values: { layout: map } }
+  - { scope: { type: people }, values: { layout: person } }
+  - { scope: { type: campaigns }, values: { layout: thing } }
+  - { scope: { type: awards }, values: { layout: thing } }
+  - { scope: { type: achievements }, values: { layout: achievement } }
+  - { scope: { type: mechanics }, values: { layout: thing } }
+  - { scope: { type: music }, values: { layout: thing } }
+  - { scope: { type: versions }, values: { layout: version } }
+  - { scope: { type: cut }, values: { layout: thing } }
+  - { scope: { type: reference }, values: { layout: thing } }
+  - { scope: { type: calculators }, values: { layout: calculator } }
+  - { scope: { type: guides }, values: { layout: thing } }
+  - { scope: { type: walkthroughs }, values: { layout: thing } }
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]

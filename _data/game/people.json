@@ -1,0 +1,1106 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": "blanche",
+   "keys": [
+    "blanche",
+    "guy1"
+   ],
+   "name": "Blanche",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "turmoil",
+     "expert": false
+    },
+    {
+     "campaign": "thio",
+     "expert": false
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "expert": false
+    }
+   ],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_blanche_0.png",
+   "lines": {
+    "hi_blanche_1": "Hey dudes!",
+    "hi_blanche_2": "Oil makes the world go ’round and fills my wallet!",
+    "got_land_blanche_1": "This one will be mine!",
+    "got_land_blanche_2": "Gotcha!",
+    "got_shares_blanche": "All mine!",
+    "got_no_shares_blanche": "Way too expensive!",
+    "prelude_blanche": "Hello there! Does being a lawyer sound interesting? Well, in truth it’s kinda boring, and I couldn’t handle it. I’ve got a serious case of oil fever and the only cure is finding oil.",
+    "hi_guy1": "Let's get that oil!",
+    "got_land_guy1_1": "My land. My oil.",
+    "got_land_guy1_2": "Just how I like it.",
+    "prelude_guy1": "Hello again! Do you like my new hat? It was very expensive. The oil industry has treated me well, and I'm back to show the competition how it's done. I could also use some more hats.",
+    "stockexchange_dlc_guy1_loseauction": "As if.",
+    "stockexchange_dlc_guy1_winauction": "Oh yes.",
+    "stockexchange_dlc_guy1_bid": "I bid @{amount}!"
+   }
+  },
+  {
+   "id": "daisy",
+   "keys": [
+    "daisy",
+    "daisy2"
+   ],
+   "name": "Daisy",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "turmoil",
+     "expert": false
+    },
+    {
+     "campaign": "underground",
+     "expert": false
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "expert": false
+    }
+   ],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_daisy_0.png",
+   "lines": {
+    "hi_daisy_1": "Hi there!",
+    "hi_daisy_2": "The black gold will make me filthy rich!",
+    "got_land_daisy_1": "Beat me!",
+    "got_land_daisy_2": "Oh yeah!",
+    "got_shares_daisy": "Hoo boy!",
+    "got_no_shares_daisy": "Oh well.",
+    "prelude_daisy": "Delighted to make your acquaintance! I made a nice living in real estate but it’s time for a new business plan. I’m going underground! I don’t like to dilly-dally, so let’s get to work!",
+    "prelude_daisy2": "It's good to be back! It was really annoying to find out about Blanche's oil wealth. But I won't get mad or jealous, I'll get even!",
+    "hi_daisy2_1": "It's good to be back! It was really annoying to find out about Blanche's oil wealth. But I won't get mad or jealous, I'll get even!",
+    "hi_daisy2_2": "Thanks to my oil money I was able to retire early and buy a nice boat. But I need a bigger boat, so let's get that cash!",
+    "got_land_daisy2_1": "Beat me!",
+    "got_land_daisy2_2": "Oh yeah!"
+   }
+  },
+  {
+   "id": "joshua",
+   "keys": [
+    "joshua",
+    "guy4"
+   ],
+   "name": "Joshua",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "turmoil",
+     "expert": false
+    },
+    {
+     "campaign": "thio",
+     "expert": false
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "expert": false
+    }
+   ],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_joshua_0.png",
+   "lines": {
+    "hi_joshua_1": "Good day to all!",
+    "hi_joshua_2": "I’m one mean son of a gun!",
+    "got_land_joshua_1": "’Til next year!",
+    "got_land_joshua_2": "Here’s where the oil is.",
+    "got_shares_joshua": "Yippee ki-yay!",
+    "got_no_shares_joshua": "I’ll buy some next time.",
+    "prelude_joshua": "Howdee partner! This dude has been herding cattle long enough to know that nights on the prairie are cold and lonely. I hope earning money with oil is as easy as throwing lassos.",
+    "hi_guy4": "Hey y'all!",
+    "got_land_guy4_1": "Yonder is where I'm going.",
+    "got_land_guy4_2": "Yeehaw!",
+    "prelude_guy4": "Howdy-do! This dude didn't need to think twice when he heard that a new area with lots of oil was opening up. Lookin' forward to get that sticky stuff out of the ground again!",
+    "stockexchange_dlc_guy4_loseauction": "Oh snap!",
+    "stockexchange_dlc_guy4_winauction": "Rock 'n roll!",
+    "stockexchange_dlc_guy4_bid": "@{amount} Right here!"
+   }
+  },
+  {
+   "id": "ricardo",
+   "keys": [
+    "ricardo",
+    "ricardo2"
+   ],
+   "name": "Ricardo",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "turmoil",
+     "expert": false
+    },
+    {
+     "campaign": "underground",
+     "expert": false
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "expert": false
+    }
+   ],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_ricardo_0.png",
+   "lines": {
+    "hi_ricardo_1": "What’s up folks!",
+    "hi_ricardo_2": "Make money, not war.",
+    "got_land_ricardo_1": "A great piece of land...",
+    "got_land_ricardo_2": "I sense it...this is gold.",
+    "got_shares_ricardo": "Too fast for you!",
+    "got_no_shares_ricardo": "Why didn’t I press earlier?",
+    "prelude_ricardo": "Buenos dias! I have sailed the world as a ship captain for years, and I can’t even swim. I don’t want to worry about drowning anymore, unless it’s in money!",
+    "prelude_ricardo2": "Thanks to my oil money I was able to retire early and buy a nice boat. But I need a bigger boat, so let's get that cash!",
+    "hi_ricardo2_1": "Away we go!",
+    "hi_ricardo2_2": "Ahoy, everyone!",
+    "got_land_ricardo2_1": "A great piece of land...",
+    "got_land_ricardo2_2": "I sense it...this is gold."
+   }
+  },
+  {
+   "id": "lisa",
+   "keys": [
+    "lisa"
+   ],
+   "name": "Lisa",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "turmoil",
+     "expert": true
+    },
+    {
+     "campaign": "thio",
+     "expert": true
+    },
+    {
+     "campaign": "underground",
+     "expert": true
+    }
+   ],
+   "powers": [
+    {
+     "campaign": "turmoil",
+     "text": "Barney will never have a chance with her, but Lisa keeps that to herself. This way, she never has to pay spillage fines.",
+     "changes": [
+      {
+       "field": "SpillageFineFactor",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "campaign": "thio",
+     "text": "Barney will never have a chance with her, but Lisa keeps that to herself. This way, she never has to pay spillage fines.",
+     "changes": [
+      {
+       "field": "SpillageFineFactor",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "campaign": "underground",
+     "text": "Barney will never have a chance with her, but Lisa keeps that to herself. This way, she never has to pay spillage fines.",
+     "changes": [
+      {
+       "field": "SpillageFineFactor",
+       "value": 0
+      }
+     ]
+    }
+   ],
+   "runs": [],
+   "art": "spr_portrait_lisa_0.png",
+   "lines": {
+    "hi_lisa_1": "What’s up?",
+    "hi_lisa_2": "Let’s get to work!",
+    "got_land_lisa_1": "I like this one.",
+    "got_land_lisa_2": "It’s time to drill!",
+    "got_shares_lisa": "Woohooo!",
+    "got_no_shares_lisa": "I’ll survive.",
+    "prelude_lisa": "Hey there! I may look young but this ain’t my first rodeo. I used to tag along with my dad from age 3 onwards, and he taught me everything about oil.",
+    "specialpower_lisa": "Barney will never have a chance with her, but Lisa keeps that to herself. This way, she never has to pay spillage fines.",
+    "stockexchange_dlc_lisa_loseauction": "Aw heck!",
+    "stockexchange_dlc_lisa_winauction": "Ka-ching!",
+    "stockexchange_dlc_lisa_bid": "Here's @{amount}."
+   }
+  },
+  {
+   "id": "henry",
+   "keys": [
+    "henry"
+   ],
+   "name": "Henry",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "turmoil",
+     "expert": true
+    },
+    {
+     "campaign": "thio",
+     "expert": true
+    },
+    {
+     "campaign": "underground",
+     "expert": true
+    }
+   ],
+   "powers": [
+    {
+     "campaign": "turmoil",
+     "text": "Henry has an exceptional bond with moles. You won’t have to search for diamonds anymore. If there’s a diamond in a level, Henry’s mole will have already uncovered it!",
+     "changes": [
+      {
+       "field": "UncoverDiamondRadius",
+       "value": 25
+      },
+      {
+       "field": "UncoverDiamondIntensity",
+       "value": 15
+      }
+     ]
+    },
+    {
+     "campaign": "thio",
+     "text": "Why look for treasures when you don't have to? Henry knows a handy mole who will have treasures uncovered for you.",
+     "changes": [
+      {
+       "field": "UncoverArtifactRadius",
+       "value": 25
+      },
+      {
+       "field": "UncoverArtifactIntensity",
+       "value": 15
+      }
+     ]
+    },
+    {
+     "campaign": "underground",
+     "text": "Every level a mole will reveal a water well",
+     "changes": [
+      {
+       "field": "FreeWaterMole",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "runs": [],
+   "art": "spr_portrait_henry_0.png",
+   "lines": {
+    "hi_henry_1": "Greetings!",
+    "hi_henry_2": "Very glad to be here!",
+    "got_land_henry_1": "Pardon me.",
+    "got_land_henry_2": "Best of luck, everyone!",
+    "got_shares_henry": "Jolly good!",
+    "got_no_shares_henry": "How very unpleasant.",
+    "prelude_henry": "Pleased to meet you! I used to dig up coal in England, but oil is much easier to bring to the surface. The weather here is much nicer as well.",
+    "specialpower_henry": "Henry has an exceptional bond with moles. You won’t have to search for diamonds anymore. If there’s a diamond in a level, Henry’s mole will have already uncovered it!",
+    "specialpower_henry_dlc": "Why look for treasures when you don't have to? Henry knows a handy mole who will have treasures uncovered for you.",
+    "stockexchange_dlc_henry_loseauction": "Hmpf.",
+    "stockexchange_dlc_henry_winauction": "There we go.",
+    "stockexchange_dlc_henry_bid": "@{amount} will do."
+   }
+  },
+  {
+   "id": "larry",
+   "keys": [
+    "larry"
+   ],
+   "name": "Larry",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "turmoil",
+     "expert": true
+    },
+    {
+     "campaign": "thio",
+     "expert": true
+    },
+    {
+     "campaign": "underground",
+     "expert": true
+    }
+   ],
+   "powers": [
+    {
+     "campaign": "turmoil",
+     "text": "Larry likes to splash money around, so he starts every level with 2500 dollars instead 2000.",
+     "changes": [
+      {
+       "field": "BonusStartingMoney",
+       "value": 500
+      }
+     ]
+    },
+    {
+     "campaign": "thio",
+     "text": "Larry likes to splash money around, so he starts every level with 2500 dollars instead 2000.",
+     "changes": [
+      {
+       "field": "BonusStartingMoney",
+       "value": 500
+      }
+     ]
+    },
+    {
+     "campaign": "underground",
+     "text": "Larry likes to splash money around, so he starts every level with 2500 dollars instead 2000.",
+     "changes": [
+      {
+       "field": "BonusStartingMoney",
+       "value": 500
+      }
+     ]
+    }
+   ],
+   "runs": [],
+   "art": "spr_portrait_larry_0.png",
+   "lines": {
+    "hi_larry_1": "Howdy-do partner.",
+    "hi_larry_2": "D’ya really think ya can beat me?",
+    "got_land_larry_1": "I’ll take it.",
+    "got_land_larry_2": "Money in the bank.",
+    "got_shares_larry": "Oh yeah baby!",
+    "got_no_shares_larry": "What a joke!",
+    "prelude_larry": "Hiya! I’ve been in the oil biz for ages and it made me filthy rich. I like to smoke cigars and chew on them, and I light them with 100 dollar bills.",
+    "specialpower_larry": "Larry likes to splash money around, so he starts every level with 2500 dollars instead 2000.",
+    "stockexchange_dlc_larry_loseauction": "Scram!",
+    "stockexchange_dlc_larry_winauction": "That's right!",
+    "stockexchange_dlc_larry_bid": "@{amount}, why not?"
+   }
+  },
+  {
+   "id": "jim-bob",
+   "keys": [
+    "jimbob"
+   ],
+   "name": "Jim Bob",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "turmoil",
+     "expert": true
+    },
+    {
+     "campaign": "thio",
+     "expert": true
+    },
+    {
+     "campaign": "underground",
+     "expert": true
+    }
+   ],
+   "powers": [
+    {
+     "campaign": "turmoil",
+     "text": "Jim Bob’s cousin always travels ahead of Jim Bob, and points to some oil right from the start of every level.",
+     "changes": [
+      {
+       "field": "InstantStartingDowsers",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "campaign": "thio",
+     "text": "Jim Bob’s cousin always travels ahead of Jim Bob, and points to some oil right from the start of every level.",
+     "changes": [
+      {
+       "field": "InstantStartingDowsers",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "campaign": "underground",
+     "text": "Jim Bob’s cousin always travels ahead of Jim Bob, and points to some oil right from the start of every level.",
+     "changes": [
+      {
+       "field": "InstantStartingDowsers",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "runs": [],
+   "art": "spr_portrait_jimbob_0.png",
+   "lines": {
+    "hi_jimbob_1": "Ello there.",
+    "hi_jimbob_2": "Oil is good for everything, even my hair.",
+    "got_land_jimbob_1": "Move over!",
+    "got_land_jimbob_2": "What a steal!",
+    "got_shares_jimbob": "All too easy.",
+    "got_no_shares_jimbob": "Darn it!",
+    "prelude_jimbob": "How are y’all doing? I used to sell snake oil, but soon found out that real oil was more profitable. It also spares me some black eyes.",
+    "specialpower_jimbob": "Jim Bob’s cousin always travels ahead of Jim Bob, and points to some oil right from the start of every level.",
+    "stockexchange_dlc_jimbob_loseauction": "But why?",
+    "stockexchange_dlc_jimbob_winauction": "I feel like dancing!",
+    "stockexchange_dlc_jimbob_bid": "@{amount}\nCome and get it!"
+   }
+  },
+  {
+   "id": "kai",
+   "keys": [
+    "guy2"
+   ],
+   "name": "Kai",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "thio",
+     "expert": false
+    }
+   ],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_guy2_0.png",
+   "lines": {
+    "hi_guy2": "This is where it starts.",
+    "got_land_guy2_1": "On to the black gold!",
+    "got_land_guy2_2": "Well worth it.",
+    "prelude_guy2": "Hi! My family came to America for the gold, but couldn't find anything. But now that the black gold has been discovered, I am determined to succeed this time.",
+    "stockexchange_dlc_guy2_loseauction": "Really?",
+    "stockexchange_dlc_guy2_winauction": "Bingo!",
+    "stockexchange_dlc_guy2_bid": "@{amount}\nLet's go!"
+   }
+  },
+  {
+   "id": "isabelle",
+   "keys": [
+    "guy3"
+   ],
+   "name": "Isabelle",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "thio",
+     "expert": false
+    }
+   ],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_guy3_0.png",
+   "lines": {
+    "hi_guy3": "Here we go.",
+    "got_land_guy3_1": "This is oilright!",
+    "got_land_guy3_2": "Let's move out!",
+    "prelude_guy3": "Heya! I used to make a living as a sharpshooter in rodeo shows. It's much easier to make money in oil, but it's always handy to be able to rely on old skills.",
+    "stockexchange_dlc_guy3_loseauction": "Ermahgerd.",
+    "stockexchange_dlc_guy3_winauction": "Badaboom!",
+    "stockexchange_dlc_guy3_bid": "How about @{amount}?"
+   }
+  },
+  {
+   "id": "mabel",
+   "keys": [
+    "mabel"
+   ],
+   "name": "Mabel",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "underground",
+     "expert": false
+    }
+   ],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_mabel.png",
+   "lines": {
+    "prelude_mabel": "Pleased to meet you! I've studied economics for many years, and now it's high time to put my knowledge into practice. Prepare to be outsmarted!",
+    "hi_mabel_1": "Happy to be here!",
+    "hi_mabel_2": "I can't wait to get started!",
+    "got_land_mabel_1": "I like this plot.",
+    "got_land_mabel_2": "Ka-ching!",
+    "got_shares_mabel": "n/a",
+    "got_no_shares_mabel": "n/a",
+    "specialpower_mabel": "n/a"
+   }
+  },
+  {
+   "id": "thorpe",
+   "keys": [
+    "thorpe"
+   ],
+   "name": "Thorpe",
+   "playable": true,
+   "playable_in": [
+    {
+     "campaign": "underground",
+     "expert": false
+    }
+   ],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_thorpe.png",
+   "lines": {
+    "prelude_thorpe": "Good to see you, and good game in advance! I'm used to playing sports, and I love competition. My oil endeavours will be a home run!",
+    "hi_thorpe_1": "Let's go!",
+    "hi_thorpe_2": "Game on!",
+    "got_land_thorpe_1": "In the end zone!",
+    "got_land_thorpe_2": "All mine!",
+    "got_shares_thorpe": "n/a",
+    "got_no_shares_thorpe": "n/a",
+    "specialpower_thorpe": "n/a"
+   }
+  },
+  {
+   "id": "mayor-turmoil",
+   "keys": [
+    "mayor"
+   ],
+   "name": "Mayor",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "turmoil",
+     "building": "townhall",
+     "level": 1
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "building": "townhall",
+     "level": 1
+    }
+   ],
+   "art": "spr_portrait_mayor_0.png",
+   "lines": {
+    "narrative_mayor_afterlevel1": "Good job! Now it’s time for the real work. Come to the town hall to meet your rivals, and get yourself a parcel of land for your next venture.",
+    "narrative_mayor_afterlevel1_expert": "Hey, it’s you again! Do you think you have what it takes to beat the experts? Let’s go to the town hall to see who you’re up against!",
+    "introduce_area2start_mayor_area2": "Our need for oil brings us to the desert! Here you can stumble upon rocks and diamonds in the ground. Let’s start the auction!",
+    "introduce_area3start_mayor_area3": "We’re moving again! This time we’re going to the plains, which has the profitable but tricky natural gas. Let’s start bidding!",
+    "introduce_area3start_mayor_area3_gastut1": "From now on, you can find pockets of gas in the ground. If you sell gas to companies, their oil price will temporarily sky rocket!",
+    "introduce_area3start_mayor_area3_gastut2": "But gas is not worth much if you let it escape through a rig. Be sure to close valves to direct it!",
+    "introduce_area3start_mayor_area3_gastut3": "Before you can sell gas to a company, visit Fred and buy the Left Link or Right Link upgrade first!",
+    "introduce_area4start_mayor_area4": "Winter is coming! We’re moving to the snow area. It has smaller gas pockets, but there’s a way to make ’em bigger! Let’s auction!",
+    "introduce_area5start_mayor_done": "That was it, folks! I’m out of land. Now let’s see who will become the new mayor!",
+    "introduce_area1half_mayor_mayorstips": "Do you feel your oil mining operation has room for improvement? Go to Mayor’s Tips and I’ll help you out.",
+    "introduce_area2half_mayor_stocks": "I have an announcement to make! I will soon retire as mayor. My successor will be the one who has the most shares of my town, which I will gradually sell at the new stock auction!",
+    "introduce_area4half_mayor_wincondition": "The race for the majority of the stocks is getting exciting! Remember that the first person with 50% becomes the new mayor!",
+    "introduce_endgame_mayor_earlywin": "Great job! You’ve acquired the majority of the shares and will become the new mayor! But before we bring out the cake, let’s mine out the rest of the land and earn some extra cash!",
+    "introduce_endgame_mayor_expertunlock": "Congratulations, you’ve won the game! You can now play Turmoil on expert mode, where the characters have special powers and the competition is tougher.",
+    "introduce_endgame_mayor_expertwin": "Woohoo, you’ve done it! You are now an expert player. Many congratulations and thanks for playing Turmoil!",
+    "narrative_distribution_mayor_tenants": "Welcome everyone! \nLet’s first introduce ourselves.",
+    "narrative_distribution_mayor_estates": "Let me assign you to your own piece of land. The first one is on the house!",
+    "narrative_distribution_mayor_done": "Now let’s get to drilling before I change my mind. Good luck!",
+    "narrative_plan_mayor": "This was it, guys! All the land has been mined.",
+    "narrative_gift_mayor_intro": "See that island over there? It’s yours to mine!",
+    "narrative_mayor_afterlevel1_dlc": "Welcome to my town, I'm the mayor here! It's good to see that you still have a thirst for oil, there's lots of it around here!\nPlease join me in the town hall for your first plot of land, it's on the house!",
+    "introduce_mayor_dlcarea2": "We're moving into new oil-rich lands! There's less gas here but I'm sure Jack will come up with something. First: land auction action!",
+    "introduce_mayor_dlcarea3": "The need for new land takes us over the mountains! Will we run out of gas? On to the auction!",
+    "narrative_distribution_mayor_tenants_dlc": "Welcome back everyone! How about a quick introduction?",
+    "narrative_distribution_mayor_estates_dlc": "Here's your first piece of land, free of charge! You're welcome!",
+    "narrative_distribution_mayor_done_dlc": "I hope it will have lots of oil, good luck!",
+    "stockexchange_dlc_mayor_welcome": "Welcome to the Stock Auction!",
+    "stockexchange_dlc_mayor_begin": "@{winner} has opened the bidding with @{startbid}!",
+    "stockexchange_dlc_mayor_onbid": "@{winner} has overbid @{loser} with @{bid}!",
+    "stockexchange_dlc_mayor_end": "@{winner} wins the auction and gets @{shares}% shares for the price of @{price}. Congratulations!",
+    "introduce_area2start_mayor_area2_mp": "Our need for oil brings us to the desert! Here you can stumble upon rocks in the ground, so think about upgrading your drill.\nWe also kick off the very first of my stock auctions, and those are vital if you want to become the next mayor!",
+    "narrative_mayor_underground_intro_car": "Welcome to my soon-to-be bustling little oil town! As you can no doubt see, I am a mayor who likes to be ahead of the times! I prefer to be transported by things on four wheels, rather than four legs. They're called cars, and cars need petrol. I hope you can provide that for me in the future!",
+    "narrative_mayor_underground_intro_land": "But let's first get back to the basics of oil-drilling! Please join me and the other entrepreneurs in the town hall for your first plot of land. And since some traditions are worth keeping, it's on the house!",
+    "narrative_mayor_underground_intro_balloon": "My good friend Lady Boyd will soon show up here. And she doesn't travel by foot, car, or horse!",
+    "narrative_mayor_underground_intro_stockauction": "The time has come to plan my retirement! I will gradually part with the stocks in my beautiful little town, and hand them over to the highest bidders and deepest diggers! Meet me at the stock auction and let the bidding begin!",
+    "narrative_distribution_mayor_estates_underground": "Here's your first piece of land. Free of charge, as promised.",
+    "narrative_distribution_mayor_tenants_underground": "Welcome welcome, everyone! How about a quick introduction?",
+    "narrative_distribution_mayor_done_underground": "Now go get that oil, good luck!",
+    "introduce_mayor_undergroundarea2": "It's time to head over to a new area! \n\nAre you having any succes creating petrol? It will certainly help beating the competition!"
+   }
+  },
+  {
+   "id": "mayor-the-heat-is-on",
+   "keys": [
+    "mayor2"
+   ],
+   "name": "Mayor",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "thio",
+     "building": "townhall",
+     "level": 1
+    }
+   ],
+   "art": "spr_portrait_mayor2_0.png",
+   "lines": {}
+  },
+  {
+   "id": "mayor-deeper-underground",
+   "keys": [
+    "mayor3"
+   ],
+   "name": "Mayor",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "underground",
+     "building": "townhall",
+     "level": 1
+    }
+   ],
+   "art": "spr_portrait_underground_mayor.png",
+   "lines": {}
+  },
+  {
+   "id": "william",
+   "keys": [
+    "william"
+   ],
+   "name": "William",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "turmoil",
+     "building": "bank",
+     "level": 1
+    },
+    {
+     "campaign": "thio",
+     "building": "bank",
+     "level": 1
+    },
+    {
+     "campaign": "underground",
+     "building": "bank",
+     "level": 1
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "building": "bank",
+     "level": 1
+    }
+   ],
+   "art": "spr_portrait_william_0.png",
+   "lines": {
+    "introduce_endgame_william_totalstats_normal": "Before you go test your skills in expert mode, pay a final visit to my bank to check out the overall statistics of your campaign!",
+    "introduce_endgame_william_totalstats_expert": "Terrific job! Visit me one final time to check out the statistics of your expert mode campaign!",
+    "dlc_goodbye_william_win": "Good game! Do you want to see your overall campaign stats? I've left a report at the town hall!",
+    "dlc_goodbye_william_lose": "Check out your overall stats at the town hall."
+   }
+  },
+  {
+   "id": "fred",
+   "keys": [
+    "fred"
+   ],
+   "name": "Fred",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "turmoil",
+     "building": "factory",
+     "level": 2
+    },
+    {
+     "campaign": "thio",
+     "building": "factory",
+     "level": 1
+    },
+    {
+     "campaign": "underground",
+     "building": "factory",
+     "level": 1
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "building": "factory",
+     "level": 1
+    }
+   ],
+   "art": "spr_portrait_fred_0.png",
+   "lines": {
+    "introduce_area2start_fred_rock": "Don’t feel like going around rocks? Then go straight through them with the special drill I’m offering at my factory!",
+    "introduce_area3start_fred_gas": "Buy my new machinery to use gas to your advantage!",
+    "introduce_area4start_fred_thermal": "My factory has new equipment on offer to increase the size of gas pockets.",
+    "introduce_area3half_fred_supersilo": "I’m sure you could use a bit more oil storage capacity. Guess what, I have invented something for that!",
+    "dlc_goodbye_fred_win": "You did it! You're so smart!",
+    "dlc_goodbye_fred_lose": "You can do better next time!",
+    "upgrade_purchased_fred": "Thanks for buying at Fred's! Enjoy!",
+    "introduce_fred_refinery_booster": "I've created an incredible boost upgrade for your refinery! Come and get it!",
+    "introduce_fred_pipe_reveal_range": "I have developed a new drill upgrade that helps you see more underground!"
+   }
+  },
+  {
+   "id": "edward",
+   "keys": [
+    "edward"
+   ],
+   "name": "Edward",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "turmoil",
+     "building": "workshop",
+     "level": 3
+    },
+    {
+     "campaign": "thio",
+     "building": "workshop",
+     "level": 1
+    },
+    {
+     "campaign": "underground",
+     "building": "workshop",
+     "level": 1
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "building": "workshop",
+     "level": 1
+    }
+   ],
+   "art": "spr_portrait_edward_0.png",
+   "lines": {
+    "introduce_area2start_edward_diamond": "If you see a diamond, you need a mole to get it above ground. I can teach them this valuable skill.",
+    "introduce_area3start_edward_gas": "Do you want to know where the gas is? I’ll train my moles to sniff it out!",
+    "introduce_edward_mole_lava": "You'll want to exploit magma as soon as you can, let my moles help you!",
+    "introduce_edward_mole_artefact": "Need some help digging up underground treasures? My moles will do the trick!",
+    "dlc_goodbye_edward_win": "Holy moly, you did great!",
+    "dlc_goodbye_edward_lose": "I've got a great idea, start over!",
+    "upgrade_purchased_edward": "Thank you kindly! Enjoy your purchase!",
+    "introduce_edward_water_mole": "My moles never cease to amaze me! With a new upgrade, they are able to find underground water."
+   }
+  },
+  {
+   "id": "raynor",
+   "keys": [
+    "raynor"
+   ],
+   "name": "Raynor",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "turmoil",
+     "building": "stable",
+     "level": 4
+    },
+    {
+     "campaign": "thio",
+     "building": "stable",
+     "level": 1
+    },
+    {
+     "campaign": "underground",
+     "building": "stable",
+     "level": 1
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "building": "stable",
+     "level": 1
+    }
+   ],
+   "art": "spr_portrait_raynor_0.png",
+   "lines": {
+    "dlc_goodbye_raynor_win": "Well played, I'm impressed!",
+    "dlc_goodbye_raynor_lose": "Don't give up and give it another shot!",
+    "upgrade_purchased_raynor": "I appreciate your patronage! Come back soon!"
+   }
+  },
+  {
+   "id": "daphne",
+   "keys": [
+    "daphne"
+   ],
+   "name": "Daphne",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "turmoil",
+     "building": "saloon",
+     "level": 5
+    },
+    {
+     "campaign": "turmoil_mpmap",
+     "building": "saloon",
+     "level": 1
+    }
+   ],
+   "art": "spr_portrait_daphne_0.png",
+   "lines": {}
+  },
+  {
+   "id": "kyle",
+   "keys": [
+    "kyle"
+   ],
+   "name": "Kyle",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_kyle_0.png",
+   "lines": {}
+  },
+  {
+   "id": "onno",
+   "keys": [
+    "onno"
+   ],
+   "name": "Onno",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_onno_0.png",
+   "lines": {}
+  },
+  {
+   "id": "barney",
+   "keys": [
+    "barney"
+   ],
+   "name": "Barney",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_barney_0.png",
+   "lines": {}
+  },
+  {
+   "id": "jill",
+   "keys": [
+    "jill"
+   ],
+   "name": "Jill",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_jill_0.png",
+   "lines": {}
+  },
+  {
+   "id": "maeve",
+   "keys": [
+    "maeve"
+   ],
+   "name": "Maeve",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "thio",
+     "building": "saloon2",
+     "level": 3
+    }
+   ],
+   "art": "spr_portrait_maeve_0.png",
+   "lines": {}
+  },
+  {
+   "id": "jack",
+   "keys": [
+    "jack"
+   ],
+   "name": "Jack",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "thio",
+     "building": "shed",
+     "level": 2
+    }
+   ],
+   "art": "spr_portrait_jack_0.png",
+   "lines": {
+    "introduce_jack_heatgrowth": "Do you want to convert magma heat into gas growth? Jack's got your back!",
+    "introduce_jack_convert": "My latest invention converts oil into gas. All yours, for just a couple of bucks!",
+    "upgrade_purchased_jack": "Many thanks for your purchase! You won't regret it."
+   }
+  },
+  {
+   "id": "anthony",
+   "keys": [
+    "anthony"
+   ],
+   "name": "Anthony",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "thio",
+     "building": "underground",
+     "level": 4
+    }
+   ],
+   "art": "spr_portrait_anthony_0.png",
+   "lines": {
+    "introduce_anthony_area1bonus": "Join the underground movement and help me find all the hidden treasures. It's a very rewarding business!",
+    "introduce_anthony_area2bonus": "If you collect all the underground treasures from the first two rows, I'll reveal a juicy plot for you in the next area!",
+    "introduce_anthony_islandbonus": "If you complete the treasures collection for me I'll show you the way to the oil-rich bonus island. Come talk to me if you have them!",
+    "introduce_anthony_prospect_available": "You managed to dig up all the treasures from the first area! I'll point out a nice plot of land when we start the next.",
+    "introduce_anthony_prospect_available_2": "You managed to dig up all the treasures from the first and second area! I'll point out a nice plot of land when we go to the final area.",
+    "introduce_anthony_bonusisland_available": "You've dug up all the treasures! Come to the Underground if you want to mine that juicy island.",
+    "introduce_anthony_bonusisland_lastchance": "All the land has been mined, but I still got a secret for you before the mayor can be chosen!"
+   }
+  },
+  {
+   "id": "philip",
+   "keys": [
+    "philip"
+   ],
+   "name": "Philip",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "spr_ticket_saloon_philip_0.png",
+   "lines": {}
+  },
+  {
+   "id": "tootsie",
+   "keys": [
+    "tootsie"
+   ],
+   "name": "Tootsie",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_cat_0.png",
+   "lines": {}
+  },
+  {
+   "id": "yvonne",
+   "keys": [
+    "waterperson"
+   ],
+   "name": "Yvonne",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "underground",
+     "building": "water",
+     "level": 2
+    }
+   ],
+   "art": "spr_portrait_underground_water.png",
+   "lines": {}
+  },
+  {
+   "id": "sanjay",
+   "keys": [
+    "sanjay"
+   ],
+   "name": "Sanjay",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "underground",
+     "building": "saloon3",
+     "level": 3
+    }
+   ],
+   "art": "spr_portrait_underground_saloon.png",
+   "lines": {}
+  },
+  {
+   "id": "dale",
+   "keys": [
+    "dale"
+   ],
+   "name": "Dale",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_underground_dynamite.png",
+   "lines": {}
+  },
+  {
+   "id": "lady-boyd",
+   "keys": [
+    "boyd"
+   ],
+   "name": "Lady Boyd",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [
+    {
+     "campaign": "underground",
+     "building": "balloon",
+     "level": 4
+    }
+   ],
+   "art": "spr_portrait_underground_deeper.png",
+   "lines": {}
+  },
+  {
+   "id": "walter",
+   "keys": [
+    "mayortrain"
+   ],
+   "name": "Walter",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "spr_portrait_mayortrain_0.png",
+   "lines": {}
+  },
+  {
+   "id": "ida",
+   "keys": [
+    "ida"
+   ],
+   "name": "Ida",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "Ida_Small.png",
+   "lines": {}
+  },
+  {
+   "id": "pedro",
+   "keys": [
+    "pedro"
+   ],
+   "name": "Pedro",
+   "playable": false,
+   "playable_in": [],
+   "powers": [],
+   "runs": [],
+   "art": "Pedro_Small.png",
+   "lines": {}
+  }
+ ]
+}

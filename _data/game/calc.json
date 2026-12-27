@@ -1,0 +1,2050 @@
+{
+ "game_build": "19270738",
+ "data": {
+  "upgrades": [
+   {
+    "id": "pipe-width-2",
+    "name": "Width 2",
+    "group": "Pipe",
+    "in": {
+     "turmoil": [
+      7500,
+      2,
+      []
+     ],
+     "thio": [
+      7500,
+      1,
+      []
+     ],
+     "underground": [
+      7500,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      3750,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "pipe-width-3",
+    "name": "Width 3",
+    "group": "Pipe",
+    "in": {
+     "turmoil": [
+      15000,
+      2,
+      [
+       "pipe-width-2"
+      ]
+     ],
+     "thio": [
+      15000,
+      1,
+      [
+       "pipe-width-2"
+      ]
+     ],
+     "underground": [
+      15000,
+      1,
+      [
+       "pipe-width-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      7500,
+      1,
+      [
+       "pipe-width-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "silo-size-2",
+    "name": "Size 2",
+    "group": "Silo",
+    "in": {
+     "turmoil": [
+      7500,
+      2,
+      []
+     ],
+     "thio": [
+      7500,
+      1,
+      []
+     ],
+     "underground": [
+      7500,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      3750,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "silo-size-3",
+    "name": "Size 3",
+    "group": "Silo",
+    "in": {
+     "turmoil": [
+      15000,
+      2,
+      [
+       "silo-size-2"
+      ]
+     ],
+     "thio": [
+      15000,
+      1,
+      [
+       "silo-size-2"
+      ]
+     ],
+     "underground": [
+      15000,
+      1,
+      [
+       "silo-size-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      7500,
+      1,
+      [
+       "silo-size-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "rig-timer-2",
+    "name": "Timer 2",
+    "group": "Rig",
+    "in": {
+     "turmoil": [
+      20000,
+      2,
+      []
+     ],
+     "thio": [
+      20000,
+      1,
+      []
+     ],
+     "underground": [
+      20000,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      10000,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "rig-timer-3",
+    "name": "Timer 3",
+    "group": "Rig",
+    "in": {
+     "turmoil": [
+      30000,
+      2,
+      [
+       "rig-timer-2"
+      ]
+     ],
+     "thio": [
+      30000,
+      1,
+      [
+       "rig-timer-2"
+      ]
+     ],
+     "underground": [
+      30000,
+      1,
+      [
+       "rig-timer-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      15000,
+      1,
+      [
+       "rig-timer-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "joint-branch-2",
+    "name": "Branch 2",
+    "group": "Joint",
+    "in": {
+     "turmoil": [
+      12500,
+      2,
+      []
+     ],
+     "thio": [
+      12500,
+      1,
+      []
+     ],
+     "underground": [
+      12500,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      6250,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "joint-branch-3",
+    "name": "Branch 3",
+    "group": "Joint",
+    "in": {
+     "turmoil": [
+      25000,
+      2,
+      [
+       "joint-branch-2"
+      ]
+     ],
+     "thio": [
+      25000,
+      1,
+      [
+       "joint-branch-2"
+      ]
+     ],
+     "underground": [
+      25000,
+      1,
+      [
+       "joint-branch-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      12500,
+      1,
+      [
+       "joint-branch-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "dowser-depth-2",
+    "name": "Depth 2",
+    "group": "Dowser",
+    "in": {
+     "turmoil": [
+      7500,
+      3,
+      []
+     ],
+     "thio": [
+      7500,
+      1,
+      []
+     ],
+     "underground": [
+      7500,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      3750,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "dowser-depth-3",
+    "name": "Depth 3",
+    "group": "Dowser",
+    "in": {
+     "turmoil": [
+      15000,
+      3,
+      [
+       "dowser-depth-2"
+      ]
+     ],
+     "thio": [
+      15000,
+      1,
+      [
+       "dowser-depth-2"
+      ]
+     ],
+     "underground": [
+      15000,
+      1,
+      [
+       "dowser-depth-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      7500,
+      1,
+      [
+       "dowser-depth-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "dowser-speed-2",
+    "name": "Speed 2",
+    "group": "Dowser",
+    "in": {
+     "turmoil": [
+      7500,
+      3,
+      []
+     ],
+     "thio": [
+      7500,
+      1,
+      []
+     ],
+     "underground": [
+      7500,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      3750,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "dowser-speed-3",
+    "name": "Speed 3",
+    "group": "Dowser",
+    "in": {
+     "turmoil": [
+      15000,
+      3,
+      [
+       "dowser-speed-2"
+      ]
+     ],
+     "thio": [
+      15000,
+      1,
+      [
+       "dowser-speed-2"
+      ]
+     ],
+     "underground": [
+      15000,
+      1,
+      [
+       "dowser-speed-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      7500,
+      1,
+      [
+       "dowser-speed-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole",
+    "name": "Mole",
+    "group": "Mole",
+    "in": {
+     "turmoil": [
+      10000,
+      3,
+      []
+     ],
+     "thio": [
+      10000,
+      1,
+      []
+     ],
+     "underground": [
+      10000,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      5000,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "mole-cells-2",
+    "name": "Cells 2",
+    "group": "Mole",
+    "in": {
+     "turmoil": [
+      10000,
+      3,
+      [
+       "mole"
+      ]
+     ],
+     "thio": [
+      10000,
+      1,
+      [
+       "mole"
+      ]
+     ],
+     "underground": [
+      10000,
+      1,
+      [
+       "mole"
+      ]
+     ],
+     "turmoil_mpmap": [
+      5000,
+      1,
+      [
+       "mole"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole-cells-3",
+    "name": "Cells 3",
+    "group": "Mole",
+    "in": {
+     "turmoil": [
+      20000,
+      3,
+      [
+       "mole-cells-2"
+      ]
+     ],
+     "thio": [
+      20000,
+      1,
+      [
+       "mole-cells-2"
+      ]
+     ],
+     "underground": [
+      20000,
+      1,
+      [
+       "mole-cells-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      10000,
+      1,
+      [
+       "mole-cells-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole-speed-2",
+    "name": "Speed 2",
+    "group": "Mole",
+    "in": {
+     "turmoil": [
+      10000,
+      3,
+      [
+       "mole"
+      ]
+     ],
+     "thio": [
+      10000,
+      1,
+      [
+       "mole"
+      ]
+     ],
+     "underground": [
+      10000,
+      1,
+      [
+       "mole"
+      ]
+     ],
+     "turmoil_mpmap": [
+      5000,
+      1,
+      [
+       "mole"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole-speed-3",
+    "name": "Speed 3",
+    "group": "Mole",
+    "in": {
+     "turmoil": [
+      20000,
+      3,
+      [
+       "mole-speed-2"
+      ]
+     ],
+     "thio": [
+      20000,
+      1,
+      [
+       "mole-speed-2"
+      ]
+     ],
+     "underground": [
+      20000,
+      1,
+      [
+       "mole-speed-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      10000,
+      1,
+      [
+       "mole-speed-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "scanner",
+    "name": "Scanner",
+    "group": "Scanner",
+    "in": {
+     "turmoil": [
+      25000,
+      3,
+      []
+     ],
+     "thio": [
+      25000,
+      1,
+      []
+     ],
+     "underground": [
+      25000,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      15000,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "scanner-size-2",
+    "name": "Size 2",
+    "group": "Scanner",
+    "in": {
+     "turmoil": [
+      15000,
+      3,
+      [
+       "scanner"
+      ]
+     ],
+     "thio": [
+      15000,
+      1,
+      [
+       "scanner"
+      ]
+     ],
+     "underground": [
+      15000,
+      1,
+      [
+       "scanner"
+      ]
+     ],
+     "turmoil_mpmap": [
+      7500,
+      1,
+      [
+       "scanner"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "scanner-size-3",
+    "name": "Size 3",
+    "group": "Scanner",
+    "in": {
+     "turmoil": [
+      15000,
+      3,
+      [
+       "scanner-size-2"
+      ]
+     ],
+     "thio": [
+      15000,
+      1,
+      [
+       "scanner-size-2"
+      ]
+     ],
+     "underground": [
+      15000,
+      1,
+      [
+       "scanner-size-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      12500,
+      1,
+      [
+       "scanner-size-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "wagon-counter",
+    "name": "Counter",
+    "group": "Wagon",
+    "in": {
+     "turmoil": [
+      5000,
+      4,
+      []
+     ],
+     "thio": [
+      5000,
+      1,
+      []
+     ],
+     "underground": [
+      5000,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      2500,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "wagon-size",
+    "name": "Size",
+    "group": "Wagon",
+    "in": {
+     "turmoil": [
+      15000,
+      4,
+      []
+     ],
+     "thio": [
+      15000,
+      1,
+      []
+     ],
+     "underground": [
+      15000,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      7500,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "wagon-speed",
+    "name": "Speed",
+    "group": "Wagon",
+    "in": {
+     "turmoil": [
+      25000,
+      4,
+      [
+       "wagon-size"
+      ]
+     ],
+     "thio": [
+      25000,
+      1,
+      [
+       "wagon-size"
+      ]
+     ],
+     "underground": [
+      25000,
+      1,
+      [
+       "wagon-size"
+      ]
+     ],
+     "turmoil_mpmap": [
+      12500,
+      1,
+      [
+       "wagon-size"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "wagon-herd-size-2",
+    "name": "Herd size 2",
+    "group": "Wagon",
+    "in": {
+     "turmoil": [
+      15000,
+      4,
+      []
+     ],
+     "thio": [
+      15000,
+      1,
+      []
+     ],
+     "underground": [
+      15000,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      7500,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "wagon-herd-size-3",
+    "name": "Herd size 3",
+    "group": "Wagon",
+    "in": {
+     "turmoil": [
+      30000,
+      4,
+      [
+       "wagon-herd-size-2"
+      ]
+     ],
+     "thio": [
+      30000,
+      1,
+      [
+       "wagon-herd-size-2"
+      ]
+     ],
+     "underground": [
+      30000,
+      1,
+      [
+       "wagon-herd-size-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      15000,
+      1,
+      [
+       "wagon-herd-size-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "rig-drill",
+    "name": "Drill",
+    "group": "Rig",
+    "in": {
+     "turmoil": [
+      30000,
+      9,
+      []
+     ],
+     "thio": [
+      30000,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      15000,
+      2,
+      []
+     ]
+    }
+   },
+   {
+    "id": "supersilo",
+    "name": "Supersilo",
+    "group": "Supersilo",
+    "in": {
+     "turmoil": [
+      35000,
+      24,
+      [
+       "silo-size-3"
+      ]
+     ],
+     "thio": [
+      35000,
+      1,
+      [
+       "silo-size-3"
+      ]
+     ],
+     "turmoil_mpmap": [
+      17500,
+      5,
+      [
+       "silo-size-3"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "joint-thermal",
+    "name": "Thermal",
+    "group": "Joint",
+    "in": {
+     "turmoil": [
+      60000,
+      30,
+      []
+     ],
+     "turmoil_mpmap": [
+      25000,
+      9,
+      []
+     ]
+    }
+   },
+   {
+    "id": "joint-thermal-2",
+    "name": "Thermal 2",
+    "group": "Joint",
+    "in": {
+     "turmoil": [
+      30000,
+      30,
+      [
+       "joint-thermal"
+      ]
+     ],
+     "turmoil_mpmap": [
+      12500,
+      9,
+      [
+       "joint-thermal"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "joint-thermal-3",
+    "name": "Thermal 3",
+    "group": "Joint",
+    "in": {
+     "turmoil": [
+      30000,
+      30,
+      [
+       "joint-thermal-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      12500,
+      9,
+      [
+       "joint-thermal-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "link-left-link",
+    "name": "Left link",
+    "group": "Link",
+    "in": {
+     "turmoil": [
+      30000,
+      19,
+      []
+     ],
+     "turmoil_mpmap": [
+      12500,
+      5,
+      []
+     ]
+    }
+   },
+   {
+    "id": "link-right-link",
+    "name": "Right link",
+    "group": "Link",
+    "in": {
+     "turmoil": [
+      30000,
+      19,
+      []
+     ],
+     "turmoil_mpmap": [
+      12500,
+      5,
+      []
+     ]
+    }
+   },
+   {
+    "id": "mole-gas",
+    "name": "Gas",
+    "group": "Mole",
+    "in": {
+     "turmoil": [
+      15000,
+      19,
+      [
+       "mole"
+      ]
+     ],
+     "thio": [
+      15000,
+      1,
+      [
+       "mole"
+      ]
+     ],
+     "turmoil_mpmap": [
+      7500,
+      5,
+      [
+       "mole"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole-diamonds",
+    "name": "Diamonds",
+    "group": "Mole",
+    "in": {
+     "turmoil": [
+      20000,
+      9,
+      [
+       "mole"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "rig-speed-2",
+    "name": "Speed 2",
+    "group": "Rig",
+    "in": {
+     "turmoil": [
+      15000,
+      30,
+      []
+     ],
+     "thio": [
+      15000,
+      1,
+      []
+     ],
+     "turmoil_mpmap": [
+      7500,
+      1,
+      []
+     ]
+    }
+   },
+   {
+    "id": "rig-speed-3",
+    "name": "Speed 3",
+    "group": "Rig",
+    "in": {
+     "turmoil": [
+      30000,
+      30,
+      [
+       "rig-speed-2"
+      ]
+     ],
+     "thio": [
+      30000,
+      1,
+      [
+       "rig-speed-2"
+      ]
+     ],
+     "turmoil_mpmap": [
+      15000,
+      1,
+      [
+       "rig-speed-2"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole-treasures",
+    "name": "Treasures",
+    "group": "Mole",
+    "in": {
+     "thio": [
+      10000,
+      4,
+      [
+       "mole"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole-magma",
+    "name": "Magma",
+    "group": "Mole",
+    "in": {
+     "thio": [
+      10000,
+      3,
+      [
+       "mole"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "heat-resistance",
+    "name": "Heat Resistance",
+    "group": "Magma",
+    "in": {
+     "thio": [
+      30000,
+      2,
+      []
+     ]
+    }
+   },
+   {
+    "id": "conductivity",
+    "name": "Conductivity",
+    "group": "Magma",
+    "in": {
+     "thio": [
+      20000,
+      2,
+      [
+       "heat-resistance"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "gas-growth",
+    "name": "Gas Growth",
+    "group": "Magma",
+    "in": {
+     "thio": [
+      40000,
+      11,
+      [
+       "conductivity"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "gas-growth-speed",
+    "name": "Gas Growth Speed",
+    "group": "Magma",
+    "in": {
+     "thio": [
+      25000,
+      11,
+      [
+       "gas-growth"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "oil-conversion",
+    "name": "Oil Conversion",
+    "group": "Magma",
+    "in": {
+     "thio": [
+      45000,
+      21,
+      [
+       "conductivity"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "conversion-speed",
+    "name": "Conversion Speed",
+    "group": "Magma",
+    "in": {
+     "thio": [
+      30000,
+      21,
+      [
+       "oil-conversion"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "refinery",
+    "name": "Refinery",
+    "group": "Refinery",
+    "in": {
+     "underground": [
+      20000,
+      3,
+      []
+     ]
+    }
+   },
+   {
+    "id": "refinery-efficiency-1",
+    "name": "Refinery efficiency 1",
+    "group": "Refinery",
+    "in": {
+     "underground": [
+      10000,
+      6,
+      [
+       "refinery"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "refinery-efficiency-2",
+    "name": "Refinery efficiency 2",
+    "group": "Refinery",
+    "in": {
+     "underground": [
+      15000,
+      6,
+      [
+       "refinery-efficiency-1"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "refinery-durability-1",
+    "name": "Refinery durability 1",
+    "group": "Refinery",
+    "in": {
+     "underground": [
+      10000,
+      6,
+      [
+       "refinery"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "refinery-durability-2",
+    "name": "Refinery durability 2",
+    "group": "Refinery",
+    "in": {
+     "underground": [
+      15000,
+      6,
+      [
+       "refinery-durability-1"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "refinery-booster",
+    "name": "Refinery booster",
+    "group": "Refinery",
+    "in": {
+     "underground": [
+      20000,
+      9,
+      [
+       "refinery"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole-water-mole",
+    "name": "Water Mole",
+    "group": "Mole",
+    "in": {
+     "underground": [
+      10000,
+      2,
+      [
+       "mole"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole-range-1",
+    "name": "Mole Range 1",
+    "group": "Mole",
+    "in": {
+     "underground": [
+      10000,
+      7,
+      [
+       "mole-water-mole"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "mole-range-2",
+    "name": "Mole Range 2",
+    "group": "Mole",
+    "in": {
+     "underground": [
+      12500,
+      7,
+      [
+       "mole-range-1"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "pipe-reveal-range-1",
+    "name": "Pipe reveal range 1",
+    "group": "Pipe",
+    "in": {
+     "underground": [
+      10000,
+      7,
+      []
+     ]
+    }
+   },
+   {
+    "id": "pipe-reveal-range-2",
+    "name": "Pipe reveal range 2",
+    "group": "Pipe",
+    "in": {
+     "underground": [
+      15000,
+      7,
+      [
+       "pipe-reveal-range-1"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "company-switch-speed-1",
+    "name": "Company switch speed 1",
+    "group": "Oil companies",
+    "in": {
+     "underground": [
+      5000,
+      5,
+      []
+     ]
+    }
+   },
+   {
+    "id": "company-switch-speed-2",
+    "name": "Company switch speed 2",
+    "group": "Oil companies",
+    "in": {
+     "underground": [
+      10000,
+      5,
+      [
+       "company-switch-speed-1"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "water-powered-drill-1",
+    "name": "Water powered drill 1",
+    "group": "Drill",
+    "in": {
+     "underground": [
+      10000,
+      2,
+      []
+     ]
+    }
+   },
+   {
+    "id": "water-powered-drill-2",
+    "name": "Water powered drill 2",
+    "group": "Drill",
+    "in": {
+     "underground": [
+      15000,
+      2,
+      [
+       "water-powered-drill-1"
+      ]
+     ]
+    }
+   }
+  ],
+  "levels": {
+   "turmoil": {
+    "RigPrice": 350,
+    "RigOilCapacity": 559,
+    "RigTimer": 6.6,
+    "RigRequiredFreeSpace": 40,
+    "SiloPrice": [
+     250
+    ],
+    "SiloOilStorage": [
+     1950
+    ],
+    "SuperSiloOilStorage": 10140,
+    "ElbowPrice": 50,
+    "ElbowWrapPrice": 150,
+    "PipeUnitPrice": [
+     2
+    ],
+    "PipeOilTransfer": [
+     11.7
+    ],
+    "PipeGasTransfer": [
+     11.7
+    ],
+    "PipeWaterTransfer": [
+     11.3
+    ],
+    "WagonPrice": 150,
+    "WagonTransfer": [
+     54.6
+    ],
+    "WagonOilStorage": [
+     195
+    ],
+    "WagonHerd": 15,
+    "WagonMaxSpeed": [
+     60
+    ],
+    "LevelDuration": 900,
+    "LevelHalfWidth": 400,
+    "LevelHeight": 310,
+    "SpillageFineInitial": 1000,
+    "SpillageFinePerUnit": 3,
+    "DowserPrice": 100,
+    "LoanUnitAmount": 500,
+    "LoanMonthlyInterest": 0.1,
+    "LoanInterestFactor": 0.01,
+    "EarlyWithdrawalBonus": 1000,
+    "OilDepletedBonus": 1000,
+    "GasDepletedBonus": 1000,
+    "AllOilSoldBonus": 1000,
+    "CompanyGasSellFactor": 12,
+    "CompanyMaxGasPriceChange": [
+     0.04,
+     0.02,
+     0.01,
+     0.009,
+     0.008,
+     0.007,
+     0.006,
+     0.005,
+     0.004,
+     0.003,
+     0.002
+    ],
+    "CompanyMaxGasPriceChangeThreshold": [
+     0,
+     2.5,
+     3,
+     3.5,
+     4,
+     4.5,
+     5,
+     5.5,
+     6.5,
+     8,
+     10
+    ],
+    "CompanyMinGasPriceChange": [
+     -0.04,
+     -0.05,
+     -0.07,
+     -0.09,
+     -0.11,
+     -0.13,
+     -0.15,
+     -0.5
+    ],
+    "CompanyMinGasPriceChangeThreshold": [
+     0,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "thio": {
+    "RigPrice": 350,
+    "RigOilCapacity": 559,
+    "RigTimer": 6.6,
+    "RigRequiredFreeSpace": 40,
+    "SiloPrice": [
+     250
+    ],
+    "SiloOilStorage": [
+     1950
+    ],
+    "SuperSiloOilStorage": 10140,
+    "ElbowPrice": 50,
+    "ElbowWrapPrice": 150,
+    "PipeUnitPrice": [
+     2
+    ],
+    "PipeOilTransfer": [
+     11.7
+    ],
+    "PipeGasTransfer": [
+     11.7
+    ],
+    "PipeWaterTransfer": [
+     11.3
+    ],
+    "WagonPrice": 150,
+    "WagonTransfer": [
+     54.6
+    ],
+    "WagonOilStorage": [
+     195
+    ],
+    "WagonHerd": 15,
+    "WagonMaxSpeed": [
+     60
+    ],
+    "LevelDuration": 900,
+    "LevelHalfWidth": 400,
+    "LevelHeight": 310,
+    "SpillageFineInitial": 1000,
+    "SpillageFinePerUnit": 3,
+    "DowserPrice": 100,
+    "LoanUnitAmount": 500,
+    "LoanMonthlyInterest": 0.1,
+    "LoanInterestFactor": 0.01,
+    "EarlyWithdrawalBonus": 1000,
+    "OilDepletedBonus": 1000,
+    "GasDepletedBonus": 1000,
+    "AllOilSoldBonus": 1000,
+    "CompanyGasSellFactor": 12,
+    "CompanyMaxGasPriceChange": [
+     0.04,
+     0.02,
+     0.01,
+     0.009,
+     0.008,
+     0.007,
+     0.006,
+     0.005,
+     0.004,
+     0.003,
+     0.002
+    ],
+    "CompanyMaxGasPriceChangeThreshold": [
+     0,
+     2.5,
+     3,
+     3.5,
+     4,
+     4.5,
+     5,
+     5.5,
+     6.5,
+     8,
+     10
+    ],
+    "CompanyMinGasPriceChange": [
+     -0.04,
+     -0.05,
+     -0.07,
+     -0.09,
+     -0.11,
+     -0.13,
+     -0.15,
+     -0.5
+    ],
+    "CompanyMinGasPriceChangeThreshold": [
+     0,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "underground": {
+    "RigPrice": 350,
+    "RigOilCapacity": 559,
+    "RigTimer": 6.6,
+    "RigRequiredFreeSpace": 40,
+    "SiloPrice": [
+     250
+    ],
+    "SiloOilStorage": [
+     1950
+    ],
+    "SuperSiloOilStorage": 10140,
+    "ElbowPrice": 50,
+    "ElbowWrapPrice": 0,
+    "PipeUnitPrice": [
+     2
+    ],
+    "PipeOilTransfer": [
+     11.7
+    ],
+    "PipeGasTransfer": [
+     11.7
+    ],
+    "PipeWaterTransfer": [
+     11.3,
+     16.95,
+     22.6
+    ],
+    "WagonPrice": 150,
+    "WagonTransfer": [
+     54.6
+    ],
+    "WagonOilStorage": [
+     195
+    ],
+    "WagonHerd": 15,
+    "WagonMaxSpeed": [
+     60
+    ],
+    "LevelDuration": 900,
+    "LevelHalfWidth": 400,
+    "LevelHeight": 310,
+    "SpillageFineInitial": 1000,
+    "SpillageFinePerUnit": 3,
+    "DowserPrice": 100,
+    "LoanUnitAmount": 500,
+    "LoanMonthlyInterest": 0.1,
+    "LoanInterestFactor": 0.01,
+    "EarlyWithdrawalBonus": 1000,
+    "OilDepletedBonus": 1000,
+    "GasDepletedBonus": 1000,
+    "AllOilSoldBonus": 1000,
+    "CompanyGasSellFactor": 12,
+    "CompanyMaxGasPriceChange": [
+     0.04,
+     0.02,
+     0.01,
+     0.009,
+     0.008,
+     0.007,
+     0.006,
+     0.005,
+     0.004,
+     0.003,
+     0.002
+    ],
+    "CompanyMaxGasPriceChangeThreshold": [
+     0,
+     2.5,
+     3,
+     3.5,
+     4,
+     4.5,
+     5,
+     5.5,
+     6.5,
+     8,
+     10
+    ],
+    "CompanyMinGasPriceChange": [
+     -0.04,
+     -0.05,
+     -0.07,
+     -0.09,
+     -0.11,
+     -0.13,
+     -0.15,
+     -0.5
+    ],
+    "CompanyMinGasPriceChangeThreshold": [
+     0,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "turmoil_mpmap": {
+    "RigPrice": 350,
+    "RigOilCapacity": 559,
+    "RigTimer": 6.6,
+    "RigRequiredFreeSpace": 40,
+    "SiloPrice": [
+     250
+    ],
+    "SiloOilStorage": [
+     1950
+    ],
+    "SuperSiloOilStorage": 10140,
+    "ElbowPrice": 50,
+    "ElbowWrapPrice": 150,
+    "PipeUnitPrice": [
+     2
+    ],
+    "PipeOilTransfer": [
+     11.7
+    ],
+    "PipeGasTransfer": [
+     11.7
+    ],
+    "PipeWaterTransfer": [
+     11.3
+    ],
+    "WagonPrice": 150,
+    "WagonTransfer": [
+     54.6
+    ],
+    "WagonOilStorage": [
+     195
+    ],
+    "WagonHerd": 15,
+    "WagonMaxSpeed": [
+     60
+    ],
+    "LevelDuration": 900,
+    "LevelHalfWidth": 400,
+    "LevelHeight": 310,
+    "SpillageFineInitial": 1000,
+    "SpillageFinePerUnit": 3,
+    "DowserPrice": 100,
+    "LoanUnitAmount": 500,
+    "LoanMonthlyInterest": 0.1,
+    "LoanInterestFactor": 0.01,
+    "EarlyWithdrawalBonus": 1000,
+    "OilDepletedBonus": 1000,
+    "GasDepletedBonus": 1000,
+    "AllOilSoldBonus": 1000,
+    "CompanyGasSellFactor": 12,
+    "CompanyMaxGasPriceChange": [
+     0.04,
+     0.02,
+     0.01,
+     0.009,
+     0.008,
+     0.007,
+     0.006,
+     0.005,
+     0.004,
+     0.003,
+     0.002
+    ],
+    "CompanyMaxGasPriceChangeThreshold": [
+     0,
+     2.5,
+     3,
+     3.5,
+     4,
+     4.5,
+     5,
+     5.5,
+     6.5,
+     8,
+     10
+    ],
+    "CompanyMinGasPriceChange": [
+     -0.04,
+     -0.05,
+     -0.07,
+     -0.09,
+     -0.11,
+     -0.13,
+     -0.15,
+     -0.5
+    ],
+    "CompanyMinGasPriceChangeThreshold": [
+     0,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  "land": [
+   2000,
+   3000,
+   4000,
+   5000,
+   6000,
+   8000,
+   10000,
+   12000,
+   15000,
+   18000,
+   21000,
+   24000
+  ],
+  "prices": {
+   "oil": {
+    "base": [
+     0.7,
+     0.9
+    ],
+    "wave": [
+     0.1,
+     0.3
+    ],
+    "period": [
+     166.67,
+     333.33
+    ]
+   },
+   "petrol": {
+    "base": [
+     2.3,
+     2.5
+    ],
+    "wave": [
+     0.3,
+     0.7
+    ],
+    "period": [
+     166.67,
+     333.33
+    ]
+   },
+   "water": {
+    "base": [
+     0.7,
+     0.9
+    ],
+    "wave": [
+     0.1,
+     0.3
+    ],
+    "period": [
+     166.67,
+     333.33
+    ]
+   }
+  },
+  "shares": {
+   "turmoil": {
+    "total": 100,
+    "levels": 40,
+    "tiers": null,
+    "amounts": null
+   },
+   "thio": {
+    "total": 100,
+    "levels": 30,
+    "tiers": [
+     15,
+     11,
+     3,
+     1
+    ],
+    "amounts": [
+     0,
+     5,
+     10,
+     15
+    ]
+   },
+   "underground": {
+    "total": 100,
+    "levels": 16,
+    "tiers": [
+     6,
+     4,
+     4,
+     2
+    ],
+    "amounts": [
+     0,
+     4,
+     8,
+     14
+    ]
+   },
+   "turmoil_mpmap": {
+    "total": 100,
+    "levels": 12,
+    "tiers": [
+     1,
+     1,
+     3,
+     4,
+     3
+    ],
+    "amounts": [
+     0,
+     3,
+     7,
+     10,
+     12
+    ]
+   }
+  },
+  "achievements": [
+   {
+    "id": "serious-money",
+    "name": "Serious Money",
+    "text": "Earn a profit of more than $50,000 in a single level."
+   },
+   {
+    "id": "the-big-haul",
+    "name": "The Big Haul",
+    "text": "Earn a profit of more than $100,000 in a single level."
+   },
+   {
+    "id": "millionaire",
+    "name": "Millionaire",
+    "text": "Have more than one million in your bank account"
+   },
+   {
+    "id": "cake",
+    "name": "Cake!",
+    "text": "Beat the campaign."
+   },
+   {
+    "id": "expert",
+    "name": "Expert",
+    "text": "Beat the campaign in expert mode."
+   },
+   {
+    "id": "filthy-rich",
+    "name": "Filthy Rich",
+    "text": "Beat the campaign and have more than one million in your bank account."
+   },
+   {
+    "id": "mayor-shareholder",
+    "name": "Mayor Shareholder",
+    "text": "Own all the shares."
+   },
+   {
+    "id": "oil-tycoon",
+    "name": "Oil Tycoon",
+    "text": "Own all the shares and have one million in your bank account."
+   },
+   {
+    "id": "empty-milkshake",
+    "name": "Empty Milkshake",
+    "text": "Get all the oil in a level above ground."
+   },
+   {
+    "id": "good-deal",
+    "name": "Good Deal",
+    "text": "Boost the oil price above $2.00."
+   },
+   {
+    "id": "great-deal",
+    "name": "Great Deal",
+    "text": "Boost the oil price above $2.50."
+   },
+   {
+    "id": "dubious-deal",
+    "name": "Dubious Deal",
+    "text": "Sell oil at a price below $0.25."
+   },
+   {
+    "id": "factory-man",
+    "name": "Factory Man",
+    "text": "Buy all the factory upgrades."
+   },
+   {
+    "id": "workshopper",
+    "name": "Workshopper",
+    "text": "Buy all the workshop upgrades."
+   },
+   {
+    "id": "stablelized",
+    "name": "Stablelized",
+    "text": "Buy all the stable upgrades."
+   },
+   {
+    "id": "shiny",
+    "name": "Shiny",
+    "text": "Get a diamond."
+   },
+   {
+    "id": "tip-top",
+    "name": "Tip Top",
+    "text": "Read all the Mayor's Tips."
+   },
+   {
+    "id": "big-spiller",
+    "name": "Big Spiller",
+    "text": "Get a spillage fine of over $10,000."
+   },
+   {
+    "id": "overbidder",
+    "name": "Overbidder",
+    "text": "Overbid someone at the land auction."
+   },
+   {
+    "id": "big-spender",
+    "name": "Big Spender",
+    "text": "Pay $10,000 or more for a piece of land."
+   },
+   {
+    "id": "promising",
+    "name": "Promising",
+    "text": "Earn a profit of more than $10,000 in a single level."
+   },
+   {
+    "id": "juicy",
+    "name": "Juicy",
+    "text": "Earn a profit of more than $25,000 in a single level."
+   },
+   {
+    "id": "tree-fiddy",
+    "name": "Tree Fiddy",
+    "text": "Boost the oil price up to $3.50."
+   },
+   {
+    "id": "dove-hunt",
+    "name": "Dove Hunt",
+    "text": "Practice shooting on the dove. (The Heat Is On)"
+   },
+   {
+    "id": "cat-whisperer",
+    "name": "Cat Whisperer",
+    "text": "Acquaint yourself with the village cat. (The Heat Is On)"
+   },
+   {
+    "id": "as-good-as-it-gets",
+    "name": "As Good As It Gets",
+    "text": "Sell a treasure for $2,000 or more (The Heat Is On)"
+   },
+   {
+    "id": "digging-it",
+    "name": "Digging It",
+    "text": "Complete Anthony’s treasure collection. (The Heat Is On)"
+   },
+   {
+    "id": "magmificent",
+    "name": "Magmificent",
+    "text": "Convert an oil well to gas and triple its size. (The Heat Is On)"
+   },
+   {
+    "id": "methodical",
+    "name": "Methodical",
+    "text": "Buy all the shed upgrades. (The Heat Is On)"
+   },
+   {
+    "id": "taking-the-heat",
+    "name": "Taking the Heat",
+    "text": "Beat the The Heat Is On campaign."
+   },
+   {
+    "id": "on-fire",
+    "name": "On Fire",
+    "text": "Beat the The Heat Is On campaign in expert mode."
+   },
+   {
+    "id": "theres-no-more-panic-in-this-town",
+    "name": "There's no more panic in this town",
+    "text": "Beat the Deeper Underground campaign (Deeper Underground)"
+   },
+   {
+    "id": "ruby-ruby-ruby-ruby",
+    "name": "Ruby ruby ruby ruby!",
+    "text": "Get a ruby (Deeper Underground)"
+   },
+   {
+    "id": "truly-madly-deeply",
+    "name": "Truly, Madly, Deeply",
+    "text": "Reach a depth of 1000 meters in Deep Mode (Deeper Underground)"
+   },
+   {
+    "id": "know-when-to-hold-em",
+    "name": "Know when to hold 'em",
+    "text": "Win a game of Dice Dice Dice (Deeper Underground)"
+   },
+   {
+    "id": "boom-boom-boom-boom",
+    "name": "Boom, boom, boom, boom!!",
+    "text": "Blow up hard rock with dynamite (Deeper Underground)"
+   },
+   {
+    "id": "chasing-waterfalls",
+    "name": "Chasing Waterfalls",
+    "text": "Do a water map research (Deeper Underground)"
+   },
+   {
+    "id": "gasolina",
+    "name": "Gasolina",
+    "text": "Boost a refinery (Deeper Underground)"
+   },
+   {
+    "id": "youre-the-best",
+    "name": "You're the Best",
+    "text": "Beat the Deeper Underground campaign in expert mode (Deeper Underground)"
+   }
+  ]
+ }
+}

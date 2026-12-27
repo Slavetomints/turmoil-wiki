@@ -1,0 +1,6 @@
+---
+layout: default
+---
+{% assign a = page.ids[0] | row_of: "achievements" %}<h1>{{ page.title }}</h1>
+<aside class="poster" aria-label="Facts"><p class="kind">Achievement</p><div class="face night">{{ page.pic | art: page.title }}</div><dl><div><dt>Steam says</dt><dd>{{ a.text }}</dd></div><div><dt>Needs</dt><dd>{% if page.dlc %}{{ page.dlc | wl }} DLC{% else %}Base game{% endif %}</dd></div>{% if page.where %}<div><dt>Counts in</dt><dd>{{ page.where | fill }}</dd></div>{% endif %}</dl><ul class="go"><li><a href="{{ '/calculators/achievement-tracker/' | relative_url }}#{{ a.id }}">Tick it off</a></li></ul></aside>
+<div class="prose">{{ content }}</div>

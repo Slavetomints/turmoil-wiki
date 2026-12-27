@@ -1,0 +1,14 @@
+# which of the game's window frames a part of the site uses
+frames: { upgrades: factory, tools: factory, companies: factory, ground: workshop, treasures: stable, animals: stable, buildings: bank, services: saloon, auctions: townhall, areas: generic, maps: generic, people: generic, campaigns: townhall, awards: townhall, achievements: townhall, mechanics: workshop, music: saloon, versions: generic, cut: workshop, reference: bank, calculators: bank, guides: stable, walkthroughs: stable }
+# main street on the front page: picture, what it opens, address, height
+street:
+  - [left, Companies, /companies/, 240]
+  - [townhall, Campaigns, /campaigns/, 215]
+  - [bank, Calculators, /calculators/, 200]
+  - [factory, Upgrades, /upgrades/, 150]
+  - [workshop, How it works, /mechanics/, 200]
+  - [stable, Tools, /tools/, 195]
+  - [saloon, Deals, /services/, 190]
+  - [anthonys, Treasures, /treasures/, 190]
+  - [research, Underground, /ground/, 215]
+  - [balloon, Areas, /areas/, 290]

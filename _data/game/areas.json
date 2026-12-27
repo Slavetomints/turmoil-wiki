@@ -1,0 +1,2863 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": "fertile-lands",
+   "key": "fertile",
+   "name": "Fertile Lands",
+   "name_from": "game",
+   "campaign": "turmoil",
+   "levels": [
+    1,
+    8
+   ],
+   "months": [
+    3,
+    6,
+    6,
+    6,
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     320,
+     102
+    ],
+    [
+     394,
+     106
+    ],
+    [
+     462,
+     106
+    ],
+    [
+     280,
+     157
+    ],
+    [
+     334,
+     161
+    ],
+    [
+     389,
+     164
+    ],
+    [
+     454,
+     164
+    ],
+    [
+     48,
+     189
+    ],
+    [
+     153,
+     177
+    ],
+    [
+     237,
+     203
+    ],
+    [
+     320,
+     220
+    ],
+    [
+     384,
+     225
+    ],
+    [
+     457,
+     224
+    ],
+    [
+     99,
+     215
+    ],
+    [
+     173,
+     240
+    ],
+    [
+     236,
+     266
+    ],
+    [
+     303,
+     273
+    ],
+    [
+     378,
+     282
+    ],
+    [
+     451,
+     283
+    ],
+    [
+     40,
+     259
+    ],
+    [
+     102,
+     287
+    ],
+    [
+     190,
+     313
+    ],
+    [
+     283,
+     335
+    ],
+    [
+     372,
+     351
+    ],
+    [
+     457,
+     360
+    ],
+    [
+     167,
+     360
+    ],
+    [
+     266,
+     392
+    ],
+    [
+     366,
+     425
+    ],
+    [
+     463,
+     437
+    ],
+    [
+     360,
+     503
+    ],
+    [
+     472,
+     499
+    ],
+    [
+     474,
+     554
+    ]
+   ],
+   "oil": [
+    28000,
+    52000
+   ],
+   "gas": [
+    0,
+    0
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    0,
+    0
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    0,
+    0
+   ],
+   "diamonds": 0,
+   "art": "Fertile_Area_Image.png",
+   "single_game": {
+    "name": "Fertile",
+    "province": "fertile",
+    "seed_index": 0,
+    "start_money": 2000,
+    "start_dynamite": 0,
+    "oil": [
+     21060,
+     56160
+    ],
+    "rock": [
+     0,
+     0
+    ],
+    "hard_rock": [
+     0,
+     0
+    ],
+    "gas": [
+     0,
+     0
+    ],
+    "water": [
+     0,
+     0
+    ],
+    "magma": [
+     0,
+     0
+    ],
+    "dynamite": [
+     0,
+     0
+    ],
+    "diamond": false,
+    "upgrades": [
+     "pipe-width-2",
+     "pipe-width-3",
+     "silo-size-2",
+     "silo-size-3",
+     "joint-branch-2",
+     "joint-branch-3",
+     "dowser-depth-2",
+     "dowser-depth-3",
+     "dowser-speed-2",
+     "dowser-speed-3",
+     "mole",
+     "mole-cells-2",
+     "scanner",
+     "scanner-size-2",
+     "scanner-size-3",
+     "wagon-counter",
+     "wagon-size",
+     "wagon-speed",
+     "wagon-herd-size-2",
+     "wagon-herd-size-3"
+    ],
+    "classic_index": 0,
+    "flags": {
+     "bonus_island": false,
+     "thio": false,
+     "underground": false,
+     "deep_mode": false,
+     "needs_base": false
+    },
+    "ignored": []
+   }
+  },
+  {
+   "id": "desert",
+   "key": "desert",
+   "name": "Desert",
+   "name_from": "game",
+   "campaign": "turmoil",
+   "levels": [
+    9,
+    18
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     37,
+     570
+    ],
+    [
+     94,
+     580
+    ],
+    [
+     155,
+     587
+    ],
+    [
+     217,
+     584
+    ],
+    [
+     41,
+     651
+    ],
+    [
+     103,
+     651
+    ],
+    [
+     159,
+     651
+    ],
+    [
+     231,
+     650
+    ],
+    [
+     305,
+     649
+    ],
+    [
+     45,
+     724
+    ],
+    [
+     109,
+     723
+    ],
+    [
+     179,
+     727
+    ],
+    [
+     246,
+     722
+    ],
+    [
+     323,
+     710
+    ],
+    [
+     45,
+     798
+    ],
+    [
+     113,
+     803
+    ],
+    [
+     190,
+     803
+    ],
+    [
+     261,
+     804
+    ],
+    [
+     335,
+     763
+    ],
+    [
+     345,
+     813
+    ],
+    [
+     46,
+     874
+    ],
+    [
+     120,
+     879
+    ],
+    [
+     199,
+     882
+    ],
+    [
+     274,
+     880
+    ],
+    [
+     357,
+     874
+    ],
+    [
+     434,
+     858
+    ],
+    [
+     44,
+     941
+    ],
+    [
+     125,
+     946
+    ],
+    [
+     205,
+     948
+    ],
+    [
+     281,
+     946
+    ],
+    [
+     368,
+     940
+    ],
+    [
+     452,
+     929
+    ],
+    [
+     50,
+     1020
+    ],
+    [
+     129,
+     1019
+    ],
+    [
+     212,
+     1021
+    ],
+    [
+     289,
+     1021
+    ],
+    [
+     379,
+     999
+    ],
+    [
+     383,
+     1046
+    ],
+    [
+     462,
+     1014
+    ],
+    [
+     529,
+     1040
+    ]
+   ],
+   "oil": [
+    18000,
+    64000
+   ],
+   "gas": [
+    0,
+    0
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    0,
+    0
+   ],
+   "diamonds": 0.5,
+   "art": "Desert_Area_Image.png",
+   "single_game": {
+    "name": "Desert",
+    "province": "desert",
+    "seed_index": 1,
+    "start_money": 2000,
+    "start_dynamite": 0,
+    "oil": [
+     21060,
+     56160
+    ],
+    "rock": [
+     1,
+     8
+    ],
+    "hard_rock": [
+     0,
+     0
+    ],
+    "gas": [
+     0,
+     0
+    ],
+    "water": [
+     0,
+     0
+    ],
+    "magma": [
+     0,
+     0
+    ],
+    "dynamite": [
+     0,
+     0
+    ],
+    "diamond": false,
+    "upgrades": [
+     "pipe-width-2",
+     "pipe-width-3",
+     "silo-size-2",
+     "silo-size-3",
+     "joint-branch-2",
+     "joint-branch-3",
+     "dowser-depth-2",
+     "dowser-depth-3",
+     "dowser-speed-2",
+     "dowser-speed-3",
+     "mole",
+     "mole-cells-2",
+     "scanner",
+     "scanner-size-2",
+     "scanner-size-3",
+     "wagon-counter",
+     "wagon-size",
+     "wagon-speed",
+     "wagon-herd-size-2",
+     "wagon-herd-size-3",
+     "rig-timer-2",
+     "mole-cells-3",
+     "mole-speed-2",
+     "mole-speed-3",
+     "rig-drill"
+    ],
+    "classic_index": 1,
+    "flags": {
+     "bonus_island": false,
+     "thio": false,
+     "underground": false,
+     "deep_mode": false,
+     "needs_base": false
+    },
+    "ignored": []
+   }
+  },
+  {
+   "id": "plains",
+   "key": "plains",
+   "name": "Plains",
+   "name_from": "game",
+   "campaign": "turmoil",
+   "levels": [
+    19,
+    29
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     617,
+     705
+    ],
+    [
+     672,
+     673
+    ],
+    [
+     741,
+     626
+    ],
+    [
+     842,
+     600
+    ],
+    [
+     748,
+     705
+    ],
+    [
+     839,
+     692
+    ],
+    [
+     912,
+     687
+    ],
+    [
+     979,
+     685
+    ],
+    [
+     1051,
+     660
+    ],
+    [
+     1057,
+     714
+    ],
+    [
+     1137,
+     662
+    ],
+    [
+     1137,
+     716
+    ],
+    [
+     573,
+     813
+    ],
+    [
+     632,
+     793
+    ],
+    [
+     704,
+     783
+    ],
+    [
+     779,
+     780
+    ],
+    [
+     850,
+     777
+    ],
+    [
+     926,
+     775
+    ],
+    [
+     1033,
+     773
+    ],
+    [
+     1142,
+     778
+    ],
+    [
+     578,
+     893
+    ],
+    [
+     641,
+     877
+    ],
+    [
+     712,
+     870
+    ],
+    [
+     788,
+     865
+    ],
+    [
+     858,
+     862
+    ],
+    [
+     934,
+     857
+    ],
+    [
+     1003,
+     857
+    ],
+    [
+     1070,
+     856
+    ],
+    [
+     1143,
+     859
+    ],
+    [
+     641,
+     944
+    ],
+    [
+     711,
+     947
+    ],
+    [
+     788,
+     944
+    ],
+    [
+     860,
+     943
+    ],
+    [
+     937,
+     945
+    ],
+    [
+     1009,
+     943
+    ],
+    [
+     1075,
+     946
+    ],
+    [
+     1143,
+     951
+    ],
+    [
+     709,
+     1021
+    ],
+    [
+     785,
+     1024
+    ],
+    [
+     859,
+     1025
+    ],
+    [
+     935,
+     1025
+    ],
+    [
+     1007,
+     1027
+    ],
+    [
+     1076,
+     1028
+    ],
+    [
+     1144,
+     1029
+    ]
+   ],
+   "oil": [
+    14000,
+    72000
+   ],
+   "gas": [
+    250,
+    723
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    0,
+    0
+   ],
+   "diamonds": 0.5,
+   "art": "Plains_Area_Image.png",
+   "single_game": {
+    "name": "Plains",
+    "province": "plains",
+    "seed_index": 2,
+    "start_money": 2000,
+    "start_dynamite": 0,
+    "oil": [
+     21060,
+     56160
+    ],
+    "rock": [
+     1,
+     8
+    ],
+    "hard_rock": [
+     0,
+     0
+    ],
+    "gas": [
+     640,
+     1440
+    ],
+    "water": [
+     0,
+     0
+    ],
+    "magma": [
+     0,
+     0
+    ],
+    "dynamite": [
+     0,
+     0
+    ],
+    "diamond": false,
+    "upgrades": [
+     "pipe-width-2",
+     "pipe-width-3",
+     "silo-size-2",
+     "silo-size-3",
+     "joint-branch-2",
+     "joint-branch-3",
+     "dowser-depth-2",
+     "dowser-depth-3",
+     "dowser-speed-2",
+     "dowser-speed-3",
+     "mole",
+     "mole-cells-2",
+     "scanner",
+     "scanner-size-2",
+     "scanner-size-3",
+     "wagon-counter",
+     "wagon-size",
+     "wagon-speed",
+     "wagon-herd-size-2",
+     "wagon-herd-size-3",
+     "rig-timer-2",
+     "mole-cells-3",
+     "mole-speed-2",
+     "mole-speed-3",
+     "rig-timer-3",
+     "supersilo",
+     "link-left-link",
+     "link-right-link",
+     "mole-gas",
+     "rig-drill"
+    ],
+    "classic_index": 2,
+    "flags": {
+     "bonus_island": false,
+     "thio": false,
+     "underground": false,
+     "deep_mode": false,
+     "needs_base": true
+    },
+    "ignored": []
+   }
+  },
+  {
+   "id": "snow",
+   "key": "snow",
+   "name": "Snow",
+   "name_from": "game",
+   "campaign": "turmoil",
+   "levels": [
+    30,
+    40
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     711,
+     113
+    ],
+    [
+     777,
+     110
+    ],
+    [
+     842,
+     108
+    ],
+    [
+     905,
+     106
+    ],
+    [
+     966,
+     105
+    ],
+    [
+     1034,
+     104
+    ],
+    [
+     714,
+     175
+    ],
+    [
+     780,
+     168
+    ],
+    [
+     848,
+     164
+    ],
+    [
+     915,
+     161
+    ],
+    [
+     982,
+     159
+    ],
+    [
+     1055,
+     158
+    ],
+    [
+     1132,
+     155
+    ],
+    [
+     708,
+     231
+    ],
+    [
+     778,
+     228
+    ],
+    [
+     851,
+     226
+    ],
+    [
+     926,
+     225
+    ],
+    [
+     999,
+     227
+    ],
+    [
+     1086,
+     227
+    ],
+    [
+     692,
+     300
+    ],
+    [
+     770,
+     296
+    ],
+    [
+     852,
+     293
+    ],
+    [
+     934,
+     292
+    ],
+    [
+     1012,
+     291
+    ],
+    [
+     1091,
+     293
+    ],
+    [
+     1160,
+     332
+    ],
+    [
+     679,
+     368
+    ],
+    [
+     767,
+     358
+    ],
+    [
+     853,
+     352
+    ],
+    [
+     941,
+     350
+    ],
+    [
+     1024,
+     353
+    ],
+    [
+     1110,
+     356
+    ],
+    [
+     684,
+     429
+    ],
+    [
+     769,
+     412
+    ],
+    [
+     855,
+     413
+    ],
+    [
+     944,
+     419
+    ],
+    [
+     1036,
+     430
+    ],
+    [
+     1130,
+     424
+    ],
+    [
+     703,
+     499
+    ],
+    [
+     778,
+     471
+    ],
+    [
+     854,
+     478
+    ],
+    [
+     947,
+     509
+    ],
+    [
+     1047,
+     514
+    ],
+    [
+     1135,
+     489
+    ]
+   ],
+   "oil": [
+    10000,
+    80000
+   ],
+   "gas": [
+    120,
+    223
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    0,
+    0
+   ],
+   "diamonds": 0.5,
+   "art": "bkg_air_snow_wide_1.png",
+   "single_game": {
+    "name": "Snow",
+    "province": "snow",
+    "seed_index": 3,
+    "start_money": 2000,
+    "start_dynamite": 0,
+    "oil": [
+     21060,
+     56160
+    ],
+    "rock": [
+     1,
+     8
+    ],
+    "hard_rock": [
+     0,
+     0
+    ],
+    "gas": [
+     160,
+     360
+    ],
+    "water": [
+     0,
+     0
+    ],
+    "magma": [
+     0,
+     0
+    ],
+    "dynamite": [
+     0,
+     0
+    ],
+    "diamond": false,
+    "upgrades": [
+     "pipe-width-2",
+     "pipe-width-3",
+     "silo-size-2",
+     "silo-size-3",
+     "joint-branch-2",
+     "joint-branch-3",
+     "dowser-depth-2",
+     "dowser-depth-3",
+     "dowser-speed-2",
+     "dowser-speed-3",
+     "mole",
+     "mole-cells-2",
+     "scanner",
+     "scanner-size-2",
+     "scanner-size-3",
+     "wagon-counter",
+     "wagon-size",
+     "wagon-speed",
+     "wagon-herd-size-2",
+     "wagon-herd-size-3",
+     "rig-timer-2",
+     "mole-cells-3",
+     "mole-speed-2",
+     "mole-speed-3",
+     "rig-timer-3",
+     "supersilo",
+     "link-left-link",
+     "link-right-link",
+     "mole-gas",
+     "joint-thermal",
+     "joint-thermal-2",
+     "joint-thermal-3",
+     "rig-speed-2",
+     "rig-speed-3",
+     "rig-drill"
+    ],
+    "classic_index": 3,
+    "flags": {
+     "bonus_island": false,
+     "thio": false,
+     "underground": false,
+     "deep_mode": false,
+     "needs_base": true
+    },
+    "ignored": []
+   }
+  },
+  {
+   "id": "hills",
+   "key": "hills",
+   "name": "Hills",
+   "name_from": "files",
+   "campaign": "thio",
+   "levels": [
+    1,
+    10
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     184,
+     143
+    ],
+    [
+     41,
+     205
+    ],
+    [
+     109,
+     200
+    ],
+    [
+     174,
+     198
+    ],
+    [
+     43,
+     263
+    ],
+    [
+     107,
+     260
+    ],
+    [
+     172,
+     259
+    ],
+    [
+     46,
+     323
+    ],
+    [
+     118,
+     322
+    ],
+    [
+     189,
+     319
+    ],
+    [
+     55,
+     389
+    ],
+    [
+     144,
+     385
+    ],
+    [
+     227,
+     381
+    ],
+    [
+     66,
+     451
+    ],
+    [
+     170,
+     448
+    ],
+    [
+     265,
+     448
+    ],
+    [
+     64,
+     524
+    ],
+    [
+     178,
+     519
+    ],
+    [
+     278,
+     524
+    ],
+    [
+     65,
+     593
+    ],
+    [
+     174,
+     590
+    ],
+    [
+     272,
+     601
+    ],
+    [
+     57,
+     667
+    ],
+    [
+     137,
+     665
+    ],
+    [
+     205,
+     668
+    ],
+    [
+     284,
+     673
+    ],
+    [
+     54,
+     749
+    ],
+    [
+     130,
+     745
+    ],
+    [
+     207,
+     746
+    ],
+    [
+     294,
+     747
+    ],
+    [
+     49,
+     830
+    ],
+    [
+     128,
+     830
+    ],
+    [
+     215,
+     830
+    ],
+    [
+     286,
+     834
+    ],
+    [
+     344,
+     836
+    ],
+    [
+     48,
+     908
+    ],
+    [
+     139,
+     906
+    ],
+    [
+     229,
+     905
+    ],
+    [
+     306,
+     912
+    ],
+    [
+     386,
+     913
+    ]
+   ],
+   "oil": [
+    15000,
+    52000
+   ],
+   "gas": [
+    800,
+    1300
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    1,
+    2
+   ],
+   "diamonds": 0,
+   "art": "bkg_air_hills_wide_1.png",
+   "single_game": null
+  },
+  {
+   "id": "mountains",
+   "key": "mountains",
+   "name": "Mountains",
+   "name_from": "files",
+   "campaign": "thio",
+   "levels": [
+    11,
+    20
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     438,
+     116
+    ],
+    [
+     505,
+     117
+    ],
+    [
+     583,
+     118
+    ],
+    [
+     667,
+     119
+    ],
+    [
+     402,
+     173
+    ],
+    [
+     480,
+     177
+    ],
+    [
+     570,
+     179
+    ],
+    [
+     667,
+     183
+    ],
+    [
+     378,
+     239
+    ],
+    [
+     470,
+     244
+    ],
+    [
+     570,
+     244
+    ],
+    [
+     668,
+     247
+    ],
+    [
+     371,
+     323
+    ],
+    [
+     463,
+     319
+    ],
+    [
+     570,
+     315
+    ],
+    [
+     665,
+     313
+    ],
+    [
+     743,
+     313
+    ],
+    [
+     378,
+     405
+    ],
+    [
+     475,
+     400
+    ],
+    [
+     572,
+     392
+    ],
+    [
+     666,
+     386
+    ],
+    [
+     741,
+     383
+    ],
+    [
+     400,
+     488
+    ],
+    [
+     486,
+     478
+    ],
+    [
+     581,
+     464
+    ],
+    [
+     669,
+     455
+    ],
+    [
+     739,
+     448
+    ],
+    [
+     414,
+     558
+    ],
+    [
+     506,
+     543
+    ],
+    [
+     593,
+     530
+    ],
+    [
+     671,
+     518
+    ],
+    [
+     741,
+     508
+    ],
+    [
+     451,
+     633
+    ],
+    [
+     536,
+     617
+    ],
+    [
+     615,
+     601
+    ],
+    [
+     681,
+     584
+    ],
+    [
+     746,
+     565
+    ],
+    [
+     573,
+     698
+    ],
+    [
+     642,
+     672
+    ],
+    [
+     702,
+     648
+    ]
+   ],
+   "oil": [
+    10000,
+    64000
+   ],
+   "gas": [
+    80,
+    210
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    1,
+    2
+   ],
+   "diamonds": 0,
+   "art": "Mountains_Area_Image.png",
+   "single_game": null
+  },
+  {
+   "id": "volcanic-lands",
+   "key": "volcano",
+   "name": "Volcanic Lands",
+   "name_from": "game",
+   "campaign": "thio",
+   "levels": [
+    21,
+    30
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     1061,
+     129
+    ],
+    [
+     1139,
+     125
+    ],
+    [
+     1075,
+     179
+    ],
+    [
+     1142,
+     175
+    ],
+    [
+     1067,
+     228
+    ],
+    [
+     1137,
+     227
+    ],
+    [
+     1014,
+     300
+    ],
+    [
+     1067,
+     291
+    ],
+    [
+     1136,
+     289
+    ],
+    [
+     999,
+     386
+    ],
+    [
+     1064,
+     371
+    ],
+    [
+     1138,
+     367
+    ],
+    [
+     994,
+     453
+    ],
+    [
+     1069,
+     440
+    ],
+    [
+     1137,
+     442
+    ],
+    [
+     975,
+     515
+    ],
+    [
+     1058,
+     505
+    ],
+    [
+     1137,
+     506
+    ],
+    [
+     999,
+     569
+    ],
+    [
+     1064,
+     564
+    ],
+    [
+     1139,
+     567
+    ],
+    [
+     1070,
+     636
+    ],
+    [
+     1139,
+     637
+    ],
+    [
+     911,
+     712
+    ],
+    [
+     987,
+     712
+    ],
+    [
+     1063,
+     712
+    ],
+    [
+     1135,
+     714
+    ],
+    [
+     913,
+     781
+    ],
+    [
+     987,
+     784
+    ],
+    [
+     1066,
+     784
+    ],
+    [
+     1137,
+     786
+    ],
+    [
+     916,
+     859
+    ],
+    [
+     997,
+     860
+    ],
+    [
+     1077,
+     859
+    ],
+    [
+     1143,
+     856
+    ],
+    [
+     751,
+     936
+    ],
+    [
+     846,
+     931
+    ],
+    [
+     953,
+     931
+    ],
+    [
+     1052,
+     940
+    ],
+    [
+     1139,
+     929
+    ]
+   ],
+   "oil": [
+    20000,
+    80000
+   ],
+   "gas": [
+    0,
+    0
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    4,
+    9
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    1,
+    2
+   ],
+   "diamonds": 0,
+   "art": "vulcano_area_image.png",
+   "single_game": {
+    "name": "Volcano",
+    "province": "volcano",
+    "seed_index": 5,
+    "start_money": 2000,
+    "start_dynamite": 0,
+    "oil": [
+     20000,
+     80000
+    ],
+    "rock": [
+     5,
+     8
+    ],
+    "hard_rock": [
+     0,
+     0
+    ],
+    "gas": [
+     0,
+     0
+    ],
+    "water": [
+     0,
+     0
+    ],
+    "magma": [
+     1,
+     3
+    ],
+    "dynamite": [
+     0,
+     0
+    ],
+    "diamond": false,
+    "upgrades": [
+     "pipe-width-2",
+     "pipe-width-3",
+     "silo-size-2",
+     "silo-size-3",
+     "joint-branch-2",
+     "joint-branch-3",
+     "dowser-depth-2",
+     "dowser-depth-3",
+     "dowser-speed-2",
+     "dowser-speed-3",
+     "mole",
+     "mole-cells-2",
+     "scanner",
+     "scanner-size-3",
+     "wagon-counter",
+     "wagon-size",
+     "wagon-speed",
+     "wagon-herd-size-2",
+     "wagon-herd-size-3",
+     "rig-timer-2",
+     "mole-cells-3",
+     "mole-speed-2",
+     "mole-speed-3",
+     "rig-timer-3",
+     "supersilo",
+     "mole-gas",
+     "rig-speed-2",
+     "rig-speed-3",
+     "rig-drill",
+     "heat-resistance",
+     "conductivity",
+     "gas-growth",
+     "gas-growth-speed",
+     "oil-conversion",
+     "conversion-speed"
+    ],
+    "classic_index": 2,
+    "flags": {
+     "bonus_island": false,
+     "thio": true,
+     "underground": false,
+     "deep_mode": false,
+     "needs_base": false
+    },
+    "ignored": []
+   }
+  },
+  {
+   "id": "valley",
+   "key": "valley",
+   "name": "Valley",
+   "name_from": "files",
+   "campaign": "underground",
+   "levels": [
+    1,
+    5
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     288,
+     139
+    ],
+    [
+     164,
+     173
+    ],
+    [
+     49,
+     188
+    ],
+    [
+     380,
+     158
+    ],
+    [
+     276,
+     211
+    ],
+    [
+     167,
+     245
+    ],
+    [
+     64,
+     271
+    ],
+    [
+     442,
+     195
+    ],
+    [
+     527,
+     217
+    ],
+    [
+     352,
+     257
+    ],
+    [
+     421,
+     290
+    ],
+    [
+     490,
+     319
+    ],
+    [
+     281,
+     301
+    ],
+    [
+     350,
+     359
+    ],
+    [
+     439,
+     394
+    ],
+    [
+     207,
+     340
+    ],
+    [
+     281,
+     410
+    ],
+    [
+     375,
+     467
+    ],
+    [
+     117,
+     366
+    ],
+    [
+     175,
+     463
+    ]
+   ],
+   "oil": [
+    28000,
+    52000
+   ],
+   "gas": [
+    0,
+    0
+   ],
+   "water": [
+    4000,
+    5000
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    0,
+    0
+   ],
+   "diamonds": 0,
+   "art": "bkg_air_valley_wide_1.png",
+   "single_game": null
+  },
+  {
+   "id": "cliffs",
+   "key": "cliffs",
+   "name": "Cliffs",
+   "name_from": "game",
+   "campaign": "underground",
+   "levels": [
+    6,
+    16
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     616,
+     258
+    ],
+    [
+     872,
+     187
+    ],
+    [
+     955,
+     180
+    ],
+    [
+     1044,
+     180
+    ],
+    [
+     1118,
+     180
+    ],
+    [
+     605,
+     336
+    ],
+    [
+     691,
+     336
+    ],
+    [
+     775,
+     335
+    ],
+    [
+     874,
+     335
+    ],
+    [
+     987,
+     340
+    ],
+    [
+     1112,
+     327
+    ],
+    [
+     581,
+     435
+    ],
+    [
+     671,
+     433
+    ],
+    [
+     781,
+     433
+    ],
+    [
+     868,
+     437
+    ],
+    [
+     982,
+     433
+    ],
+    [
+     1116,
+     435
+    ],
+    [
+     561,
+     529
+    ],
+    [
+     662,
+     527
+    ],
+    [
+     766,
+     525
+    ],
+    [
+     868,
+     527
+    ],
+    [
+     986,
+     527
+    ],
+    [
+     1112,
+     525
+    ],
+    [
+     532,
+     620
+    ],
+    [
+     643,
+     622
+    ],
+    [
+     759,
+     620
+    ],
+    [
+     876,
+     622
+    ],
+    [
+     982,
+     629
+    ],
+    [
+     1114,
+     629
+    ],
+    [
+     488,
+     717
+    ],
+    [
+     620,
+     723
+    ],
+    [
+     755,
+     735
+    ],
+    [
+     878,
+     732
+    ],
+    [
+     995,
+     732
+    ],
+    [
+     1117,
+     744
+    ],
+    [
+     458,
+     794
+    ],
+    [
+     415,
+     862
+    ],
+    [
+     610,
+     807
+    ],
+    [
+     751,
+     831
+    ],
+    [
+     879,
+     832
+    ],
+    [
+     1002,
+     854
+    ],
+    [
+     1125,
+     860
+    ],
+    [
+     748,
+     935
+    ],
+    [
+     746,
+     252
+    ]
+   ],
+   "oil": [
+    14000,
+    72000
+   ],
+   "gas": [
+    0,
+    0
+   ],
+   "water": [
+    8000,
+    9000
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    1,
+    2
+   ],
+   "magma": [
+    0,
+    0
+   ],
+   "diamonds": 0,
+   "art": "cliff_area_Image.png",
+   "single_game": {
+    "name": "Cliffs",
+    "province": "cliffs",
+    "seed_index": 6,
+    "start_money": 2000,
+    "start_dynamite": 3,
+    "oil": [
+     21060,
+     56160
+    ],
+    "rock": [
+     1,
+     6
+    ],
+    "hard_rock": [
+     1,
+     4
+    ],
+    "gas": [
+     0,
+     0
+    ],
+    "water": [
+     3000,
+     9000
+    ],
+    "magma": [
+     0,
+     0
+    ],
+    "dynamite": [
+     0,
+     0
+    ],
+    "diamond": false,
+    "upgrades": [
+     "pipe-width-2",
+     "pipe-width-3",
+     "silo-size-2",
+     "silo-size-3",
+     "joint-branch-2",
+     "joint-branch-3",
+     "dowser-depth-2",
+     "dowser-depth-3",
+     "dowser-speed-2",
+     "dowser-speed-3",
+     "mole",
+     "mole-cells-2",
+     "scanner",
+     "scanner-size-2",
+     "scanner-size-3",
+     "wagon-counter",
+     "wagon-size",
+     "wagon-speed",
+     "wagon-herd-size-2",
+     "wagon-herd-size-3",
+     "refinery",
+     "refinery-efficiency-1",
+     "refinery-efficiency-2",
+     "refinery-durability-1",
+     "refinery-durability-2",
+     "refinery-booster",
+     "mole-water-mole",
+     "mole-range-1",
+     "mole-range-2",
+     "pipe-reveal-range-1",
+     "pipe-reveal-range-2",
+     "company-switch-speed-1",
+     "company-switch-speed-2",
+     "water-powered-drill-1",
+     "water-powered-drill-2"
+    ],
+    "classic_index": 0,
+    "flags": {
+     "bonus_island": false,
+     "thio": false,
+     "underground": true,
+     "deep_mode": false,
+     "needs_base": true
+    },
+    "ignored": [
+     "mole_hard_rock",
+     "refinery_efficiency_3",
+     "mole_range_3",
+     "pipe_reveal_range_3",
+     "elbow_toggle_discount_1",
+     "elbow_toggle_discount_2",
+     "elbow_toggle_discount_3",
+     "company_switch_water",
+     "company_switch_speed_3",
+     "water_drill_3"
+    ]
+   }
+  },
+  {
+   "id": "multiplayer-area-1",
+   "key": "mp1",
+   "name": "Multiplayer area 1",
+   "name_from": "files",
+   "campaign": "turmoil_mpmap",
+   "levels": [
+    2,
+    4
+   ],
+   "months": [
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     270,
+     560
+    ],
+    [
+     389,
+     620
+    ],
+    [
+     460,
+     705
+    ],
+    [
+     490,
+     795
+    ],
+    [
+     490,
+     923
+    ],
+    [
+     499,
+     1026
+    ],
+    [
+     356,
+     995
+    ],
+    [
+     354,
+     832
+    ],
+    [
+     283,
+     715
+    ],
+    [
+     188,
+     657
+    ],
+    [
+     168,
+     789
+    ],
+    [
+     164,
+     892
+    ]
+   ],
+   "oil": [
+    18000,
+    64000
+   ],
+   "gas": [
+    0,
+    0
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    0,
+    0
+   ],
+   "diamonds": 0,
+   "art": "bkg_air_fertile_wide_1.png",
+   "single_game": null
+  },
+  {
+   "id": "multiplayer-area-2",
+   "key": "mp2",
+   "name": "Multiplayer area 2",
+   "name_from": "files",
+   "campaign": "turmoil_mpmap",
+   "levels": [
+    5,
+    8
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     627,
+     752
+    ],
+    [
+     711,
+     739
+    ],
+    [
+     815,
+     745
+    ],
+    [
+     919,
+     769
+    ],
+    [
+     1010,
+     778
+    ],
+    [
+     1101,
+     740
+    ],
+    [
+     625,
+     888
+    ],
+    [
+     722,
+     873
+    ],
+    [
+     828,
+     881
+    ],
+    [
+     937,
+     903
+    ],
+    [
+     1044,
+     897
+    ],
+    [
+     1141,
+     854
+    ],
+    [
+     629,
+     1012
+    ],
+    [
+     727,
+     1004
+    ],
+    [
+     835,
+     1010
+    ],
+    [
+     962,
+     1020
+    ]
+   ],
+   "oil": [
+    14000,
+    72000
+   ],
+   "gas": [
+    500,
+    900
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    0,
+    0
+   ],
+   "diamonds": 0,
+   "art": "bkg_air_fertile_wide_1.png",
+   "single_game": null
+  },
+  {
+   "id": "multiplayer-area-3",
+   "key": "mp3",
+   "name": "Multiplayer area 3",
+   "name_from": "files",
+   "campaign": "turmoil_mpmap",
+   "levels": [
+    9,
+    12
+   ],
+   "months": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "plots": [
+    [
+     894,
+     564
+    ],
+    [
+     980,
+     560
+    ],
+    [
+     1068,
+     549
+    ],
+    [
+     1147,
+     523
+    ],
+    [
+     920,
+     428
+    ],
+    [
+     999,
+     439
+    ],
+    [
+     1076,
+     434
+    ],
+    [
+     1152,
+     409
+    ],
+    [
+     929,
+     291
+    ],
+    [
+     1005,
+     298
+    ],
+    [
+     1082,
+     294
+    ],
+    [
+     1156,
+     278
+    ],
+    [
+     923,
+     153
+    ],
+    [
+     1001,
+     156
+    ],
+    [
+     1080,
+     153
+    ],
+    [
+     1154,
+     151
+    ]
+   ],
+   "oil": [
+    10000,
+    80000
+   ],
+   "gas": [
+    200,
+    350
+   ],
+   "water": [
+    0,
+    0
+   ],
+   "rock": [
+    1,
+    3
+   ],
+   "hard_rock": [
+    0,
+    0
+   ],
+   "magma": [
+    0,
+    0
+   ],
+   "diamonds": 0,
+   "art": "bkg_air_fertile_wide_1.png",
+   "single_game": null
+  },
+  {
+   "id": "bonus-island",
+   "key": "island",
+   "name": "Bonus Island",
+   "name_from": "game",
+   "campaign": "turmoil",
+   "levels": null,
+   "plots": [
+    [
+     466,
+     726
+    ]
+   ],
+   "fixed": {
+    "oil": 195000,
+    "gas": 2000,
+    "rock": 3,
+    "magma": 0,
+    "start_money": 2000
+   },
+   "art": "Island_Area_Image.png",
+   "single_game": {
+    "name": "BonusIsland",
+    "province": "island",
+    "seed_index": 4,
+    "start_money": 2000,
+    "start_dynamite": 0,
+    "oil": [
+     150000,
+     150000
+    ],
+    "rock": [
+     8,
+     8
+    ],
+    "hard_rock": [
+     0,
+     0
+    ],
+    "gas": [
+     2000,
+     2000
+    ],
+    "water": [
+     0,
+     0
+    ],
+    "magma": [
+     0,
+     0
+    ],
+    "dynamite": [
+     0,
+     0
+    ],
+    "diamond": false,
+    "upgrades": [
+     "pipe-width-2",
+     "pipe-width-3",
+     "silo-size-2",
+     "silo-size-3",
+     "joint-branch-2",
+     "joint-branch-3",
+     "dowser-depth-2",
+     "dowser-depth-3",
+     "dowser-speed-2",
+     "dowser-speed-3",
+     "mole",
+     "mole-cells-2",
+     "scanner",
+     "scanner-size-2",
+     "scanner-size-3",
+     "wagon-counter",
+     "wagon-size",
+     "wagon-speed",
+     "wagon-herd-size-2",
+     "wagon-herd-size-3",
+     "rig-timer-2",
+     "mole-cells-3",
+     "mole-speed-2",
+     "mole-speed-3",
+     "rig-timer-3",
+     "supersilo",
+     "link-left-link",
+     "link-right-link",
+     "mole-gas",
+     "joint-thermal",
+     "joint-thermal-2",
+     "joint-thermal-3",
+     "rig-speed-2",
+     "rig-speed-3",
+     "rig-drill"
+    ],
+    "classic_index": 0,
+    "flags": {
+     "bonus_island": true,
+     "thio": false,
+     "underground": false,
+     "deep_mode": false,
+     "needs_base": true
+    },
+    "ignored": []
+   }
+  },
+  {
+   "id": "bonus-island-the-heat-is-on",
+   "key": "island_dlc",
+   "name": "Bonus Island (The Heat Is On)",
+   "name_from": "game",
+   "campaign": "thio",
+   "levels": null,
+   "plots": [
+    [
+     601,
+     871
+    ]
+   ],
+   "fixed": {
+    "oil": 195000,
+    "gas": 2000,
+    "rock": 3,
+    "magma": 3,
+    "start_money": 2000
+   },
+   "art": "bkg_air_island_dlc_wide_1.png",
+   "single_game": null
+  },
+  {
+   "id": "deep-mode",
+   "key": "deepmode",
+   "name": "Deep Mode",
+   "name_from": "game",
+   "campaign": "underground",
+   "levels": null,
+   "at_levels": [
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "plots": [],
+   "art": "deepmode_area_image.png",
+   "single_game": {
+    "name": "DeepMode",
+    "province": "deepmode",
+    "seed_index": 7,
+    "start_money": 5000,
+    "start_dynamite": 0,
+    "oil": [
+     0,
+     0
+    ],
+    "rock": [
+     40,
+     110
+    ],
+    "hard_rock": [
+     0,
+     0
+    ],
+    "gas": [
+     0,
+     0
+    ],
+    "water": [
+     400,
+     1200
+    ],
+    "magma": [
+     0,
+     0
+    ],
+    "dynamite": [
+     0,
+     100
+    ],
+    "diamond": false,
+    "upgrades": [
+     "pipe-width-2",
+     "pipe-width-3",
+     "silo-size-2",
+     "silo-size-3",
+     "joint-branch-2",
+     "joint-branch-3",
+     "dowser-depth-2",
+     "dowser-depth-3",
+     "dowser-speed-2",
+     "dowser-speed-3",
+     "mole",
+     "mole-cells-2",
+     "scanner",
+     "scanner-size-2",
+     "scanner-size-3",
+     "wagon-counter",
+     "wagon-size",
+     "wagon-speed",
+     "wagon-herd-size-2",
+     "wagon-herd-size-3",
+     "refinery",
+     "refinery-efficiency-1",
+     "refinery-efficiency-2",
+     "refinery-durability-1",
+     "refinery-durability-2",
+     "refinery-booster",
+     "mole-water-mole",
+     "mole-range-1",
+     "mole-range-2",
+     "pipe-reveal-range-1",
+     "pipe-reveal-range-2",
+     "company-switch-speed-1",
+     "company-switch-speed-2",
+     "water-powered-drill-1",
+     "water-powered-drill-2"
+    ],
+    "classic_index": 0,
+    "flags": {
+     "bonus_island": false,
+     "thio": false,
+     "underground": true,
+     "deep_mode": true,
+     "needs_base": true
+    },
+    "ignored": [
+     "mole_hard_rock",
+     "refinery_efficiency_3",
+     "mole_range_3",
+     "pipe_reveal_range_3",
+     "elbow_toggle_discount_1",
+     "elbow_toggle_discount_2",
+     "elbow_toggle_discount_3",
+     "company_switch_water",
+     "company_switch_speed_3",
+     "water_drill_3"
+    ]
+   }
+  }
+ ]
+}

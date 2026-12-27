@@ -1,0 +1,2639 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "field": "TickDelay",
+   "turmoil": 0.0333,
+   "thio": 0.0333,
+   "underground": 0.0333,
+   "turmoil_mpmap": 0.0333,
+   "deep": 0.0333
+  },
+  {
+   "field": "Calendar",
+   "turmoil": [
+    31,
+    29,
+    31,
+    30,
+    31,
+    30,
+    31,
+    31,
+    30,
+    31,
+    30,
+    31
+   ],
+   "thio": [
+    31,
+    29,
+    31,
+    30,
+    31,
+    30,
+    31,
+    31,
+    30,
+    31,
+    30,
+    31
+   ],
+   "underground": [
+    31,
+    29,
+    31,
+    30,
+    31,
+    30,
+    31,
+    31,
+    30,
+    31,
+    30,
+    31
+   ],
+   "turmoil_mpmap": [
+    31,
+    29,
+    31,
+    30,
+    31,
+    30,
+    31,
+    31,
+    30,
+    31,
+    30,
+    31
+   ],
+   "deep": [
+    31,
+    29,
+    31,
+    30,
+    31,
+    30,
+    31,
+    31,
+    30,
+    31,
+    30,
+    31
+   ]
+  },
+  {
+   "field": "LastMonth",
+   "turmoil": 12,
+   "thio": 12,
+   "underground": 12,
+   "turmoil_mpmap": 12,
+   "deep": 12
+  },
+  {
+   "field": "LevelDuration",
+   "turmoil": 900,
+   "thio": 900,
+   "underground": 900,
+   "turmoil_mpmap": 900,
+   "deep": 900
+  },
+  {
+   "field": "LevelHalfWidth",
+   "turmoil": 400,
+   "thio": 400,
+   "underground": 400,
+   "turmoil_mpmap": 400,
+   "deep": 400
+  },
+  {
+   "field": "LevelHeight",
+   "turmoil": 310,
+   "thio": 310,
+   "underground": 310,
+   "turmoil_mpmap": 310,
+   "deep": 10015
+  },
+  {
+   "field": "WellOilFactor",
+   "turmoil": 1.3,
+   "thio": 1.3,
+   "underground": 1.3,
+   "turmoil_mpmap": 1.3,
+   "deep": 1.3
+  },
+  {
+   "field": "WellGasFactor",
+   "turmoil": 0.13,
+   "thio": 0.13,
+   "underground": 0.13,
+   "turmoil_mpmap": 0.13,
+   "deep": 0.13
+  },
+  {
+   "field": "WellWaterFactor",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0.8,
+   "turmoil_mpmap": 0,
+   "deep": 0.2
+  },
+  {
+   "field": "OilSupplyMargin",
+   "turmoil": 0.1,
+   "thio": 0.1,
+   "underground": 0.1,
+   "turmoil_mpmap": 0.1,
+   "deep": 0.1
+  },
+  {
+   "field": "SpillageFineFactor",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "SpillageFineInitial",
+   "turmoil": 1000,
+   "thio": 1000,
+   "underground": 1000,
+   "turmoil_mpmap": 1000,
+   "deep": 1000
+  },
+  {
+   "field": "SpillageFinePerUnit",
+   "turmoil": 3,
+   "thio": 3,
+   "underground": 3,
+   "turmoil_mpmap": 3,
+   "deep": 3
+  },
+  {
+   "field": "RigHalfWidth",
+   "turmoil": 21,
+   "thio": 21,
+   "underground": 21,
+   "turmoil_mpmap": 21,
+   "deep": 21
+  },
+  {
+   "field": "RigPrice",
+   "turmoil": 350,
+   "thio": 350,
+   "underground": 350,
+   "turmoil_mpmap": 350,
+   "deep": 350
+  },
+  {
+   "field": "RigOilCapacity",
+   "turmoil": 559,
+   "thio": 559,
+   "underground": 559,
+   "turmoil_mpmap": 559,
+   "deep": 559
+  },
+  {
+   "field": "RigRequiredFreeSpace",
+   "turmoil": 40,
+   "thio": 40,
+   "underground": 40,
+   "turmoil_mpmap": 40,
+   "deep": 40
+  },
+  {
+   "field": "RigSpillageChance",
+   "turmoil": 3.3,
+   "thio": 3.3,
+   "underground": 3.3,
+   "turmoil_mpmap": 3.3,
+   "deep": 3.3
+  },
+  {
+   "field": "RigTimer",
+   "turmoil": 6.6,
+   "thio": 6.6,
+   "underground": 6.6,
+   "turmoil_mpmap": 6.6,
+   "deep": 6.6
+  },
+  {
+   "field": "RigFillPredictionPositiveFactor",
+   "turmoil": 25,
+   "thio": 25,
+   "underground": 25,
+   "turmoil_mpmap": 25,
+   "deep": 25
+  },
+  {
+   "field": "RigFillPredictionNegativeFactor",
+   "turmoil": 5,
+   "thio": 5,
+   "underground": 5,
+   "turmoil_mpmap": 5,
+   "deep": 5
+  },
+  {
+   "field": "RigFillPredictionWagonFactor",
+   "turmoil": -0.75,
+   "thio": -0.75,
+   "underground": -0.75,
+   "turmoil_mpmap": -0.75,
+   "deep": -0.75
+  },
+  {
+   "field": "RigSpeedPrice",
+   "turmoil": [],
+   "thio": [],
+   "underground": [],
+   "turmoil_mpmap": [],
+   "deep": []
+  },
+  {
+   "field": "RigDrillPrice",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": 0,
+   "turmoil_mpmap": -1,
+   "deep": 0
+  },
+  {
+   "field": "DynamitePrice",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 250,
+   "turmoil_mpmap": 0,
+   "deep": 250
+  },
+  {
+   "field": "DynamiteInnerExplosionRadius",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 20,
+   "turmoil_mpmap": 0,
+   "deep": 20
+  },
+  {
+   "field": "DynamiteOuterExplosionRadius",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 40,
+   "turmoil_mpmap": 0,
+   "deep": 40
+  },
+  {
+   "field": "DynamiteRevealsGround",
+   "turmoil": false,
+   "thio": false,
+   "underground": false,
+   "turmoil_mpmap": false,
+   "deep": false
+  },
+  {
+   "field": "DynamiteExplosionDelay",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0.25,
+   "turmoil_mpmap": 0,
+   "deep": 0.25
+  },
+  {
+   "field": "RefineryHalfWidth",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 45,
+   "turmoil_mpmap": 0,
+   "deep": 45
+  },
+  {
+   "field": "RefineryElbowOffset",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 30,
+   "turmoil_mpmap": 0,
+   "deep": 30
+  },
+  {
+   "field": "RefineryPrice",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 500,
+   "turmoil_mpmap": 0,
+   "deep": 500
+  },
+  {
+   "field": "RefinerySpeedMultiplier",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 1,
+   "turmoil_mpmap": 0,
+   "deep": 1
+  },
+  {
+   "field": "RefineryOilConsumption",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 50,
+   "turmoil_mpmap": 0,
+   "deep": 50
+  },
+  {
+   "field": "RefineryPetrolProduction",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 25,
+   "turmoil_mpmap": 0,
+   "deep": 25
+  },
+  {
+   "field": "RefineryWaterConsumption",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 11.3,
+   "turmoil_mpmap": 0,
+   "deep": 11.3
+  },
+  {
+   "field": "RefineryOilStorage",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 1950,
+   "turmoil_mpmap": 0,
+   "deep": 1950
+  },
+  {
+   "field": "RefineryWaterStorage",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 750,
+   "turmoil_mpmap": 0,
+   "deep": 750
+  },
+  {
+   "field": "RefineryPetrolStorage",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 750,
+   "turmoil_mpmap": 0,
+   "deep": 750
+  },
+  {
+   "field": "RefineryOilBurnRate",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 75,
+   "turmoil_mpmap": 0,
+   "deep": 75
+  },
+  {
+   "field": "RefineryWaterEvaporationRate",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 11.3,
+   "turmoil_mpmap": 0,
+   "deep": 11.3
+  },
+  {
+   "field": "RefineryOilLeakRate",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "RefineryPetrolLeakRate",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "RefineryWaterLeakRate",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "RefineryOverheatTimer",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 7.5,
+   "turmoil_mpmap": 0,
+   "deep": 7.5
+  },
+  {
+   "field": "RefineryExplodedWagonTargetable",
+   "turmoil": false,
+   "thio": false,
+   "underground": true,
+   "turmoil_mpmap": false,
+   "deep": true
+  },
+  {
+   "field": "RefineryExplodedProductionMultiplier",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0.5,
+   "turmoil_mpmap": 0,
+   "deep": 0.5
+  },
+  {
+   "field": "RefineryRepairable",
+   "turmoil": false,
+   "thio": false,
+   "underground": true,
+   "turmoil_mpmap": false,
+   "deep": true
+  },
+  {
+   "field": "RefineryRepairCost",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 250,
+   "turmoil_mpmap": 0,
+   "deep": 250
+  },
+  {
+   "field": "RefineryBoostProductionMultiplier",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 1,
+   "turmoil_mpmap": 0,
+   "deep": 1
+  },
+  {
+   "field": "SiloHalfWidth",
+   "turmoil": 45,
+   "thio": 45,
+   "underground": 45,
+   "turmoil_mpmap": 45,
+   "deep": 45
+  },
+  {
+   "field": "SiloPrice",
+   "turmoil": [
+    250
+   ],
+   "thio": [
+    250
+   ],
+   "underground": [
+    250
+   ],
+   "turmoil_mpmap": [
+    250
+   ],
+   "deep": [
+    250
+   ]
+  },
+  {
+   "field": "SiloOilStorage",
+   "turmoil": [
+    1950
+   ],
+   "thio": [
+    1950
+   ],
+   "underground": [
+    1950
+   ],
+   "turmoil_mpmap": [
+    1950
+   ],
+   "deep": [
+    1950
+   ]
+  },
+  {
+   "field": "SiloConversionPrice",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": -1,
+   "turmoil_mpmap": -1,
+   "deep": -1
+  },
+  {
+   "field": "SuperSiloUpgradeTier",
+   "turmoil": 2,
+   "thio": 2,
+   "underground": 2,
+   "turmoil_mpmap": 2,
+   "deep": 2
+  },
+  {
+   "field": "SuperSiloUpgradeDistance",
+   "turmoil": 112,
+   "thio": 112,
+   "underground": 112,
+   "turmoil_mpmap": 112,
+   "deep": 112
+  },
+  {
+   "field": "SuperSiloHalfWidth",
+   "turmoil": 80,
+   "thio": 80,
+   "underground": 80,
+   "turmoil_mpmap": 80,
+   "deep": 80
+  },
+  {
+   "field": "SuperSiloOilStorage",
+   "turmoil": 10140,
+   "thio": 10140,
+   "underground": 10140,
+   "turmoil_mpmap": 10140,
+   "deep": 10140
+  },
+  {
+   "field": "SuperSiloPrice",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": -1,
+   "turmoil_mpmap": -1,
+   "deep": -1
+  },
+  {
+   "field": "ElbowMinDistance",
+   "turmoil": 18,
+   "thio": 18,
+   "underground": 18,
+   "turmoil_mpmap": 18,
+   "deep": 18
+  },
+  {
+   "field": "ElbowPrice",
+   "turmoil": 50,
+   "thio": 50,
+   "underground": 50,
+   "turmoil_mpmap": 50,
+   "deep": 50
+  },
+  {
+   "field": "ElbowWrapPrice",
+   "turmoil": 150,
+   "thio": 150,
+   "underground": 0,
+   "turmoil_mpmap": 150,
+   "deep": 0
+  },
+  {
+   "field": "ElbowOilStorage",
+   "turmoil": 65,
+   "thio": 65,
+   "underground": 65,
+   "turmoil_mpmap": 65,
+   "deep": 65
+  },
+  {
+   "field": "ElbowGasStorage",
+   "turmoil": 15,
+   "thio": 15,
+   "underground": 15,
+   "turmoil_mpmap": 15,
+   "deep": 15
+  },
+  {
+   "field": "ElbowWaterStorage",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 50,
+   "turmoil_mpmap": 0,
+   "deep": 10
+  },
+  {
+   "field": "ElbowMaxBranch",
+   "turmoil": 2,
+   "thio": 2,
+   "underground": 2,
+   "turmoil_mpmap": 2,
+   "deep": 2
+  },
+  {
+   "field": "PipeUnitPrice",
+   "turmoil": [
+    2
+   ],
+   "thio": [
+    2
+   ],
+   "underground": [
+    2
+   ],
+   "turmoil_mpmap": [
+    2
+   ],
+   "deep": [
+    2
+   ]
+  },
+  {
+   "field": "PipeDrillSpeed",
+   "turmoil": [
+    9
+   ],
+   "thio": [
+    9
+   ],
+   "underground": [
+    9
+   ],
+   "turmoil_mpmap": [
+    9
+   ],
+   "deep": [
+    9
+   ]
+  },
+  {
+   "field": "PipeOilTransfer",
+   "turmoil": [
+    11.7
+   ],
+   "thio": [
+    11.7
+   ],
+   "underground": [
+    11.7
+   ],
+   "turmoil_mpmap": [
+    11.7
+   ],
+   "deep": [
+    11.7
+   ]
+  },
+  {
+   "field": "PipeGasTransfer",
+   "turmoil": [
+    11.7
+   ],
+   "thio": [
+    11.7
+   ],
+   "underground": [
+    11.7
+   ],
+   "turmoil_mpmap": [
+    11.7
+   ],
+   "deep": [
+    11.7
+   ]
+  },
+  {
+   "field": "PipeWaterTransfer",
+   "turmoil": [
+    11.3
+   ],
+   "thio": [
+    11.3
+   ],
+   "underground": [
+    11.3,
+    16.95,
+    22.6
+   ],
+   "turmoil_mpmap": [
+    11.3
+   ],
+   "deep": [
+    11.3,
+    16.95,
+    22.6
+   ]
+  },
+  {
+   "field": "PipeGasPushAmount",
+   "turmoil": 17,
+   "thio": 17,
+   "underground": 17,
+   "turmoil_mpmap": 17,
+   "deep": 17
+  },
+  {
+   "field": "PipeFogUncoverRange",
+   "turmoil": 10,
+   "thio": 10,
+   "underground": 10,
+   "turmoil_mpmap": 10,
+   "deep": 10
+  },
+  {
+   "field": "PipeFogUncoverIntensity",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "PipeCollisionUncoverRange",
+   "turmoil": 15,
+   "thio": 15,
+   "underground": 15,
+   "turmoil_mpmap": 15,
+   "deep": 15
+  },
+  {
+   "field": "PipeCollisionFogUncoverIntensity",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "PipeCollisionCorrection",
+   "turmoil": 0.01,
+   "thio": 0.01,
+   "underground": 0.01,
+   "turmoil_mpmap": 0.01,
+   "deep": 0.01
+  },
+  {
+   "field": "WagonPrice",
+   "turmoil": 150,
+   "thio": 150,
+   "underground": 150,
+   "turmoil_mpmap": 150,
+   "deep": 150
+  },
+  {
+   "field": "WagonUpgradePrice",
+   "turmoil": [],
+   "thio": [],
+   "underground": [],
+   "turmoil_mpmap": [],
+   "deep": []
+  },
+  {
+   "field": "WagonTransfer",
+   "turmoil": [
+    54.6
+   ],
+   "thio": [
+    54.6
+   ],
+   "underground": [
+    54.6
+   ],
+   "turmoil_mpmap": [
+    54.6
+   ],
+   "deep": [
+    54.6
+   ]
+  },
+  {
+   "field": "WagonOilStorage",
+   "turmoil": [
+    195
+   ],
+   "thio": [
+    195
+   ],
+   "underground": [
+    195
+   ],
+   "turmoil_mpmap": [
+    195
+   ],
+   "deep": [
+    195
+   ]
+  },
+  {
+   "field": "WagonHerd",
+   "turmoil": 15,
+   "thio": 15,
+   "underground": 15,
+   "turmoil_mpmap": 15,
+   "deep": 15
+  },
+  {
+   "field": "WagonMaxSpeed",
+   "turmoil": [
+    60
+   ],
+   "thio": [
+    60
+   ],
+   "underground": [
+    60
+   ],
+   "turmoil_mpmap": [
+    60
+   ],
+   "deep": [
+    60
+   ]
+  },
+  {
+   "field": "WagonAcceleration",
+   "turmoil": [
+    99
+   ],
+   "thio": [
+    99
+   ],
+   "underground": [
+    99
+   ],
+   "turmoil_mpmap": [
+    99
+   ],
+   "deep": [
+    99
+   ]
+  },
+  {
+   "field": "WagonDeceleration",
+   "turmoil": [
+    450
+   ],
+   "thio": [
+    450
+   ],
+   "underground": [
+    450
+   ],
+   "turmoil_mpmap": [
+    450
+   ],
+   "deep": [
+    450
+   ]
+  },
+  {
+   "field": "WagonRigRange",
+   "turmoil": 40,
+   "thio": 40,
+   "underground": 40,
+   "turmoil_mpmap": 40,
+   "deep": 40
+  },
+  {
+   "field": "WagonRange",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "WagonMaxTransferSpeed",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "WagonMaxOffset",
+   "turmoil": 20,
+   "thio": 20,
+   "underground": 20,
+   "turmoil_mpmap": 20,
+   "deep": 20
+  },
+  {
+   "field": "WagonBrakingDistanceFactor",
+   "turmoil": 0.1,
+   "thio": 0.1,
+   "underground": 0.1,
+   "turmoil_mpmap": 0.1,
+   "deep": 0.1
+  },
+  {
+   "field": "WagonMaxSpeedWharfing",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "WagonShowCounter",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "SiloIdleSpotDistance",
+   "turmoil": 25,
+   "thio": 25,
+   "underground": 25,
+   "turmoil_mpmap": 25,
+   "deep": 25
+  },
+  {
+   "field": "RigIdleSpotDistance",
+   "turmoil": 20,
+   "thio": 20,
+   "underground": 20,
+   "turmoil_mpmap": 20,
+   "deep": 20
+  },
+  {
+   "field": "WagonAIInterval",
+   "turmoil": 0.9,
+   "thio": 0.9,
+   "underground": 0.9,
+   "turmoil_mpmap": 0.9,
+   "deep": 0.9
+  },
+  {
+   "field": "WagonAIIgnorePrio",
+   "turmoil": -1000,
+   "thio": -1000,
+   "underground": -2500,
+   "turmoil_mpmap": -1000,
+   "deep": -2500
+  },
+  {
+   "field": "WagonAIRigRoomPrioFactor",
+   "turmoil": 750,
+   "thio": 750,
+   "underground": 750,
+   "turmoil_mpmap": 750,
+   "deep": 750
+  },
+  {
+   "field": "WagonAIRigFillPrioExponent",
+   "turmoil": 1.8,
+   "thio": 1.8,
+   "underground": 1.8,
+   "turmoil_mpmap": 1.8,
+   "deep": 1.8
+  },
+  {
+   "field": "WagonAIRigFillPrioFactor",
+   "turmoil": 0.65,
+   "thio": 0.65,
+   "underground": 0.65,
+   "turmoil_mpmap": 0.65,
+   "deep": 0.65
+  },
+  {
+   "field": "WagonAIRigOverflowPrio",
+   "turmoil": 100,
+   "thio": 100,
+   "underground": 100,
+   "turmoil_mpmap": 100,
+   "deep": 100
+  },
+  {
+   "field": "WagonAIRigOverflowPrioFactor",
+   "turmoil": 150,
+   "thio": 150,
+   "underground": 150,
+   "turmoil_mpmap": 150,
+   "deep": 150
+  },
+  {
+   "field": "WagonAIRigPipeFlowPrioFactor",
+   "turmoil": 225,
+   "thio": 225,
+   "underground": 225,
+   "turmoil_mpmap": 225,
+   "deep": 225
+  },
+  {
+   "field": "WagonAISiloDistancePrioFactor",
+   "turmoil": -0.05,
+   "thio": -0.05,
+   "underground": -0.05,
+   "turmoil_mpmap": -0.05,
+   "deep": -0.05
+  },
+  {
+   "field": "WagonAIUnloadSiloFillPrio",
+   "turmoil": 5,
+   "thio": 5,
+   "underground": 5,
+   "turmoil_mpmap": 5,
+   "deep": 5
+  },
+  {
+   "field": "WagonAIUnloadSiloFillPrioFactor",
+   "turmoil": 175,
+   "thio": 175,
+   "underground": 175,
+   "turmoil_mpmap": 175,
+   "deep": 175
+  },
+  {
+   "field": "WagonAILoadSiloFillPrio",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "WagonAILoadSiloFillPrioFactor",
+   "turmoil": 80,
+   "thio": 80,
+   "underground": 80,
+   "turmoil_mpmap": 80,
+   "deep": 80
+  },
+  {
+   "field": "WagonAISiloPrioWagonFactor",
+   "turmoil": 50,
+   "thio": 50,
+   "underground": 50,
+   "turmoil_mpmap": 50,
+   "deep": 50
+  },
+  {
+   "field": "WagonAICompanyPrioFactor",
+   "turmoil": 150,
+   "thio": 150,
+   "underground": 150,
+   "turmoil_mpmap": 150,
+   "deep": 150
+  },
+  {
+   "field": "IdleSpotExistingWagonPrio",
+   "turmoil": -0.2,
+   "thio": -0.2,
+   "underground": -0.2,
+   "turmoil_mpmap": -0.2,
+   "deep": -0.2
+  },
+  {
+   "field": "IdleSpotObjectDistancePrio",
+   "turmoil": -100,
+   "thio": -100,
+   "underground": -100,
+   "turmoil_mpmap": -100,
+   "deep": -100
+  },
+  {
+   "field": "IdleSpotObjectDistancePrioFactor",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "IdleSpotMaxObjectDistance",
+   "turmoil": 100,
+   "thio": 100,
+   "underground": 100,
+   "turmoil_mpmap": 100,
+   "deep": 100
+  },
+  {
+   "field": "WagonAIRefineryDistancePrioFactor",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": -0.01,
+   "turmoil_mpmap": 0,
+   "deep": -0.01
+  },
+  {
+   "field": "WagonAIUnloadRefineryFillPrio",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 10,
+   "turmoil_mpmap": 0,
+   "deep": 10
+  },
+  {
+   "field": "WagonAIUnloadRefineryFillPrioFactor",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 250,
+   "turmoil_mpmap": 0,
+   "deep": 250
+  },
+  {
+   "field": "WagonAIUnloadRefineryWaterFillPrio",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "WagonAIUnloadRefineryWaterFillPrioFactor",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 100,
+   "turmoil_mpmap": 0,
+   "deep": 100
+  },
+  {
+   "field": "WagonAIRefineryPrioWagonFactor",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 150,
+   "turmoil_mpmap": 0,
+   "deep": 150
+  },
+  {
+   "field": "WagonAILoadRefineryOilFillPrio",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "WagonAILoadRefineryOilFillPrioFactor",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 80,
+   "turmoil_mpmap": 0,
+   "deep": 80
+  },
+  {
+   "field": "WagonAILoadRefineryPetrolFillPrio",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "WagonAILoadRefineryPetrolFillPrioFactor",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 120,
+   "turmoil_mpmap": 0,
+   "deep": 120
+  },
+  {
+   "field": "MoleCells",
+   "turmoil": 6,
+   "thio": 6,
+   "underground": 6,
+   "turmoil_mpmap": 6,
+   "deep": 6
+  },
+  {
+   "field": "MoleCellTime",
+   "turmoil": 3,
+   "thio": 3,
+   "underground": 3,
+   "turmoil_mpmap": 3,
+   "deep": 1
+  },
+  {
+   "field": "MoleCellTimeItemFactor",
+   "turmoil": 0.2,
+   "thio": 0.2,
+   "underground": 0.2,
+   "turmoil_mpmap": 0.2,
+   "deep": 0.2
+  },
+  {
+   "field": "MoleSpeed",
+   "turmoil": 16.2,
+   "thio": 16.2,
+   "underground": 16.2,
+   "turmoil_mpmap": 16.2,
+   "deep": 16.2
+  },
+  {
+   "field": "MoleHorizontalDistance",
+   "turmoil": 75,
+   "thio": 75,
+   "underground": 75,
+   "turmoil_mpmap": 75,
+   "deep": 75
+  },
+  {
+   "field": "MoleVerticalDistance",
+   "turmoil": 50,
+   "thio": 50,
+   "underground": 50,
+   "turmoil_mpmap": 50,
+   "deep": 50
+  },
+  {
+   "field": "MoleMinDistance",
+   "turmoil": 45,
+   "thio": 45,
+   "underground": 45,
+   "turmoil_mpmap": 45,
+   "deep": 45
+  },
+  {
+   "field": "MoleGasRadiusSquared",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": -1,
+   "turmoil_mpmap": -1,
+   "deep": -1
+  },
+  {
+   "field": "MoleWaterRadiusSquared",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "MoleLavaRadiusSquared",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": -1,
+   "turmoil_mpmap": -1,
+   "deep": -1
+  },
+  {
+   "field": "MoleHardRockRadiusSquared",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": -1,
+   "turmoil_mpmap": -1,
+   "deep": -1
+  },
+  {
+   "field": "MoleHardRockMinDistanceSquared",
+   "turmoil": 1000,
+   "thio": 1000,
+   "underground": 1000,
+   "turmoil_mpmap": 1000,
+   "deep": 1000
+  },
+  {
+   "field": "MolePickupDiamond",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": -1,
+   "turmoil_mpmap": -1,
+   "deep": -1
+  },
+  {
+   "field": "MolePickupArtifact",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": -1,
+   "turmoil_mpmap": -1,
+   "deep": -1
+  },
+  {
+   "field": "MolePickupGem",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "MoleStartDelay",
+   "turmoil": 2,
+   "thio": 2,
+   "underground": 2,
+   "turmoil_mpmap": 2,
+   "deep": 0.5
+  },
+  {
+   "field": "MolePrice",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": -1,
+   "turmoil_mpmap": -1,
+   "deep": -1
+  },
+  {
+   "field": "MoleMargin",
+   "turmoil": 15,
+   "thio": 15,
+   "underground": 15,
+   "turmoil_mpmap": 15,
+   "deep": 15
+  },
+  {
+   "field": "MoleUncoverTickDelay",
+   "turmoil": 7,
+   "thio": 7,
+   "underground": 7,
+   "turmoil_mpmap": 7,
+   "deep": 7
+  },
+  {
+   "field": "MoleSearchRangeMultiplier",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "MoleSpeedMultiplier",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 2
+  },
+  {
+   "field": "FreeWaterMole",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "ScannerBasePrice",
+   "turmoil": -1,
+   "thio": -1,
+   "underground": -1,
+   "turmoil_mpmap": -1,
+   "deep": -1
+  },
+  {
+   "field": "ScannerBaseRadius",
+   "turmoil": 15,
+   "thio": 15,
+   "underground": 15,
+   "turmoil_mpmap": 15,
+   "deep": 15
+  },
+  {
+   "field": "ScannerRadiusPrice",
+   "turmoil": 0.0436,
+   "thio": 0.0436,
+   "underground": 0.0436,
+   "turmoil_mpmap": 0.0436,
+   "deep": 0.0436
+  },
+  {
+   "field": "ScannerGrowSpeed",
+   "turmoil": 18,
+   "thio": 18,
+   "underground": 18,
+   "turmoil_mpmap": 18,
+   "deep": 18
+  },
+  {
+   "field": "ScannerMaxRadius",
+   "turmoil": 41.9,
+   "thio": 41.9,
+   "underground": 41.9,
+   "turmoil_mpmap": 41.9,
+   "deep": 41.9
+  },
+  {
+   "field": "ScannerMotionReductionFactor",
+   "turmoil": 0.7,
+   "thio": 0.7,
+   "underground": 0.7,
+   "turmoil_mpmap": 0.7,
+   "deep": 0.7
+  },
+  {
+   "field": "ScannerMaxMotionIncrease",
+   "turmoil": 1.5,
+   "thio": 1.5,
+   "underground": 1.5,
+   "turmoil_mpmap": 1.5,
+   "deep": 1.5
+  },
+  {
+   "field": "ScannerMotionFactor",
+   "turmoil": 0.045,
+   "thio": 0.045,
+   "underground": 0.045,
+   "turmoil_mpmap": 0.045,
+   "deep": 0.045
+  },
+  {
+   "field": "ScannerGrowthMotionThreshold",
+   "turmoil": 0.3,
+   "thio": 0.3,
+   "underground": 0.3,
+   "turmoil_mpmap": 0.3,
+   "deep": 0.3
+  },
+  {
+   "field": "ScannerTimeGrowSpeed",
+   "turmoil": 9,
+   "thio": 9,
+   "underground": 9,
+   "turmoil_mpmap": 9,
+   "deep": 9
+  },
+  {
+   "field": "ScannerPriceExponent",
+   "turmoil": 0.8,
+   "thio": 0.8,
+   "underground": 0.8,
+   "turmoil_mpmap": 0.8,
+   "deep": 0.8
+  },
+  {
+   "field": "ScannerLifetime",
+   "turmoil": 4.67,
+   "thio": 4.67,
+   "underground": 4.67,
+   "turmoil_mpmap": 4.67,
+   "deep": 4.67
+  },
+  {
+   "field": "ScannerUncoverIntensity",
+   "turmoil": 0.6,
+   "thio": 0.6,
+   "underground": 0.6,
+   "turmoil_mpmap": 0.6,
+   "deep": 0.6
+  },
+  {
+   "field": "ScannerUncoverInterval",
+   "turmoil": 0.12,
+   "thio": 0.12,
+   "underground": 0.12,
+   "turmoil_mpmap": 0.12,
+   "deep": 0.12
+  },
+  {
+   "field": "CompanyHalfWidth",
+   "turmoil": 20,
+   "thio": 20,
+   "underground": 20,
+   "turmoil_mpmap": 20,
+   "deep": 20
+  },
+  {
+   "field": "CompanyMinPrices",
+   "turmoil": [
+    0.01,
+    0.01
+   ],
+   "thio": [
+    0.01,
+    0.01
+   ],
+   "underground": [
+    0.01,
+    0.01
+   ],
+   "turmoil_mpmap": [
+    0.01,
+    0.01
+   ],
+   "deep": [
+    0.01,
+    0.01
+   ]
+  },
+  {
+   "field": "CompanyMinPetrolPrices",
+   "turmoil": [
+    0.01,
+    0.01
+   ],
+   "thio": [
+    0.01,
+    0.01
+   ],
+   "underground": [
+    0.01,
+    0.01
+   ],
+   "turmoil_mpmap": [
+    0.01,
+    0.01
+   ],
+   "deep": [
+    0.01,
+    0.01
+   ]
+  },
+  {
+   "field": "CompanyMinWaterPrices",
+   "turmoil": [
+    0.01,
+    0.01
+   ],
+   "thio": [
+    0.01,
+    0.01
+   ],
+   "underground": [
+    0.01,
+    0.01
+   ],
+   "turmoil_mpmap": [
+    0.01,
+    0.01
+   ],
+   "deep": [
+    0.01,
+    0.01
+   ]
+  },
+  {
+   "field": "CompanyMaxGasTransfer",
+   "turmoil": 500,
+   "thio": 500,
+   "underground": 500,
+   "turmoil_mpmap": 500,
+   "deep": 500
+  },
+  {
+   "field": "CompanyGasSellFactor",
+   "turmoil": 12,
+   "thio": 12,
+   "underground": 12,
+   "turmoil_mpmap": 12,
+   "deep": 12
+  },
+  {
+   "field": "CompanyMinGasPriceChange",
+   "turmoil": [
+    -0.04,
+    -0.05,
+    -0.07,
+    -0.09,
+    -0.11,
+    -0.13,
+    -0.15,
+    -0.5
+   ],
+   "thio": [
+    -0.04,
+    -0.05,
+    -0.07,
+    -0.09,
+    -0.11,
+    -0.13,
+    -0.15,
+    -0.5
+   ],
+   "underground": [
+    -0.04,
+    -0.05,
+    -0.07,
+    -0.09,
+    -0.11,
+    -0.13,
+    -0.15,
+    -0.5
+   ],
+   "turmoil_mpmap": [
+    -0.04,
+    -0.05,
+    -0.07,
+    -0.09,
+    -0.11,
+    -0.13,
+    -0.15,
+    -0.5
+   ],
+   "deep": [
+    -0.04,
+    -0.05,
+    -0.07,
+    -0.09,
+    -0.11,
+    -0.13,
+    -0.15,
+    -0.5
+   ]
+  },
+  {
+   "field": "CompanyMinGasPriceChangeThreshold",
+   "turmoil": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "thio": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "underground": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "turmoil_mpmap": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "deep": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "field": "CompanyMaxGasPriceChange",
+   "turmoil": [
+    0.04,
+    0.02,
+    0.01,
+    0.009,
+    0.008,
+    0.007,
+    0.006,
+    0.005,
+    0.004,
+    0.003,
+    0.002
+   ],
+   "thio": [
+    0.04,
+    0.02,
+    0.01,
+    0.009,
+    0.008,
+    0.007,
+    0.006,
+    0.005,
+    0.004,
+    0.003,
+    0.002
+   ],
+   "underground": [
+    0.04,
+    0.02,
+    0.01,
+    0.009,
+    0.008,
+    0.007,
+    0.006,
+    0.005,
+    0.004,
+    0.003,
+    0.002
+   ],
+   "turmoil_mpmap": [
+    0.04,
+    0.02,
+    0.01,
+    0.009,
+    0.008,
+    0.007,
+    0.006,
+    0.005,
+    0.004,
+    0.003,
+    0.002
+   ],
+   "deep": [
+    0.04,
+    0.02,
+    0.01,
+    0.009,
+    0.008,
+    0.007,
+    0.006,
+    0.005,
+    0.004,
+    0.003,
+    0.002
+   ]
+  },
+  {
+   "field": "CompanyMaxGasPriceChangeThreshold",
+   "turmoil": [
+    0,
+    2.5,
+    3,
+    3.5,
+    4,
+    4.5,
+    5,
+    5.5,
+    6.5,
+    8,
+    10
+   ],
+   "thio": [
+    0,
+    2.5,
+    3,
+    3.5,
+    4,
+    4.5,
+    5,
+    5.5,
+    6.5,
+    8,
+    10
+   ],
+   "underground": [
+    0,
+    2.5,
+    3,
+    3.5,
+    4,
+    4.5,
+    5,
+    5.5,
+    6.5,
+    8,
+    10
+   ],
+   "turmoil_mpmap": [
+    0,
+    2.5,
+    3,
+    3.5,
+    4,
+    4.5,
+    5,
+    5.5,
+    6.5,
+    8,
+    10
+   ],
+   "deep": [
+    0,
+    2.5,
+    3,
+    3.5,
+    4,
+    4.5,
+    5,
+    5.5,
+    6.5,
+    8,
+    10
+   ]
+  },
+  {
+   "field": "CompanyElbowDistance",
+   "turmoil": 20,
+   "thio": 20,
+   "underground": 20,
+   "turmoil_mpmap": 20,
+   "deep": 20
+  },
+  {
+   "field": "CompanyElbowUncoverRange",
+   "turmoil": 25,
+   "thio": 25,
+   "underground": 25,
+   "turmoil_mpmap": 25,
+   "deep": 25
+  },
+  {
+   "field": "CompanyElbowUncoverIntensity",
+   "turmoil": 15,
+   "thio": 15,
+   "underground": 15,
+   "turmoil_mpmap": 15,
+   "deep": 15
+  },
+  {
+   "field": "CompanyElbowAvailable",
+   "turmoil": [
+    0,
+    0
+   ],
+   "thio": [
+    1,
+    1
+   ],
+   "underground": [
+    0,
+    0
+   ],
+   "turmoil_mpmap": [
+    0,
+    0
+   ],
+   "deep": [
+    0,
+    0
+   ]
+  },
+  {
+   "field": "CompanySwitchAvailable",
+   "turmoil": [
+    0,
+    0
+   ],
+   "thio": [
+    0,
+    0
+   ],
+   "underground": [
+    0,
+    0
+   ],
+   "turmoil_mpmap": [
+    0,
+    0
+   ],
+   "deep": [
+    0,
+    0
+   ]
+  },
+  {
+   "field": "CompanyDealStart",
+   "turmoil": 0,
+   "thio": 900,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "CompanyDealReduction",
+   "turmoil": 0,
+   "thio": 100,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "ThermalGasGrowth",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "ElbowHeatCooldownFactor",
+   "turmoil": 0.06,
+   "thio": 0.06,
+   "underground": 0.06,
+   "turmoil_mpmap": 0.06,
+   "deep": 0.06
+  },
+  {
+   "field": "ElbowLavaHeat",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "ElbowConverterToggleDelay",
+   "turmoil": 0,
+   "thio": 1,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "PipeHeatCooldownFactorPerLength",
+   "turmoil": 0.0015,
+   "thio": 0.0015,
+   "underground": 0.0015,
+   "turmoil_mpmap": 0.0015,
+   "deep": 0.0015
+  },
+  {
+   "field": "HeatTransferMin",
+   "turmoil": 0.5,
+   "thio": 0.5,
+   "underground": 0.5,
+   "turmoil_mpmap": 0.5,
+   "deep": 0.5
+  },
+  {
+   "field": "HeatTransferFactor",
+   "turmoil": 3,
+   "thio": 3,
+   "underground": 3,
+   "turmoil_mpmap": 3,
+   "deep": 3
+  },
+  {
+   "field": "HeatOilSpeedModifier",
+   "turmoil": 1.5,
+   "thio": 1.5,
+   "underground": 1.5,
+   "turmoil_mpmap": 1.5,
+   "deep": 1.5
+  },
+  {
+   "field": "HeatConversionCost",
+   "turmoil": 0.3,
+   "thio": 0.3,
+   "underground": 0.3,
+   "turmoil_mpmap": 0.3,
+   "deep": 0.3
+  },
+  {
+   "field": "HeatConversionAmount",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "HeatConversionEfficiency",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "HeatConversionDelay",
+   "turmoil": 1.5,
+   "thio": 1.5,
+   "underground": 1.5,
+   "turmoil_mpmap": 1.5,
+   "deep": 1.5
+  },
+  {
+   "field": "HeatGrowthThreshold",
+   "turmoil": 0.05,
+   "thio": 0.05,
+   "underground": 0.05,
+   "turmoil_mpmap": 0.05,
+   "deep": 0.05
+  },
+  {
+   "field": "HeatGrowthExponent",
+   "turmoil": 3,
+   "thio": 3,
+   "underground": 3,
+   "turmoil_mpmap": 3,
+   "deep": 3
+  },
+  {
+   "field": "HeatGasGrowth",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "HeatResistance",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "GroundCellSize",
+   "turmoil": 17,
+   "thio": 17,
+   "underground": 17,
+   "turmoil_mpmap": 17,
+   "deep": 17
+  },
+  {
+   "field": "GroundVisibilityStartFactor",
+   "turmoil": 0.54,
+   "thio": 0.54,
+   "underground": 0.54,
+   "turmoil_mpmap": 0.54,
+   "deep": 1
+  },
+  {
+   "field": "GroundVisibilityFullMonth",
+   "turmoil": 7,
+   "thio": 7,
+   "underground": 7,
+   "turmoil_mpmap": 7,
+   "deep": 9
+  },
+  {
+   "field": "DowserDistancePerSearch",
+   "turmoil": 80,
+   "thio": 80,
+   "underground": 80,
+   "turmoil_mpmap": 80,
+   "deep": 80
+  },
+  {
+   "field": "DowserMaxSearchDepthFactor",
+   "turmoil": 0.52,
+   "thio": 0.52,
+   "underground": 0.52,
+   "turmoil_mpmap": 0.52,
+   "deep": 0.52
+  },
+  {
+   "field": "DowserBaseSearchTimes",
+   "turmoil": 2.5,
+   "thio": 2.5,
+   "underground": 2.5,
+   "turmoil_mpmap": 2.5,
+   "deep": 2.5
+  },
+  {
+   "field": "DowserMinSearchTimes",
+   "turmoil": 4,
+   "thio": 4,
+   "underground": 4,
+   "turmoil_mpmap": 4,
+   "deep": 4
+  },
+  {
+   "field": "DowserMaxSearchTimes",
+   "turmoil": 10,
+   "thio": 10,
+   "underground": 10,
+   "turmoil_mpmap": 10,
+   "deep": 10
+  },
+  {
+   "field": "DowserDeltaSearchTimesMin",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "DowserDeltaSearchTimesMax",
+   "turmoil": 4,
+   "thio": 4,
+   "underground": 4,
+   "turmoil_mpmap": 4,
+   "deep": 4
+  },
+  {
+   "field": "DowserDepthOffsetFactor",
+   "turmoil": 0.2,
+   "thio": 0.2,
+   "underground": 0.2,
+   "turmoil_mpmap": 0.2,
+   "deep": 0.2
+  },
+  {
+   "field": "DowserNoWellSearchTimes",
+   "turmoil": 20,
+   "thio": 20,
+   "underground": 20,
+   "turmoil_mpmap": 20,
+   "deep": 20
+  },
+  {
+   "field": "DowserWaypointDistanceBase",
+   "turmoil": 100,
+   "thio": 100,
+   "underground": 100,
+   "turmoil_mpmap": 100,
+   "deep": 100
+  },
+  {
+   "field": "DowserWaypointTotalFactor",
+   "turmoil": 3,
+   "thio": 3,
+   "underground": 3,
+   "turmoil_mpmap": 3,
+   "deep": 3
+  },
+  {
+   "field": "DowserWaypointDistanceFactor",
+   "turmoil": 0.5,
+   "thio": 0.5,
+   "underground": 0.5,
+   "turmoil_mpmap": 0.5,
+   "deep": 0.5
+  },
+  {
+   "field": "DowserInset",
+   "turmoil": 18,
+   "thio": 18,
+   "underground": 18,
+   "turmoil_mpmap": 18,
+   "deep": 18
+  },
+  {
+   "field": "DowserInsetFactor",
+   "turmoil": 13,
+   "thio": 13,
+   "underground": 13,
+   "turmoil_mpmap": 13,
+   "deep": 13
+  },
+  {
+   "field": "DowserWaitTimeFactor",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "DowserSpeed",
+   "turmoil": 36,
+   "thio": 36,
+   "underground": 36,
+   "turmoil_mpmap": 36,
+   "deep": 36
+  },
+  {
+   "field": "DowserPrice",
+   "turmoil": 100,
+   "thio": 100,
+   "underground": 100,
+   "turmoil_mpmap": 100,
+   "deep": 100
+  },
+  {
+   "field": "DowserPriorityDepthFactor",
+   "turmoil": 0.0003,
+   "thio": 0.0003,
+   "underground": 0.0003,
+   "turmoil_mpmap": 0.0003,
+   "deep": 0.0003
+  },
+  {
+   "field": "DowserPriorityDistanceFactor",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "DowserPriorityDepthExponent",
+   "turmoil": 3,
+   "thio": 3,
+   "underground": 3,
+   "turmoil_mpmap": 3,
+   "deep": 3
+  },
+  {
+   "field": "FogRemoverDuration",
+   "turmoil": 15,
+   "thio": 15,
+   "underground": 15,
+   "turmoil_mpmap": 15,
+   "deep": 15
+  },
+  {
+   "field": "FogRemoverFastFactor",
+   "turmoil": 0.15,
+   "thio": 0.15,
+   "underground": 0.15,
+   "turmoil_mpmap": 0.15,
+   "deep": 0.15
+  },
+  {
+   "field": "FogRemoverPerforateStartFraction",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "FogRemoverPerforateEndFraction",
+   "turmoil": 0.7,
+   "thio": 0.7,
+   "underground": 0.7,
+   "turmoil_mpmap": 0.7,
+   "deep": 0.7
+  },
+  {
+   "field": "FogRemoverWipeStartFraction",
+   "turmoil": 0.45,
+   "thio": 0.45,
+   "underground": 0.45,
+   "turmoil_mpmap": 0.45,
+   "deep": 0.45
+  },
+  {
+   "field": "FogRemoverWipeEndFraction",
+   "turmoil": 0.95,
+   "thio": 0.95,
+   "underground": 0.95,
+   "turmoil_mpmap": 0.95,
+   "deep": 0.95
+  },
+  {
+   "field": "FogRemoverNumHoles",
+   "turmoil": 50,
+   "thio": 50,
+   "underground": 50,
+   "turmoil_mpmap": 50,
+   "deep": 50
+  },
+  {
+   "field": "FogRemoverMinHoleSize",
+   "turmoil": 40,
+   "thio": 40,
+   "underground": 40,
+   "turmoil_mpmap": 40,
+   "deep": 40
+  },
+  {
+   "field": "FogRemoverMaxHoleSize",
+   "turmoil": 80,
+   "thio": 80,
+   "underground": 80,
+   "turmoil_mpmap": 80,
+   "deep": 80
+  },
+  {
+   "field": "FogRemoverRepelSteps",
+   "turmoil": 10,
+   "thio": 10,
+   "underground": 10,
+   "turmoil_mpmap": 10,
+   "deep": 10
+  },
+  {
+   "field": "FogRemoverRepelStrength",
+   "turmoil": 10,
+   "thio": 10,
+   "underground": 10,
+   "turmoil_mpmap": 10,
+   "deep": 10
+  },
+  {
+   "field": "FogRemoverTimeIntensityFactor",
+   "turmoil": 6,
+   "thio": 6,
+   "underground": 6,
+   "turmoil_mpmap": 6,
+   "deep": 6
+  },
+  {
+   "field": "FogRemoverMaxWipeOffset",
+   "turmoil": 10,
+   "thio": 10,
+   "underground": 10,
+   "turmoil_mpmap": 10,
+   "deep": 10
+  },
+  {
+   "field": "FogRemoverMinWipeRadius",
+   "turmoil": 275,
+   "thio": 275,
+   "underground": 275,
+   "turmoil_mpmap": 275,
+   "deep": 275
+  },
+  {
+   "field": "FogRemoverMaxWipeRadius",
+   "turmoil": 375,
+   "thio": 375,
+   "underground": 375,
+   "turmoil_mpmap": 375,
+   "deep": 375
+  },
+  {
+   "field": "EarlyWithdrawalBonus",
+   "turmoil": 1000,
+   "thio": 1000,
+   "underground": 1000,
+   "turmoil_mpmap": 1000,
+   "deep": 1000
+  },
+  {
+   "field": "OilDepletedBonus",
+   "turmoil": 1000,
+   "thio": 1000,
+   "underground": 1000,
+   "turmoil_mpmap": 1000,
+   "deep": 1000
+  },
+  {
+   "field": "GasDepletedBonus",
+   "turmoil": 1000,
+   "thio": 1000,
+   "underground": 1000,
+   "turmoil_mpmap": 1000,
+   "deep": 1000
+  },
+  {
+   "field": "WaterDepletedBonus",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "NoSpillageBonus",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "AllOilSoldBonus",
+   "turmoil": 1000,
+   "thio": 1000,
+   "underground": 1000,
+   "turmoil_mpmap": 1000,
+   "deep": 1000
+  },
+  {
+   "field": "LoanUnitAmount",
+   "turmoil": 500,
+   "thio": 500,
+   "underground": 500,
+   "turmoil_mpmap": 500,
+   "deep": 500
+  },
+  {
+   "field": "LoanMonthlyInterest",
+   "turmoil": 0.1,
+   "thio": 0.1,
+   "underground": 0.1,
+   "turmoil_mpmap": 0.1,
+   "deep": 0.1
+  },
+  {
+   "field": "LoanInterestFactor",
+   "turmoil": 0.01,
+   "thio": 0.01,
+   "underground": 0.01,
+   "turmoil_mpmap": 0.01,
+   "deep": 0.01
+  },
+  {
+   "field": "ArtifactRadius",
+   "turmoil": 12,
+   "thio": 12,
+   "underground": 12,
+   "turmoil_mpmap": 12,
+   "deep": 12
+  },
+  {
+   "field": "DiamondRadius",
+   "turmoil": 10,
+   "thio": 10,
+   "underground": 10,
+   "turmoil_mpmap": 10,
+   "deep": 10
+  },
+  {
+   "field": "GemRadius",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 12
+  },
+  {
+   "field": "StartingDiamonds",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "ExtraDaysFromDiamond",
+   "turmoil": 20,
+   "thio": 20,
+   "underground": 20,
+   "turmoil_mpmap": 20,
+   "deep": 20
+  },
+  {
+   "field": "InstantStartingDowsers",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "UncoverDiamondRadius",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "UncoverArtifactRadius",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "UncoverDiamondIntensity",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "UncoverArtifactIntensity",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "BonusStartingMoney",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "CompanyChangeProductTime",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 10,
+   "turmoil_mpmap": 0,
+   "deep": 10
+  },
+  {
+   "field": "WaterOilCombinedTransferMultiplier",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0.5,
+   "turmoil_mpmap": 0,
+   "deep": 0.5
+  },
+  {
+   "field": "DrillWaterCostMultiplier",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "DrillWaterRockCostMultiplier",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "DrillWaterSpeedMultiplier",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 1,
+   "turmoil_mpmap": 1,
+   "deep": 1
+  },
+  {
+   "field": "DrillWaterConsumption",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "StartingRigCount",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 1
+  },
+  {
+   "field": "IsDeepMode",
+   "turmoil": false,
+   "thio": false,
+   "underground": false,
+   "turmoil_mpmap": false,
+   "deep": true
+  },
+  {
+   "field": "DeepModeDepthRewardMultiplier",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 10
+  },
+  {
+   "field": "DeepModeGemReward",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 500
+  },
+  {
+   "field": "DeepModeLayerReward",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 4500
+  },
+  {
+   "field": "RockDrillingCost",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 11,
+   "turmoil_mpmap": 0,
+   "deep": 11
+  },
+  {
+   "field": "DeepModeCheckpointDist",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 1000
+  },
+  {
+   "field": "DeepModeRockCostPredictionPrecision",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0.2
+  },
+  {
+   "field": "DeepModeCheckpointCameraOffset",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 50
+  },
+  {
+   "field": "RockDrillingSpeedMultiplier",
+   "turmoil": 1,
+   "thio": 1,
+   "underground": 0.5,
+   "turmoil_mpmap": 1,
+   "deep": 0.5
+  },
+  {
+   "field": "WaterGaugeMaxDistance",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 400
+  },
+  {
+   "field": "DepthTarget",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 1000
+  },
+  {
+   "field": "DepthTargetMoneyReward",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  },
+  {
+   "field": "DepthTargetStockReward",
+   "turmoil": 0,
+   "thio": 0,
+   "underground": 0,
+   "turmoil_mpmap": 0,
+   "deep": 0
+  }
+ ]
+}

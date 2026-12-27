@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<h1>{{ page.title }}</h1>
+{% if page.facts or page.pic %}<aside class="poster" aria-label="Facts"><p class="kind">{{ page.poster | default: page.kind }}</p>{% if page.pic %}<div class="face{% if page.night %} night{% endif %}">{{ page.pic | art: page.title }}</div>{% endif %}<dl>
+{% assign list = page.facts | facts %}{% for f in list %}<div><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>{% endfor %}</dl>{% if page.go %}<ul class="go">{% for g in page.go %}<li><a href="{{ g[1] | relative_url }}">{{ g[0] }}</a></li>{% endfor %}</ul>{% endif %}</aside>{% endif %}
+<div class="prose">{{ content }}
+{% if page.fields %}{% assign ups = page.fields | changed_by %}{% if ups.size > 0 %}<h2>Upgrades that change it</h2>
+<div class="scroll"><table><thead><tr><th>Upgrade</th><th>What changes</th><th class="n">Price</th><th>Campaigns</th></tr></thead><tbody>{% for u in ups %}<tr><td>{{ u.id | upgrade }}</td><td>{{ u.what }}</td><td class="n">{{ u.price | usd }}</td><td>{% for c in u.camps %}{{ c | campaign }}{% unless forloop.last %}, {% endunless %}{% endfor %}</td></tr>{% endfor %}</tbody></table></div>{% endif %}{% endif %}</div>

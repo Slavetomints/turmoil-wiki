@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% assign first = page.ids[0] | row_of: "upgrades" %}{% assign n = page.ids.size %}{% assign last = page.ids | last | row_of: "upgrades" %}
+<h1>{{ page.title }}</h1>
+<aside class="poster" aria-label="Facts"><p class="kind">Upgrade</p><div class="face night">{{ last.art | art: page.title }}</div><dl>
+<div><dt>Sold at</dt><dd>{% for c in first.campaigns %}{% if forloop.first %}{{ c[1].shop | shop }}{% endif %}{% endfor %}</dd></div>
+{% if n > 1 %}<div><dt>Levels</dt><dd>{{ n }}</dd></div>{% endif %}
+{% for c in first.campaigns %}<div><dt>{{ c[0] | campaign }}</dt><dd>{% assign t = page.ids | sum_price: c[0] %}{{ t | usd }}{% if n > 1 %} for all{% endif %}</dd></div>{% endfor %}
+</dl><ul class="go"><li><a href="{{ '/calculators/upgrade-cost/' | relative_url }}?want={{ page.ids | join: '.' }}">Work out the cost</a></li>{% for g in page.go %}<li><a href="{{ g[1] | relative_url }}">{{ g[0] }}</a></li>{% endfor %}</ul></aside>
+<div class="prose">{{ content }}
+<h2>What it changes</h2>
+<div class="scroll"><table><thead><tr><th></th><th class="n">Without it</th>{% for i in page.ids %}<th class="n">{% if n > 1 %}{{ page.title }} {{ i | step_name: page }}{% else %}With it{% endif %}</th>{% endfor %}</tr></thead><tbody>
+{% assign rows = page.ids | effect_table %}{% for r in rows %}<tr><th scope="row">{{ r.label }}</th><td class="n">{{ r.start }}</td>{% for c in r.cells %}<td class="n">{{ c }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+<h2>Price and when it opens</h2>
+<div class="scroll"><table><thead><tr><th>Campaign</th>{% if n > 1 %}<th>Upgrade</th>{% endif %}<th class="n">Price</th><th class="n">Opens at level</th><th>Needs first</th></tr></thead><tbody>
+{% for c in site.data.game.campaigns.data %}{% for i in page.ids %}{% assign u = i | row_of: "upgrades" %}{% assign x = u.campaigns[c.key] %}{% if x %}<tr><td>{{ c.key | campaign | wl }}</td>{% if n > 1 %}<td>{{ page.title }} {{ i | step_name: page }}</td>{% endif %}<td class="n">{{ x.price | usd }}</td><td class="n">{{ x.level }}</td><td>{% for k in x.needs %}{{ k | upgrade }}{% unless forloop.last %}, {% endunless %}{% endfor %}</td></tr>{% endif %}{% endfor %}{% endfor %}</tbody></table></div>
+<h2>What the shop says</h2>
+{% for i in page.ids %}{% assign u = i | row_of: "upgrades" %}{% for c in u.campaigns %}{% if forloop.first %}{% assign who = c[1].shop | keeper: c[0] %}{% endif %}{% endfor %}<figure class="says"><span class="who">{{ who.art | art: who.name, "", 110 }}</span><blockquote>{{ u.text | said }}</blockquote></figure>{% endfor %}</div>

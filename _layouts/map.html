@@ -1,0 +1,6 @@
+---
+layout: default
+---
+<h1>{{ page.title }}</h1>
+<div class="prose">{% if page.camp %}{% include map.html camp=page.camp alt=page.title text="Every dot is a plot you can win at the land auction." %}{% endif %}{{ content }}
+{% if page.camp %}<h2>Areas on this map</h2><div class="scroll"><table><thead><tr><th>Area</th><th class="n">Levels</th><th class="n">Plots</th><th class="n">Oil under a plot</th></tr></thead><tbody>{% for a in site.data.game.areas.data %}{% if a.campaign == page.camp and a.plots.size > 0 %}{% assign ref = "areas/" | append: a.id %}<tr><td>{{ ref | wl: a.name }}</td><td class="n">{% if a.levels %}{{ a.levels | range }}{% else %}Bonus{% endif %}</td><td class="n">{{ a.plots.size }}</td><td class="n">{% if a.oil %}{{ a.oil | range }}{% else %}{{ a.fixed.oil | num }}{% endif %}</td></tr>{% endif %}{% endfor %}</tbody></table></div>{% endif %}</div>

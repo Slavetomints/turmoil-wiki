@@ -1,0 +1,521 @@
+{
+ "game_build": "19270738",
+ "data": [
+  {
+   "id": "turmoil",
+   "key": "turmoil",
+   "name": "Turmoil",
+   "levels": 40,
+   "expert": true,
+   "start_money": 20000,
+   "dig_money": 2000,
+   "players": [
+    "blanche",
+    "daisy",
+    "joshua",
+    "ricardo"
+   ],
+   "expert_players": [
+    "lisa",
+    "henry",
+    "larry",
+    "jimbob"
+   ],
+   "loan": {
+    "unit": 500,
+    "interest": 0.25
+   },
+   "bankrupt_after": 3,
+   "land_auction": {
+    "BidStart": 2000,
+    "BidThresholds": [
+     0,
+     5500,
+     11500
+    ],
+    "BidIncrements": [
+     1000,
+     2000,
+     3000
+    ]
+   },
+   "shares": {
+    "Type": "Random",
+    "FirstLevel": 13,
+    "DeepModeStocks": null,
+    "TierSizes": null,
+    "StockAmounts": null
+   },
+   "buildings": [
+    {
+     "key": "townhall",
+     "guy": "mayor",
+     "level": 1
+    },
+    {
+     "key": "bank",
+     "guy": "william",
+     "level": 1
+    },
+    {
+     "key": "factory",
+     "guy": "fred",
+     "level": 2
+    },
+    {
+     "key": "workshop",
+     "guy": "edward",
+     "level": 3
+    },
+    {
+     "key": "stable",
+     "guy": "raynor",
+     "level": 4
+    },
+    {
+     "key": "saloon",
+     "guy": "daphne",
+     "level": 5
+    }
+   ],
+   "deep_mode": null
+  },
+  {
+   "id": "the-heat-is-on",
+   "key": "thio",
+   "name": "The Heat Is On",
+   "levels": 30,
+   "expert": true,
+   "start_money": 200000,
+   "dig_money": 2000,
+   "players": [
+    "guy3",
+    "guy1",
+    "guy4",
+    "guy2"
+   ],
+   "expert_players": [
+    "lisa",
+    "henry",
+    "larry",
+    "jimbob"
+   ],
+   "loan": {
+    "unit": 500,
+    "interest": 0.25
+   },
+   "bankrupt_after": 3,
+   "land_auction": {
+    "BidStart": 2000,
+    "BidThresholds": [
+     0,
+     5500,
+     11500
+    ],
+    "BidIncrements": [
+     1000,
+     2000,
+     3000
+    ]
+   },
+   "shares": {
+    "Type": "Tiered",
+    "FirstLevel": 0,
+    "DeepModeStocks": null,
+    "TierSizes": [
+     15,
+     11,
+     3,
+     1
+    ],
+    "StockAmounts": [
+     0,
+     5,
+     10,
+     15
+    ]
+   },
+   "buildings": [
+    {
+     "key": "townhall",
+     "guy": "mayor2",
+     "level": 1
+    },
+    {
+     "key": "bank",
+     "guy": "william",
+     "level": 1
+    },
+    {
+     "key": "factory",
+     "guy": "fred",
+     "level": 1
+    },
+    {
+     "key": "workshop",
+     "guy": "edward",
+     "level": 1
+    },
+    {
+     "key": "stable",
+     "guy": "raynor",
+     "level": 1
+    },
+    {
+     "key": "saloon2",
+     "guy": "maeve",
+     "level": 3
+    },
+    {
+     "key": "shed",
+     "guy": "jack",
+     "level": 2
+    },
+    {
+     "key": "underground",
+     "guy": "anthony",
+     "level": 4
+    }
+   ],
+   "deep_mode": null
+  },
+  {
+   "id": "deeper-underground",
+   "key": "underground",
+   "name": "Deeper Underground",
+   "levels": 16,
+   "expert": true,
+   "start_money": 100000,
+   "dig_money": 2000,
+   "players": [
+    "daisy2",
+    "ricardo2",
+    "mabel",
+    "thorpe"
+   ],
+   "expert_players": [
+    "lisa",
+    "henry",
+    "jimbob",
+    "larry"
+   ],
+   "loan": {
+    "unit": 500,
+    "interest": 0.25
+   },
+   "bankrupt_after": 3,
+   "land_auction": {
+    "BidStart": 2000,
+    "BidThresholds": [
+     0,
+     5500,
+     11500
+    ],
+    "BidIncrements": [
+     1000,
+     2000,
+     3000
+    ]
+   },
+   "shares": {
+    "Type": "DeepMode",
+    "FirstLevel": 0,
+    "DeepModeStocks": [
+     {
+      "Depth": 600,
+      "Stocks": 6
+     },
+     {
+      "Depth": 1000,
+      "Stocks": 18
+     }
+    ],
+    "TierSizes": [
+     6,
+     4,
+     4,
+     2
+    ],
+    "StockAmounts": [
+     0,
+     4,
+     8,
+     14
+    ]
+   },
+   "buildings": [
+    {
+     "key": "townhall",
+     "guy": "mayor3",
+     "level": 1
+    },
+    {
+     "key": "bank",
+     "guy": "william",
+     "level": 1
+    },
+    {
+     "key": "factory",
+     "guy": "fred",
+     "level": 1
+    },
+    {
+     "key": "workshop",
+     "guy": "edward",
+     "level": 1
+    },
+    {
+     "key": "stable",
+     "guy": "raynor",
+     "level": 1
+    },
+    {
+     "key": "saloon3",
+     "guy": "sanjay",
+     "level": 3
+    },
+    {
+     "key": "balloon",
+     "guy": "boyd",
+     "level": 4
+    },
+    {
+     "key": "water",
+     "guy": "waterperson",
+     "level": 2
+    }
+   ],
+   "deep_mode": {
+    "levels": [
+     5,
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "targets": [
+     {
+      "PrimaryDepthTarget": 200,
+      "SecondaryDepthTarget": 0,
+      "PrimaryMoneyReward": 30000,
+      "PrimaryStockReward": 0,
+      "SecondaryMoneyReward": 0,
+      "SecondaryStockReward": 0,
+      "AIDepthRanges": [
+       {
+        "minDepth": 135,
+        "maxDepth": 175
+       },
+       {
+        "minDepth": 65,
+        "maxDepth": 115
+       },
+       {
+        "minDepth": 68,
+        "maxDepth": 106
+       }
+      ]
+     },
+     {
+      "PrimaryDepthTarget": 200,
+      "SecondaryDepthTarget": 300,
+      "PrimaryMoneyReward": 30000,
+      "PrimaryStockReward": 0,
+      "SecondaryMoneyReward": 10000,
+      "SecondaryStockReward": 0,
+      "AIDepthRanges": [
+       {
+        "minDepth": 185,
+        "maxDepth": 215
+       },
+       {
+        "minDepth": 115,
+        "maxDepth": 190
+       },
+       {
+        "minDepth": 220,
+        "maxDepth": 234
+       }
+      ]
+     },
+     {
+      "PrimaryDepthTarget": 500,
+      "SecondaryDepthTarget": 0,
+      "PrimaryMoneyReward": 0,
+      "PrimaryStockReward": 6,
+      "SecondaryMoneyReward": 0,
+      "SecondaryStockReward": 0,
+      "AIDepthRanges": [
+       {
+        "minDepth": 385,
+        "maxDepth": 455
+       },
+       {
+        "minDepth": 285,
+        "maxDepth": 335
+       },
+       {
+        "minDepth": 285,
+        "maxDepth": 450
+       }
+      ]
+     },
+     {
+      "PrimaryDepthTarget": 500,
+      "SecondaryDepthTarget": 700,
+      "PrimaryMoneyReward": 0,
+      "PrimaryStockReward": 6,
+      "SecondaryMoneyReward": 20000,
+      "SecondaryStockReward": 0,
+      "AIDepthRanges": [
+       {
+        "minDepth": 525,
+        "maxDepth": 555
+       },
+       {
+        "minDepth": 485,
+        "maxDepth": 555
+       },
+       {
+        "minDepth": 385,
+        "maxDepth": 450
+       }
+      ]
+     },
+     {
+      "PrimaryDepthTarget": 1000,
+      "SecondaryDepthTarget": 0,
+      "PrimaryMoneyReward": 0,
+      "PrimaryStockReward": 18,
+      "SecondaryMoneyReward": 0,
+      "SecondaryStockReward": 0,
+      "AIDepthRanges": [
+       {
+        "minDepth": 725,
+        "maxDepth": 905
+       },
+       {
+        "minDepth": 885,
+        "maxDepth": 955
+       },
+       {
+        "minDepth": 785,
+        "maxDepth": 850
+       }
+      ]
+     },
+     {
+      "PrimaryDepthTarget": 1000,
+      "SecondaryDepthTarget": 1000,
+      "PrimaryMoneyReward": 0,
+      "PrimaryStockReward": 18,
+      "SecondaryMoneyReward": 30000,
+      "SecondaryStockReward": 0,
+      "AIDepthRanges": [
+       {
+        "minDepth": 925,
+        "maxDepth": 1055
+       },
+       {
+        "minDepth": 1005,
+        "maxDepth": 1035
+       },
+       {
+        "minDepth": 785,
+        "maxDepth": 950
+       }
+      ]
+     }
+    ],
+    "start_money": 5000
+   }
+  },
+  {
+   "id": "multiplayer",
+   "key": "turmoil_mpmap",
+   "name": "Multiplayer",
+   "levels": 12,
+   "expert": false,
+   "start_money": 20000,
+   "dig_money": 2000,
+   "players": [
+    "blanche",
+    "daisy",
+    "joshua",
+    "ricardo"
+   ],
+   "expert_players": [],
+   "loan": {
+    "unit": 500,
+    "interest": 0.25
+   },
+   "bankrupt_after": 3,
+   "land_auction": {
+    "BidStart": 2000,
+    "BidThresholds": [
+     0,
+     5500,
+     11500
+    ],
+    "BidIncrements": [
+     1000,
+     2000,
+     3000
+    ]
+   },
+   "shares": {
+    "Type": "Tiered",
+    "FirstLevel": 0,
+    "DeepModeStocks": null,
+    "TierSizes": [
+     1,
+     1,
+     3,
+     4,
+     3
+    ],
+    "StockAmounts": [
+     0,
+     3,
+     7,
+     10,
+     12
+    ]
+   },
+   "buildings": [
+    {
+     "key": "townhall",
+     "guy": "mayor",
+     "level": 1
+    },
+    {
+     "key": "bank",
+     "guy": "william",
+     "level": 1
+    },
+    {
+     "key": "factory",
+     "guy": "fred",
+     "level": 1
+    },
+    {
+     "key": "workshop",
+     "guy": "edward",
+     "level": 1
+    },
+    {
+     "key": "stable",
+     "guy": "raynor",
+     "level": 1
+    },
+    {
+     "key": "saloon",
+     "guy": "daphne",
+     "level": 1
+    }
+   ],
+   "deep_mode": null
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+---
+layout: default
+---
+<h1>{{ page.title }}</h1>{{ content }}
+{% assign rows = site.data.lists[page.part] %}{% assign groups = page.groups %}{% unless groups %}{% assign groups = "" | split: "," | push: nil %}{% endunless %}
+{% for g in groups %}{% if g %}<h2>{{ g }}</h2>{% endif %}<ul class="tickets">{% for r in rows %}{% if r.group == g or groups.size == 1 %}<li><a href="{{ r.url | relative_url }}"><i>{% if r.pic %}{{ r.pic | art: "", "", 56 }}{% endif %}</i><span><b>{{ r.title }}</b><span>{{ r.about | strip_html }}</span></span></a></li>{% endif %}{% endfor %}</ul>{% endfor %}
